@@ -14,6 +14,9 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
   permalinks, code-that-is-a-link and the footer credit link. The
   h1 title bar gradient also starts in teal in dark mode (its navy
   half was invisible), and blockquotes no longer dim their text.
+  (First live check showed the old CSS still served — GitHub Pages
+  CDN cache; direct element-level teal rules added as well so the
+  fix does not depend on variable resolution alone.)
 
 ### Added
 
