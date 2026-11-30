@@ -35,6 +35,11 @@
      body links, table links, the active nav/TOC item, heading
      permalink anchors and code-that-is-a-link in one place. */
   --md-typeset-a-color: #2dd4bf;
+  /* Inline code: Material's slate code colour is a muted grey on a
+     dark pill — legible but noticeably dimmer than body text. Bring
+     it up to near-white so `bench` commands and the like read as
+     clearly as the surrounding text. */
+  --md-code-fg-color: #e8edf2;
 }
 
 /* Footer credit link in dark mode (it inherits the link colour). */
