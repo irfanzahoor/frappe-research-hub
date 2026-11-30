@@ -2852,6 +2852,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#washingtonia_attendance-zkteco-adms-push-protocol-attendance-gateway-for-frappehrms-v16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        washingtonia_attendance — ZKTeco ADMS push-protocol attendance gateway for Frappe/HRMS v16
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3044,6 +3055,34 @@
     
   
     Productivity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../healthcare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Healthcare
   
 
     
@@ -3265,6 +3304,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#washingtonia_attendance-zkteco-adms-push-protocol-attendance-gateway-for-frappehrms-v16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        washingtonia_attendance — ZKTeco ADMS push-protocol attendance gateway for Frappe/HRMS v16
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3300,7 +3350,7 @@
 
 <h1 id="hr-frappe-erpnext-apps">HR — Frappe / ERPNext Apps<a class="headerlink" href="#hr-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 2 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 3 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <p><strong>Baseline:</strong> <strong>Frappe HR / HRMS</strong> (official) — https://github.com/frappe/hrms, <code>bench get-app hrms</code> — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. <strong>How we can use it:</strong> sell HRMS as a standalone add-on to clients running ERPNext without HR; the ESS PWA at <code>/hrms</code> is a mobile attendance pitch for factories with shift workers.</p>
 <h3 id="discipline-hr-attendance-discipline-automated-payroll-penalties">Discipline HR — attendance discipline &amp; automated payroll penalties<a class="headerlink" href="#discipline-hr-attendance-discipline-automated-payroll-penalties" title="Permanent link">&para;</a></h3>
@@ -3314,6 +3364,12 @@
 <li><strong>What/why:</strong> polls biometric devices and syncs punches into Employee Checkin records — no manual CSV imports.</li>
 <li><strong>How we can use it:</strong> include it in every HRMS proposal for factories/offices that already have ZKTeco machines — punches flow into auto-attendance, a quick win that makes the HR sale easier.</li>
 <li><strong>GitHub:</strong> https://github.com/frappe/biometric-attendance-sync-tool — not a bench app; clone and run the Python sync scripts: <code>git clone https://github.com/frappe/biometric-attendance-sync-tool.git</code></li>
+</ul>
+<h3 id="washingtonia_attendance-zkteco-adms-push-protocol-attendance-gateway-for-frappehrms-v16">washingtonia_attendance — ZKTeco ADMS push-protocol attendance gateway for Frappe/HRMS v16<a class="headerlink" href="#washingtonia_attendance-zkteco-adms-push-protocol-attendance-gateway-for-frappehrms-v16" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> serves the ZKTeco ADMS <code>/iclock</code> endpoints itself (no nginx rewrite): terminals push punches and biometric templates, kept as an append-only event log and projected into HRMS Employee Checkin records; protocol layer stdlib-only and fixture-tested.</li>
+<li><strong>How we can use it:</strong> the tested gateway for the constant HRMS ask of pushing ZKTeco attendance in — offer it as a ready-made piece in HRMS implementations instead of a one-off script.</li>
+<li><strong>GitHub:</strong> https://github.com/azharul-islam/washingtonia_attendance — <code>bench get-app https://github.com/azharul-islam/washingtonia_attendance.git</code> (MIT, Frappe v16)</li>
 </ul>
 <hr />
 
