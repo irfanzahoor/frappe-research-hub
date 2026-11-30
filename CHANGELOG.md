@@ -17,6 +17,13 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
   (First live check showed the old CSS still served — GitHub Pages
   CDN cache; direct element-level teal rules added as well so the
   fix does not depend on variable resolution alone.)
+  Verified live in dark mode on the homepage, Framework overview and
+  lesson 01 (2026-11-30): all links bright teal and readable.
+  Inline code in dark mode also brightened to near-white
+  (`--md-code-fg-color: #e8edf2`), it was a muted grey on a dark
+  pill. Note: GitHub Pages' CDN serves the previous stylesheet for
+  a few minutes after a deploy — a hard refresh after ~2 minutes
+  shows the new colours.
 
 ### Added
 
