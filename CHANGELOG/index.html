@@ -175,7 +175,7 @@
   <div class="md-select">
     
     <button class="md-header__button md-icon" aria-label="Select language">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.9 17.39c-.26-.8-1.01-1.39-1.9-1.39h-1v-3a1 1 0 0 0-1-1H8v-2h2a1 1 0 0 0 1-1V7h2a2 2 0 0 0 2-2v-.41a7.984 7.984 0 0 1 2.9 12.8M11 19.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.22.21-1.79L9 15v1a2 2 0 0 0 2 2m1-16A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></svg>
     </button>
     <div class="md-select__inner">
       <ul class="md-select__list">
@@ -3183,6 +3183,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#fixed_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fixed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#added_1" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3222,7 +3233,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#fixed_1" class="md-nav__link">
+  <a href="#fixed_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         Fixed
@@ -3261,7 +3272,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#fixed_2" class="md-nav__link">
+  <a href="#fixed_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         Fixed
@@ -3448,6 +3459,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#fixed_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fixed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#added_1" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3487,7 +3509,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#fixed_1" class="md-nav__link">
+  <a href="#fixed_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         Fixed
@@ -3526,7 +3548,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#fixed_2" class="md-nav__link">
+  <a href="#fixed_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         Fixed
@@ -3621,6 +3643,11 @@
 <li><strong>Apps catalog: 12 new apps (66 → 78), new Healthcare category</strong> — from the 27–30 Nov daily updates: chat_assistant, a2frappe, erpnext-agent-tools (AI); mypos, servepos, clover-payment, erpnext_sci (POS &amp; Retail); washingtonia_attendance (HR); contract_management (Productivity); automatisierungsbote (Integrations); frappe_swagger_ui (Developer tools); Fossible HIS (new Healthcare category). Each with the honest caveat from the daily check (test-only, region-specific, subfolder install). <strong>Daily sync set up:</strong> the morning (09:00) and evening (21:00) update runs now also add newly verified apps to this catalog, so it stays current without a separate catch-up.</li>
 </ul>
 <h3 id="fixed">Fixed<a class="headerlink" href="#fixed" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Roman Urdu pages showed Urdu-script UI chrome</strong> — Material renders its built-in <code>ur</code> locale translations for the theme chrome, so on /ur/ pages the search box, language switcher button, skip-link and other labels were in Urdu script (اردو) even though all content is Roman Urdu. Added <code>overrides/partials/languages/ur.html</code> (a copy of Material's English strings, shadowing its <code>ur.html</code>) so the whole UI stays in English on the Roman Urdu version; verified 0 non-Latin-script characters on every built /ur/ page.</li>
+<li><strong>Language button no longer shows the "translate" icon</strong> — Material's default icon draws a Latin "A" and a Devanagari "अ", which must not appear on this site. Set <code>theme.icon.alternate: material/earth</code> in <code>mkdocs.yml</code>, so the switcher now shows a globe; verified the translate path is gone from every built page (the only remaining non-Latin item on the site).</li>
+</ul>
+<h3 id="fixed_1">Fixed<a class="headerlink" href="#fixed_1" title="Permanent link">&para;</a></h3>
 <ul>
 <li><strong>Dark mode links were unreadable</strong> — links rendered in dark navy
   on the near-black background (Material 9.8 colours links with
@@ -3860,7 +3887,7 @@ ERPNext implementation using only this hub plus the linked skills repo.</p>
     the 5 questions, install/build/extend, red flags, worked example,
     upgrade cost of every app.</li>
 </ul>
-<h3 id="fixed_1">Fixed<a class="headerlink" href="#fixed_1" title="Permanent link">&para;</a></h3>
+<h3 id="fixed_2">Fixed<a class="headerlink" href="#fixed_2" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Corrected the portal example in <code>learn/framework/level-4/19-website-portal.md</code>:
   Contact has no direct <code>customer</code> field — the Customer link lives in
@@ -3922,7 +3949,7 @@ ERPNext implementation using only this hub plus the linked skills repo.</p>
 <li><code>learn/erpnext/v16/14-cross-module-flows.md</code> — forecast → MPS → MRP,
     sales → stock → accounts, production → QC → sales.</li>
 </ul>
-<h3 id="fixed_2">Fixed<a class="headerlink" href="#fixed_2" title="Permanent link">&para;</a></h3>
+<h3 id="fixed_3">Fixed<a class="headerlink" href="#fixed_3" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Corrected the legacy ERPNext CRM removal claim: it is scheduled for
   removal in <strong>v17</strong>, not v16 (ERPNext docs, Frappe Blog Nov 2026).
