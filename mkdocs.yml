@@ -235,6 +235,7 @@ nav:
           - Localisations: research/apps-catalog/localisations.md
           - Developer Tools: research/apps-catalog/developer-tools.md
           - Productivity: research/apps-catalog/productivity.md
+          - Healthcare: research/apps-catalog/healthcare.md
   - About:
       - Changelog: CHANGELOG.md
       - Roadmap: ROADMAP.md

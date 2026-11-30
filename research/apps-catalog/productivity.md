@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 8 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 9 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -42,5 +42,10 @@
 - **What/why:** the new Frappe Cloud — VMs with root/SSH, one-click apps, Object Storage, LLMs; public beta 24 Nov 2026, target Jan 2027; Bench archived.
 - **How we can use it:** move hosting-migration clients to Cloud 2.0 VMs when it goes live — isolated VMs answer downtime complaints. Offer "Bench to Cloud 2.0" migration as a service.
 - **GitHub:** no repo — Frappe Cloud product, https://discuss.frappe.io/t/frappe-cloud-2-0-is-in-public-beta/165969
+
+### contract_management — Contract Lifecycle Management for ERPNext
+- **What/why:** contracts with a counterparty portal API, built with CI (install + unit tests on every push) and Frappe Semgrep linting.
+- **How we can use it:** offer it to clients who still track supplier and customer contracts in spreadsheets — the counterparty portal lets the other side see their contract without email chains.
+- **GitHub:** https://github.com/susan2610/contract_management — `bench get-app https://github.com/susan2610/contract_management --branch develop` (MIT)
 
 ---

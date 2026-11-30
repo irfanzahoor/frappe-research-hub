@@ -4,6 +4,10 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ## Unreleased
 
+### Added
+
+- **Apps catalog: 12 new apps (66 → 78), new Healthcare category** — from the 27–30 Nov daily updates: chat_assistant, a2frappe, erpnext-agent-tools (AI); mypos, servepos, clover-payment, erpnext_sci (POS & Retail); washingtonia_attendance (HR); contract_management (Productivity); automatisierungsbote (Integrations); frappe_swagger_ui (Developer tools); Fossible HIS (new Healthcare category). Each with the honest caveat from the daily check (test-only, region-specific, subfolder install). **Daily sync set up:** the morning (09:00) and evening (21:00) update runs now also add newly verified apps to this catalog, so it stays current without a separate catch-up.
+
 ### Fixed
 
 - **Dark mode links were unreadable** — links rendered in dark navy

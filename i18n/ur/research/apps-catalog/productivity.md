@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 8 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 9 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -42,5 +42,10 @@
 - **What/why:** naya Frappe Cloud — root/SSH wale VMs, one-click apps, Object Storage, LLMs; public beta 24 Nov 2026, target Jan 2027; Bench archived.
 - **Hum isay kaise istemal kar sakte hain:** hosting-migration clients ko Cloud 2.0 VMs par move karein jab ye live ho — isolated VMs downtime complaints ka jawab hain. "Bench to Cloud 2.0" migration ko ek service ke tor par offer karein.
 - **GitHub:** no repo — Frappe Cloud product, https://discuss.frappe.io/t/frappe-cloud-2-0-is-in-public-beta/165969
+
+### contract_management — Contract Lifecycle Management for ERPNext
+- **What/why:** contracts, counterparty portal API ke saath; CI ke saath bana hai (har push par install + unit tests) aur Frappe Semgrep linting.
+- **Hum isay kaise istemal kar sakte hain:** un clients ko offer karein jo supplier aur customer contracts abhi bhi spreadsheets mein track karte hain — counterparty portal se doosri party apna contract email chains ke baghair dekh sakti hai.
+- **GitHub:** https://github.com/susan2610/contract_management — `bench get-app https://github.com/susan2610/contract_management --branch develop` (MIT)
 
 ---

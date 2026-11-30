@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 8 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 11 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -42,5 +42,20 @@
 - **What/why:** the broadest ready-made tool surface (97 tools, 11 categories) for connecting agents to ERPNext, zero-config via npx.
 - **How we can use it:** use it for quick AI-agent demos to clients ("ask Claude about your live stock") in a first meeting; move them to the official Frappe MCP route for production.
 - **GitHub:** https://github.com/Casys-AI/mcp-erpnext — not a bench app; MCP server via npx.
+
+### chat_assistant — AI chat assistant that answers from your own ERPNext data
+- **What/why:** answers questions from the site's own data — every doctype and field the user may read, with Frappe permissions applied — using Anthropic or any OpenAI-compatible API; every question logged, optional daily cap per user.
+- **How we can use it:** offer "ask your ERP anything" to clients who want AI on their existing ERPNext, no data export and no separate app to maintain.
+- **GitHub:** https://github.com/pritheeS/chat_assistant — `bench get-app https://github.com/pritheeS/chat_assistant.git` (MIT)
+
+### a2frappe — MCP Apps + A2UI engine: AI agents that render live ERPNext screens
+- **What/why:** a pure-Frappe Streamable HTTP MCP Apps engine for v16+ — any MCP Apps-compatible AI host renders live, schema-validated ERPNext components inside Desk, permissions enforced, no core patches, Frappe Cloud compatible.
+- **How we can use it:** the infrastructure for offering "an AI agent that actually works inside your ERP" — demo it to clients asking about agentic ERP before competitors do.
+- **GitHub:** https://github.com/ludobouan/a2frappe — `bench get-app https://github.com/ludobouan/a2frappe.git` (MIT, v16+)
+
+### erpnext-agent-tools — QuickBooks Online to ERPNext migration with full history, plus AI bookkeeping agents
+- **What/why:** migrates a QuickBooks Online company to ERPNext with full history, verified against QuickBooks' own numbers (CLI dry-runs every document first); AI agents then work the books read-only by default, writing only through proposals a person approves.
+- **How we can use it:** our QuickBooks-to-ERPNext migration offer gets a verified full-history tool plus a safe "AI bookkeeper" upsell — strong demo for winning migration clients.
+- **GitHub:** https://github.com/nschwermann/erpnext-agent-tools — Frappe app in `frappe_app/` (app `agent_tools`); migration CLI `eat` per the repo README (MIT)
 
 ---

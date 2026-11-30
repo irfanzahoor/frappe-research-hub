@@ -1,6 +1,6 @@
 # POS & Retail — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 5 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 9 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### POSNext — modern offline POS for ERPNext (Vue 3)
@@ -27,5 +27,25 @@
 - **What/why:** tez, keyboard-driven, mukammal offline POS, desktop (Electron) app ke tor par bhi deploy ho sakta hai.
 - **Hum isay kaise istemal kar sakte hain:** retail/restaurant counters ko offer karein jo browser tab ki bajaye asli desktop till app chahte hain.
 - **GitHub:** https://github.com/kodlyft/xpos — `bench get-app https://github.com/kodlyft/xpos.git`
+
+### mypos — POS for coffee shop chains on Frappe/ERPNext v16
+- **What/why:** native POS Invoices par full counter operation — Price List se menu, sizes aur paid toppings, takeaway/dine-in, loyalty, kitchen screen, table cards, QR self-ordering, customer display aur order-status TV board; ek install kai branches chala sakta hai.
+- **Hum isay kaise istemal kar sakte hain:** cafes, juice bars aur chhoti restaurant chains ko complete, documented POS offer karein — accounting saaf rehti hai kyun ke ye native POS Invoices par banta hai.
+- **GitHub:** https://github.com/bvt1207/mypos — `bench get-app https://github.com/bvt1207/mypos.git --branch version-16` (MIT; payments Vietnam-specific VietQR/SePay hain — Pakistani banks/QR ke liye badalne honge)
+
+### servepos — open-source restaurant POS for ERPNext (Frappe app + desktop + waiter app)
+- **What/why:** restaurant POS — Frappe app (41 doctypes) plus Windows/macOS desktop POS aur Android waiter app, guest menu aur QR ordering ke saath; desktop releases pehle se v2.19.3 par hain.
+- **Hum isay kaise istemal kar sakte hain:** restaurant clients ke liye poora flow wala credible package (tables, kitchen, payments, guest menu), sirf ek web screen nahi.
+- **GitHub:** https://github.com/badeeltechnology/servepos — `bench get-app https://github.com/badeeltechnology/servepos --branch version-16` (AGPL-3.0; desktop POS aur waiter APK README se)
+
+### clover-payment — Clover card payments for ERPNext POS
+- **What/why:** standard POS card payments ko Clover terminals ki taraf bhejta hai (Canada, REST Pay Display via Clover Cloud), ERPNext core files edit kiye baghair.
+- **Hum isay kaise istemal kar sakte hain:** jo retail client pehle se Clover par hai, us ke liye POS screen aur card terminal ke darmiyan ka loop band ho jata hai — pehle pilot karein, abhi test status mein hai.
+- **GitHub:** https://github.com/LeoKogan/clover-payment — `bench get-app https://github.com/LeoKogan/clover-payment.git` (MIT; v0.2.0-test — abhi sirf test site ke liye)
+
+### erpnext_sci (mx51_sci) — Australian EFTPOS terminal integration for ERPNext POS
+- **What/why:** ERPNext POS ko Australian EFTPOS terminals se jorta hai, mx51 ke zariye (jaise CommBank Smart Sync, Westpac Presto).
+- **Hum isay kaise istemal kar sakte hain:** kisi bhi Australian retail ya hospitality client ke liye tayyar jawab — card-terminal integration aksar POS rollouts mein missing piece hota hai.
+- **GitHub:** https://github.com/shodgson/erpnext_sci — `bench get-app https://github.com/shodgson/erpnext_sci.git --branch develop` (MIT; sirf Australia, `develop` branch se install karein)
 
 ---

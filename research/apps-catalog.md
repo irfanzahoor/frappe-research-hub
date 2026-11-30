@@ -1,10 +1,10 @@
 ---
-description: "66 genuinely useful Frappe and ERPNext apps in 11 categories, each with what it does, why it helps and how to use it."
+description: "78 genuinely useful Frappe and ERPNext apps in 12 categories, each with what it does, why it helps and how to use it."
 ---
 
 # Frappe / ERPNext Apps Catalog
 
-> Every genuinely useful Frappe/ERPNext app found by global research up to 26 November 2026. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first; never promise a version you have not tested — entries marked "not stated" need a README check before proposing.
+> Every genuinely useful Frappe/ERPNext app found by global research up to 30 November 2026 — kept current from the daily Frappe/ERPNext updates, so newly verified apps are added here as they appear. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first; never promise a version you have not tested — entries marked "not stated" need a README check before proposing.
 >
 > **Already in [new-apps.md](https://github.com/irfanzahoor/frappe-updates/blob/main/new-apps.md) (not repeated here):** frappex-client, Vendalto, RedLine, Itemflow Community, Frappe Flow, Frappe Studio, Frappe Assistant Core, Raven v3, Orchestra AI, ChangAI, Zikpro AI Invoice OCR, Invoice OCR (free, Tesseract), Frappe Email Flow, DocStudio, VunaPOS, Lumen Restaurants, Auri PMS, Jarvis, mForm, Sales AI, Zikpro UK VAT, Tabadul, Compendium, ERPNext Sri Lankan Localisation, OHADA ERPNext Localisation.
 
@@ -12,17 +12,18 @@ description: "66 genuinely useful Frappe and ERPNext apps in 11 categories, each
 
 ## Categories
 
-- [AI tools](apps-catalog/ai.md) — 8 apps: AI copilots, in-Desk assistants, MCP servers
-- [POS & Retail](apps-catalog/pos-retail.md) — 5 apps: modern and offline-first POS
+- [AI tools](apps-catalog/ai.md) — 11 apps: AI copilots, in-Desk assistants, MCP servers, AI agents
+- [POS & Retail](apps-catalog/pos-retail.md) — 9 apps: modern and offline-first POS, restaurant POS, card terminals
 - [Invoicing & OCR](apps-catalog/invoicing-ocr.md) — 2 apps: OCR and AI invoice import
-- [HR](apps-catalog/hr.md) — 2 apps: attendance discipline, biometric sync (+ official HRMS)
+- [HR](apps-catalog/hr.md) — 3 apps: attendance discipline, biometric sync, ZKTeco gateway (+ official HRMS)
 - [CRM & Support](apps-catalog/crm-support.md) — 4 apps: WhatsApp, IndiaMART, Mautic, GitHub (+ official CRM/Helpdesk)
 - [Manufacturing](apps-catalog/manufacturing.md) — 4 apps: garments, gold, planning, agriculture
 - [E-commerce](apps-catalog/ecommerce.md) — 3 apps: Shopify, WooCommerce sync
-- [Integrations](apps-catalog/integrations.md) — 11 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking
+- [Integrations](apps-catalog/integrations.md) — 12 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking
 - [Localisations](apps-catalog/localisations.md) — 11 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Europe
-- [Developer tools](apps-catalog/developer-tools.md) — 8 apps: print designer, VS Code, S3, Excel, imports, Docker, admin
-- [Productivity](apps-catalog/productivity.md) — 8 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0
+- [Developer tools](apps-catalog/developer-tools.md) — 9 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs
+- [Productivity](apps-catalog/productivity.md) — 9 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts
+- [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)
 
 ## Gaps worth knowing
 

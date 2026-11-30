@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 11 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 12 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -57,5 +57,10 @@
 - **What/why:** EBICS ke through bank feeds aur modern Bank Reconciliation tool — manual statement imports se behtar hai.
 - **Hum isay kaise istemal kar sakte hain:** sirf iski status verify karne ke baad — Awesome Frappe is repo ko "Archived" flag karta hai, is liye pehle staging par test karein aur client ko promise na karein jab tak working confirm na ho jaye.
 - **GitHub:** https://github.com/alyf-de/banking — `bench get-app https://github.com/alyf-de/banking`
+
+### automatisierungsbote — rules-based bookkeeping automation for ERPNext 16 (bank + PayPal)
+- **What/why:** fixed rules se business transactions automate karta hai — jo faisla certain nahi hota woh review queue mein jata hai aur har faisla decision log mein record hota hai; pehla pack bank aur PayPal data se booking karta hai (transfers, invoice payments, fees, authority aur payroll payments).
+- **Hum isay kaise istemal kar sakte hain:** yeh woh automation hai jo clients sab se zyada mangte hain — human review queue aur audit log ke saath bank/PayPal booking, black box ki bajaye; abhi test karein, construction se nikalne par bechein.
+- **GitHub:** https://github.com/encircle360-oss/automatisierungsbote — `bench get-app https://github.com/encircle360-oss/automatisierungsbote.git` (AGPL-3.0; under construction — sirf test sites, abhi production ke liye nahi)
 
 ---

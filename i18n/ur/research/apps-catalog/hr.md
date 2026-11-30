@@ -1,6 +1,6 @@
 # HR — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 2 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 3 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 **Baseline:** **Frappe HR / HRMS** (official) — https://github.com/frappe/hrms, `bench get-app hrms` — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. **Hum isay kaise istemal kar sakte hain:** HRMS ko un clients ko standalone add-on ke tor par bechein jo ERPNext bina HR ke chala rahe hain; `/hrms` par ESS PWA shift workers wali factories ke liye mobile attendance pitch hai.
@@ -14,5 +14,10 @@
 - **What/why:** biometric devices ko poll karta hai aur punches ko Employee Checkin records mein sync karta hai — manual CSV imports ki zaroorat nahi.
 - **Hum isay kaise istemal kar sakte hain:** har HRMS proposal mein shamil karein un factories/offices ke liye jin ke paas pehle se ZKTeco machines hain — punches auto-attendance mein flow karte hain, ek quick win jo HR sale ko asaan bana deta hai.
 - **GitHub:** https://github.com/frappe/biometric-attendance-sync-tool — not a bench app; clone and run the Python sync scripts: `git clone https://github.com/frappe/biometric-attendance-sync-tool.git`
+
+### washingtonia_attendance — ZKTeco ADMS push-protocol attendance gateway for Frappe/HRMS v16
+- **What/why:** ZKTeco ADMS `/iclock` endpoints khud serve karta hai (nginx rewrite nahi chahiye): terminals punches aur biometric templates bhejte hain, jo append-only event log mein rehte hain aur HRMS Employee Checkin records mein project hote hain; protocol layer stdlib-only aur fixture-tested hai.
+- **Hum isay kaise istemal kar sakte hain:** HRMS mein ZKTeco attendance lane ke is mustaqil sawal ka tested gateway — one-off script ki bajaye HRMS implementations mein ready-made piece offer karein.
+- **GitHub:** https://github.com/azharul-islam/washingtonia_attendance — `bench get-app https://github.com/azharul-islam/washingtonia_attendance.git` (MIT, Frappe v16)
 
 ---

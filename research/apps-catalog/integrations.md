@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 11 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 12 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -57,5 +57,10 @@
 - **What/why:** bank feeds via EBICS plus a modern Bank Reconciliation tool — beats manual statement imports.
 - **How we can use it:** only after verifying its status — Awesome Frappe flags this repo as "Archived", so test on staging first and do not promise it to a client until confirmed working.
 - **GitHub:** https://github.com/alyf-de/banking — `bench get-app https://github.com/alyf-de/banking`
+
+### automatisierungsbote — rules-based bookkeeping automation for ERPNext 16 (bank + PayPal)
+- **What/why:** automates business transactions by fixed rules — uncertain decisions land in a review queue and every decision is recorded in a log; first pack books from bank and PayPal data (transfers, invoice payments, fees, authority and payroll payments).
+- **How we can use it:** the automation clients ask for most — bank/PayPal booking with a human review queue and an audit log instead of a black box; test it now, sell it once it leaves construction.
+- **GitHub:** https://github.com/encircle360-oss/automatisierungsbote — `bench get-app https://github.com/encircle360-oss/automatisierungsbote.git` (AGPL-3.0; under construction — test sites only, not production yet)
 
 ---

@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 8 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 9 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -42,5 +42,10 @@
 - **What/why:** admin utilities (bulk delete, cache clearing) for support work.
 - **How we can use it:** use it internally on client support calls — bulk cleanup without custom scripts.
 - **GitHub:** https://github.com/brianlam38/erpnext-admin-tools — `bench get-app https://github.com/brianlam38/erpnext-admin-tools`
+
+### frappe_swagger_ui — interactive Swagger UI for your Frappe site's APIs
+- **What/why:** scans the site's whitelisted API methods and serves interactive Swagger UI docs — try endpoints, see request/response shapes, share API docs with anyone integrating against the site.
+- **How we can use it:** put it on every client project with a mobile app, website or third-party integration — "what APIs does the site expose?" gets a live browsable answer instead of a stale document.
+- **GitHub:** https://github.com/jaihindkushwah/frappe_swagger_ui — `bench get-app https://github.com/jaihindkushwah/frappe_swagger_ui.git` (MIT, Frappe v15/v16)
 
 ---
