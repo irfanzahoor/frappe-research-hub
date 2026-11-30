@@ -42,6 +42,19 @@
   color: #2dd4bf;
 }
 
+/* Direct link colours in dark mode, on top of the variable above.
+   Belt and braces: even if a variable is resolved somewhere
+   unexpected, these explicit rules make every link teal — body links,
+   table links, active nav + TOC items, code inside links, heading
+   permalink anchors, and the prev/next footer links. */
+[data-md-color-scheme="slate"] .md-typeset a,
+[data-md-color-scheme="slate"] .md-typeset a code,
+[data-md-color-scheme="slate"] .md-nav__link--active,
+[data-md-color-scheme="slate"] .md-nav--primary .md-nav__item--active > .md-nav__link,
+[data-md-color-scheme="slate"] .md-footer__link {
+  color: #2dd4bf;
+}
+
 /* The h1 title bar in dark mode: the navy half of the gradient is
    invisible on the dark background, so start it in teal instead. */
 [data-md-color-scheme="slate"] .md-typeset h1::after {
