@@ -8,6 +8,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 - **Apps catalog: 12 new apps (66 → 78), new Healthcare category** — from the 27–30 Nov daily updates: chat_assistant, a2frappe, erpnext-agent-tools (AI); mypos, servepos, clover-payment, erpnext_sci (POS & Retail); washingtonia_attendance (HR); contract_management (Productivity); automatisierungsbote (Integrations); frappe_swagger_ui (Developer tools); Fossible HIS (new Healthcare category). Each with the honest caveat from the daily check (test-only, region-specific, subfolder install). **Daily sync set up:** the morning (09:00) and evening (21:00) update runs now also add newly verified apps to this catalog, so it stays current without a separate catch-up.
 
+- **Apps catalog: payment_recovery (78 → 79), new Finance category** — customer payment recovery management for ERPNext v16 (payment commitments, follow-ups, recovery accounts, allocations; MIT). README is minimal — test on a dev bench before proposing.
+
 ### Fixed
 
 - **Roman Urdu pages showed Urdu-script UI chrome** — Material renders its built-in `ur` locale translations for the theme chrome, so on /ur/ pages the search box, language switcher button, skip-link and other labels were in Urdu script (اردو) even though all content is Roman Urdu. Added `overrides/partials/languages/ur.html` (a copy of Material's English strings, shadowing its `ur.html`) so the whole UI stays in English on the Roman Urdu version; verified 0 non-Latin-script characters on every built /ur/ page.
