@@ -4,6 +4,17 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ## Unreleased
 
+### Fixed
+
+- **Dark mode links were unreadable** — links rendered in dark navy
+  on the near-black background (Material 9.8 colours links with
+  `--md-typeset-a-color`, which defaults to the primary colour, not
+  the accent). Dark mode now uses bright teal `#2dd4bf` for links:
+  body links, table links, the active nav/TOC item, heading
+  permalinks, code-that-is-a-link and the footer credit link. The
+  h1 title bar gradient also starts in teal in dark mode (its navy
+  half was invisible), and blockquotes no longer dim their text.
+
 ### Added
 
 - **Page feedback + analytics wiring** — every content page has a
