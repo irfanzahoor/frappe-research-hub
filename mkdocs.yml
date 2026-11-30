@@ -60,6 +60,10 @@ theme:
     - search.highlight
   icon:
     repo: fontawesome/brands/github
+    # Globe instead of Material's default "translate" icon for the
+    # language switcher — the translate icon draws a Latin "A" and a
+    # Devanagari "अ", which must not appear anywhere on this site.
+    alternate: material/earth
 
 # Page feedback (Material's built-in widget, partials/feedback.html):
 # "Was this page helpful?" on every content page. The note on each
