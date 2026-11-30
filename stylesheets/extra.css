@@ -28,6 +28,24 @@
   --md-accent-fg-color--transparent: rgba(45, 212, 191, 0.14);
   --md-gold: #e3b341;
   --md-gold--light: #f0c94e;
+  /* Links: Material 9.8 colours links with --md-typeset-a-color, which
+     defaults to --md-primary-fg-color (dark navy) — NOT the accent.
+     Navy on white is fine in light mode, but navy on the near-black
+     slate background is unreadable. Bright teal in dark mode fixes
+     body links, table links, the active nav/TOC item, heading
+     permalink anchors and code-that-is-a-link in one place. */
+  --md-typeset-a-color: #2dd4bf;
+}
+
+/* Footer credit link in dark mode (it inherits the link colour). */
+[data-md-color-scheme="slate"] .md-footer a {
+  color: #2dd4bf;
+}
+
+/* The h1 title bar in dark mode: the navy half of the gradient is
+   invisible on the dark background, so start it in teal instead. */
+[data-md-color-scheme="slate"] .md-typeset h1::after {
+  background: linear-gradient(90deg, #2dd4bf, var(--md-gold));
 }
 
 /* --- Header ------------------------------------------------------ */
@@ -145,11 +163,11 @@
   box-shadow: 0 1px 3px rgba(10, 36, 83, 0.1);
 }
 
-/* Logical property, so the bar stays on the reading side in any direction. */
+/* Logical property, so the bar stays on the reading side in any direction.
+   No opacity — dimmed text reads as dull, especially in dark mode. */
 .md-typeset blockquote {
   border-inline-start: 3px solid var(--md-accent-fg-color);
   color: inherit;
-  opacity: 0.9;
 }
 
 /* --- Navigation -------------------------------------------------- */
