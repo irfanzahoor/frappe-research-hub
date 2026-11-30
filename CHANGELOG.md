@@ -10,6 +10,10 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Fixed
 
+- **Roman Urdu pages showed Urdu-script UI chrome** — Material renders its built-in `ur` locale translations for the theme chrome, so on /ur/ pages the search box, language switcher button, skip-link and other labels were in Urdu script (اردو) even though all content is Roman Urdu. Added `overrides/partials/languages/ur.html` (a copy of Material's English strings, shadowing its `ur.html`) so the whole UI stays in English on the Roman Urdu version; verified 0 non-Latin-script characters on every built /ur/ page.
+
+### Fixed
+
 - **Dark mode links were unreadable** — links rendered in dark navy
   on the near-black background (Material 9.8 colours links with
   `--md-typeset-a-color`, which defaults to the primary colour, not
