@@ -12,6 +12,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 - **Apps catalog: erpnext-ai-assistant + fizmoh-theme (79 → 81), new Themes category** — voice dictation + AI assistant inside ERPNext Desk (GPL-3.0; needs Whisper large-v3, 3.1 GB, or an external STT service, plus a Claude/Codex CLI login — test on a dev bench first) and a modern ERPNext v16 Desk theme (MIT, v16 only; take a backup first).
 
+- **Apps catalog: erpnext_sri_lanka (81 → 82)** — Sri Lanka localisation for ERPNext + HRMS (EPF/ETF/APIT statutory payroll, VAT returns and tax-invoice print formats, SLIPS and local bank payment exports; MIT). Hours old, 0 stars — test on a dev bench with a sample payroll before proposing; a different app from the October 2026 Marketplace "ERPNext Sri Lankan Localisation".
+
 ### Fixed
 
 - **Roman Urdu pages showed Urdu-script UI chrome** — Material renders its built-in `ur` locale translations for the theme chrome, so on /ur/ pages the search box, language switcher button, skip-link and other labels were in Urdu script (اردو) even though all content is Roman Urdu. Added `overrides/partials/languages/ur.html` (a copy of Material's English strings, shadowing its `ur.html`) so the whole UI stays in English on the Roman Urdu version; verified 0 non-Latin-script characters on every built /ur/ page.

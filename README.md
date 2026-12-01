@@ -23,7 +23,7 @@ By [Muhammad Irfaan](https://www.linkedin.com/in/irfan-zahoor555/) — Full-Stac
 | [Learn: Frappe Framework](learn/framework/README.md) | Developers — beginner to advanced | Bench, DocTypes, Server & Client Scripts, APIs, Reports, Permissions, Workflows |
 | [Learn: ERPNext Modules](learn/erpnext/README.md) | Implementers, consultants, business users | Accounting, Stock, Manufacturing, Selling, Buying, HR, CRM, Projects, Assets, Helpdesk |
 | [Research: What changed 2024–2026](research/history-2024-2026.md) | Everyone catching up | 18 major changes, Nov 2024–Nov 2026, each with a "How we can use it" line |
-| [Research: Apps Catalog — 81 apps](research/apps-catalog.md) | Developers & implementers | 81 useful apps in 14 categories, with GitHub links, install commands & benefit lines |
+| [Research: Apps Catalog — 82 apps](research/apps-catalog.md) | Developers & implementers | 82 useful apps in 14 categories, with GitHub links, install commands & benefit lines |
 | [Guides](guides/README.md) | Teams doing real projects | Upgrade paths, go-live checklists, common mistakes |
 
 ## How this hub is organised
@@ -58,7 +58,7 @@ mistakes, Upgrade v14 → v15 → v16, Go-live checklist, Choosing apps,
 Practice project, Troubleshooting, Case studies, Cheat sheets,
 Interview prep, Glossary).
 Research (history +
-81-app catalog) is current as of 1 Dec 2026 and updated daily from the Frappe/ERPNext updates. Every lesson and guide
+82-app catalog) is current as of 1 Dec 2026 and updated daily from the Frappe/ERPNext updates. Every lesson and guide
 page has a Comments section (giscus, backed by GitHub Discussions) —
 once the giscus app is installed on the repo, ask a question right
 under the page you are reading — and a "Was this page helpful?"

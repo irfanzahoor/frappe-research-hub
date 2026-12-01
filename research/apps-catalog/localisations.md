@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 11 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 12 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -57,5 +57,10 @@
 - **What/why:** Swiss/DACH accounting and compliance.
 - **How we can use it:** offer it to Swiss/Austrian/German clients as part of a DACH package with the German app.
 - **GitHub:** https://github.com/dokos-io/dach — `bench get-app https://github.com/dokos-io/dach`
+
+### ERPNext Sri Lanka (Hashnate) — Sri Lanka payroll, VAT & bank payments
+- **What/why:** Sri Lanka localisation for ERPNext + HRMS — EPF, ETF and APIT statutory payroll, EPF C-Form / ETF Return / APIT Schedule reports, VAT settings and returns with Sri Lanka tax-invoice print formats, and SLIPS/COMBANK/SAMPATH/HNB/BOC bank payment exports. MIT, requires ERPNext. (Hours old, 0 stars — test on staging before proposing; a different app from the October 2026 Marketplace "ERPNext Sri Lankan Localisation".)
+- **How we can use it:** offer it to Sri Lankan clients or South-Asian businesses with Sri Lanka payroll — statutory payroll and bank exports are the hard requirements that win a localisation deal.
+- **GitHub:** https://github.com/sivathees/erpnext_sri_lanka — `bench get-app https://github.com/sivathees/erpnext_sri_lanka`
 
 ---
