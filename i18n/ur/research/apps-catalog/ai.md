@@ -1,6 +1,6 @@
 # AI Tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 11 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 12 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -57,5 +57,10 @@
 - **What/why:** QuickBooks Online company ko full history ke saath ERPNext mein migrate karta hai, QuickBooks ke apne numbers se verify karke (CLI pehle har document ko dry-run karta hai); phir AI agents books par kaam karte hain — by default read-only, likhte sirf us proposal se hain jo koi shakhs ERPNext mein approve kare.
 - **Hum isay kaise istemal kar sakte hain:** hamari QuickBooks-to-ERPNext migration offer ko verified full-history tool mil gaya, plus safe "AI bookkeeper" upsell — migration clients jeetne ke liye strong demo.
 - **GitHub:** https://github.com/nschwermann/erpnext-agent-tools — Frappe app `frappe_app/` mein hai (app `agent_tools`); migration CLI `eat`, repo README ke mutabiq (MIT)
+
+### erpnext-ai-assistant (Desk Dictation) — ERPNext Desk ke andar voice dictation + AI assistant
+- **What/why:** Desk ke andar bol kar ya likh kar kaam karein; optional AI assistant task samajh kar leads aur quotes tayyar karta hai — Confirm kiye baghair kuch create nahi hota, quotations draft hi rehti hain.
+- **Hum isay kaise istemal kar sakte hain:** sales-heavy clients ko voice-to-lead/quote capture demo karein — visit note bol kar draft lead banwayein aur confirm karein; field sales teams ke liye chhota AI add-on offer karein.
+- **GitHub:** https://github.com/BrasidasVI/erpnext-ai-assistant — `bench get-app https://github.com/BrasidasVI/erpnext-ai-assistant.git` (GPL-3.0; Whisper large-v3, 3.1 GB, ya external STT service chahiye, plus Claude/Codex CLI login — pehle dev bench par test karein)
 
 ---

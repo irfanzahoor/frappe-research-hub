@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 11 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 12 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -57,5 +57,10 @@
 - **What/why:** migrates a QuickBooks Online company to ERPNext with full history, verified against QuickBooks' own numbers (CLI dry-runs every document first); AI agents then work the books read-only by default, writing only through proposals a person approves.
 - **How we can use it:** our QuickBooks-to-ERPNext migration offer gets a verified full-history tool plus a safe "AI bookkeeper" upsell — strong demo for winning migration clients.
 - **GitHub:** https://github.com/nschwermann/erpnext-agent-tools — Frappe app in `frappe_app/` (app `agent_tools`); migration CLI `eat` per the repo README (MIT)
+
+### erpnext-ai-assistant (Desk Dictation) — voice dictation + AI assistant inside ERPNext Desk
+- **What/why:** dictate or type inside Desk; an optional AI assistant works out the task and prepares leads and quotes — nothing is created until you Confirm, quotations stay drafts.
+- **How we can use it:** demo voice-to-lead/quote capture to sales-heavy clients — dictate a visit note, get a draft lead to confirm; offer it as a small AI add-on for field sales teams.
+- **GitHub:** https://github.com/BrasidasVI/erpnext-ai-assistant — `bench get-app https://github.com/BrasidasVI/erpnext-ai-assistant.git` (GPL-3.0; needs Whisper large-v3, 3.1 GB, or an external STT service, plus a Claude/Codex CLI login — test on a dev bench first)
 
 ---
