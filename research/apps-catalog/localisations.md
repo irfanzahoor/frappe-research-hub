@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 12 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 13 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -62,5 +62,10 @@
 - **What/why:** Sri Lanka localisation for ERPNext + HRMS — EPF, ETF and APIT statutory payroll, EPF C-Form / ETF Return / APIT Schedule reports, VAT settings and returns with Sri Lanka tax-invoice print formats, and SLIPS/COMBANK/SAMPATH/HNB/BOC bank payment exports. MIT, requires ERPNext. (Hours old, 0 stars — test on staging before proposing; a different app from the October 2026 Marketplace "ERPNext Sri Lankan Localisation".)
 - **How we can use it:** offer it to Sri Lankan clients or South-Asian businesses with Sri Lanka payroll — statutory payroll and bank exports are the hard requirements that win a localisation deal.
 - **GitHub:** https://github.com/sivathees/erpnext_sri_lanka — `bench get-app https://github.com/sivathees/erpnext_sri_lanka`
+
+### erp_enhancements — Arabic base for Frappe / ERPNext v16
+- **What/why:** Almarai font served locally (works offline), Arabic wording of core Frappe/ERPNext/HRMS/Insights strings, an RTL chart fix and small Desk improvements — Arabic-ready ERPNext in one install, no core edits. MIT, v16 only.
+- **How we can use it:** install it on every demo for Arabic-speaking prospects and add it to the standard checklist for Middle East implementations — it makes ERPNext look built for them.
+- **GitHub:** https://github.com/ahmadibrahimdev47/erp_enhancements — `bench get-app https://github.com/ahmadibrahimdev47/erp_enhancements.git`
 
 ---

@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 12 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 14 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -62,5 +62,15 @@
 - **What/why:** dictate or type inside Desk; an optional AI assistant works out the task and prepares leads and quotes — nothing is created until you Confirm, quotations stay drafts.
 - **How we can use it:** demo voice-to-lead/quote capture to sales-heavy clients — dictate a visit note, get a draft lead to confirm; offer it as a small AI add-on for field sales teams.
 - **GitHub:** https://github.com/BrasidasVI/erpnext-ai-assistant — `bench get-app https://github.com/BrasidasVI/erpnext-ai-assistant.git` (GPL-3.0; needs Whisper large-v3, 3.1 GB, or an external STT service, plus a Claude/Codex CLI login — test on a dev bench first)
+
+### frappe_voice_ai — conversational payment reminders: AI voice agents phone customers about overdue invoices
+- **What/why:** build a voice agent in ERPNext (ElevenLabs or Bolna); it dials the customer through a Plivo SIP trunk, verifies them, looks up the invoice and extracts the outcome plus any promised payment date — transcript, audio and a follow-up ToDo stay in ERPNext.
+- **How we can use it:** offer "AI collections" as a paid add-on to clients with receivables trouble — pilot it on our own overdue invoices first, then sell the same setup.
+- **GitHub:** https://github.com/Sandeepambala/frappe_voice_ai — non-standard install: `bench get-app https://github.com/Sandeepambala/frappe_voice_ai.git`, then `env/bin/python -m pip install -e apps/frappe_voice_ai`, add to `sites/apps.txt`, then `install-app frappe_voice_ai` (no licence stated; needs an ElevenLabs key + Plivo number — test on a dev bench first)
+
+### frappe-flow-batch — run Frappe Flow agents on documents selected from Desk
+- **What/why:** pick up to 25 rows in a Desk list (or a saved form) and run a Flow agent on all of them — Actions → Process with Flow — with live per-document progress under Flow → Batches. Turns Flow from one-document-at-a-time into batch processing.
+- **How we can use it:** pair it with the v16.62.0 Flow builder in demos — build the flow, then run it on a batch of draft invoices and show the live receipts; offer batch agent runs as part of an AI-automation package.
+- **GitHub:** https://github.com/aXeTech-NL/frappe-flow-batch — `bench get-app --branch feat/run-selected-trigger https://github.com/aXeTech-NL/frappe-flow-batch.git` (Apache-2.0; needs Frappe v16.60.2+ with native Flow — install from the feature branch until PR #2 is merged)
 
 ---

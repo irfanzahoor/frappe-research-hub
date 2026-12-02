@@ -1,6 +1,6 @@
 # CRM & Support — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 4 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 5 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 **Baselines:** **Frappe CRM** (official) — https://github.com/frappe/crm, `bench get-app https://github.com/frappe/crm` — leads/deals, Kanban pipeline, ERPNext invoicing link. **Frappe Helpdesk** (official) — https://github.com/frappe/helpdesk, `bench get-app https://github.com/frappe/helpdesk` (v14/v15/v16) — email tickets, SLAs, assignment rules, customer portal, knowledge base. **How we can use them:** make CRM the default sales app instead of ERPNext's legacy CRM module, and Helpdesk the default desk for any client whose support runs on a shared inbox (unlimited agents, no per-seat fee).
@@ -24,5 +24,10 @@
 - **What/why:** links GitHub issues, PRs, comments and commits with Helpdesk tickets — no copy-pasting between helpdesk and repo.
 - **How we can use it:** use it for NexTash's own support flow and offer it to software-company clients who run Helpdesk.
 - **GitHub:** no public repo verified — Marketplace only (https://cloud.frappe.io/marketplace)
+
+### sales_commission_management — complete sales-commission engine
+- **What/why:** multi-tier commission plans, rules and slabs; contributor pools splitting commissions across sales persons/partners; accrual and collection-based tracking; automatic clawbacks on returns; settlements with GL reconciliation; 15+ reports. 124 test functions; neutralises native commissions so nothing is double-counted. MIT.
+- **How we can use it:** propose it instead of a custom build the next time a sales-heavy client asks for commissions beyond ERPNext's native fields — test the accrual → settlement flow on a dev bench with their real commission structure first.
+- **GitHub:** https://github.com/Manaa-Soft/sales_commission_management — `bench get-app https://github.com/Manaa-Soft/sales_commission_management.git` (author's expanded features are on the `feature/improvment_commission` branch — test before proposing)
 
 ---

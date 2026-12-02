@@ -14,6 +14,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 - **Apps catalog: erpnext_sri_lanka (81 → 82)** — Sri Lanka localisation for ERPNext + HRMS (EPF/ETF/APIT statutory payroll, VAT returns and tax-invoice print formats, SLIPS and local bank payment exports; MIT). Hours old, 0 stars — test on a dev bench with a sample payroll before proposing; a different app from the October 2026 Marketplace "ERPNext Sri Lankan Localisation".
 
+- **Apps catalog: frappe_voice_ai + frappe-flow-batch + erp_enhancements + sales_commission_management (82 → 86)** — conversational payment reminders via AI voice agents (ElevenLabs/Bolna + Plivo; no licence stated, needs an ElevenLabs key + Plivo number, non-standard install — test on a dev bench first) and batch runs for Frappe Flow agents (Apache-2.0; needs Frappe v16.60.2+, install from the `feat/run-selected-trigger` branch until PR #2 merges) to AI (12 → 14); an Arabic base for Frappe/ERPNext v16 — local Almarai font, Arabic wording, RTL fix (MIT, v16 only) to Localisations (12 → 13); and a complete sales-commission engine — multi-tier plans, contributor pools, accruals, clawbacks, GL reconciliation, 124 tests (MIT) to CRM & Support (4 → 5).
+
 ### Fixed
 
 - **Roman Urdu pages showed Urdu-script UI chrome** — Material renders its built-in `ur` locale translations for the theme chrome, so on /ur/ pages the search box, language switcher button, skip-link and other labels were in Urdu script (اردو) even though all content is Roman Urdu. Added `overrides/partials/languages/ur.html` (a copy of Material's English strings, shadowing its `ur.html`) so the whole UI stays in English on the Roman Urdu version; verified 0 non-Latin-script characters on every built /ur/ page.

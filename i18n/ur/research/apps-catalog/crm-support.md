@@ -1,6 +1,6 @@
 # CRM & Support — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 4 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 5 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 **Baselines:** **Frappe CRM** (official) — https://github.com/frappe/crm, `bench get-app https://github.com/frappe/crm` — leads/deals, Kanban pipeline, ERPNext invoicing link. **Frappe Helpdesk** (official) — https://github.com/frappe/helpdesk, `bench get-app https://github.com/frappe/helpdesk` (v14/v15/v16) — email tickets, SLAs, assignment rules, customer portal, knowledge base. **How we can use them:** CRM ko ERPNext ke legacy CRM module ki bajaye default sales app banayein, aur Helpdesk ko kisi bhi client ka default desk banayein jis ki support shared inbox par chalti hai (unlimited agents, no per-seat fee).
@@ -24,5 +24,10 @@
 - **What/why:** GitHub issues, PRs, comments aur commits ko Helpdesk tickets ke saath link karta hai — helpdesk aur repo ke darmiyan copy-paste nahi.
 - **Hum isay kaise istemal kar sakte hain:** NexTash ke apne support flow ke liye use karein aur un software-company clients ko offer karein jo Helpdesk chalate hain.
 - **GitHub:** no public repo verified — Marketplace only (https://cloud.frappe.io/marketplace)
+
+### sales_commission_management — mukammal sales-commission engine
+- **What/why:** multi-tier commission plans, rules aur slabs; contributor pools jo commission sales persons/partners mein split karte hain; accrual aur collection-based tracking; returns par automatic clawbacks; GL reconciliation ke saath settlements; 15+ reports. 124 test functions; native commissions ko neutralise karta hai taake double-counting na ho. MIT.
+- **Hum isay kaise istemal kar sakte hain:** agle sales-heavy client ko native fields se aagay commission chahiye ho to custom build ki bajaye ye propose karein — pehle un ki real commission structure ke saath dev bench par accrual → settlement flow test karein.
+- **GitHub:** https://github.com/Manaa-Soft/sales_commission_management — `bench get-app https://github.com/Manaa-Soft/sales_commission_management.git` (author ki expanded features `feature/improvment_commission` branch par hain — propose karne se pehle test karein)
 
 ---
