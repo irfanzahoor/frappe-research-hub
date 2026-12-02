@@ -3125,6 +3125,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#launch_check-read-only-go-live-readiness-checks-for-erpnext-v16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        launch_check — read-only go-live readiness checks for ERPNext v16
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3503,6 +3514,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#launch_check-read-only-go-live-readiness-checks-for-erpnext-v16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        launch_check — read-only go-live readiness checks for ERPNext v16
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3538,7 +3560,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 9 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 10 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3593,6 +3615,12 @@
 <li><strong>What/why:</strong> scans the site's whitelisted API methods and serves interactive Swagger UI docs — try endpoints, see request/response shapes, share API docs with anyone integrating against the site.</li>
 <li><strong>How we can use it:</strong> put it on every client project with a mobile app, website or third-party integration — "what APIs does the site expose?" gets a live browsable answer instead of a stale document.</li>
 <li><strong>GitHub:</strong> https://github.com/jaihindkushwah/frappe_swagger_ui — <code>bench get-app https://github.com/jaihindkushwah/frappe_swagger_ui.git</code> (MIT, Frappe v15/v16)</li>
+</ul>
+<h3 id="launch_check-read-only-go-live-readiness-checks-for-erpnext-v16">launch_check — read-only go-live readiness checks for ERPNext v16<a class="headerlink" href="#launch_check-read-only-go-live-readiness-checks-for-erpnext-v16" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> a Launch Readiness report that checks opening balances, company defaults, stock valuation, duplicate masters and draft documents before a site posts real transactions — each check Pass, Warning or Blocker. Read-only, it changes nothing. MIT.</li>
+<li><strong>How we can use it:</strong> run it on every client site the day before go-live and fix the Blockers first — make it a standard step in the NexTash go-live checklist.</li>
+<li><strong>GitHub:</strong> https://github.com/s1dharthpv/launch_check — <code>bench get-app https://github.com/s1dharthpv/launch_check --branch develop</code> (MIT; brand-new, 0 stars — tested only on a small demo company with the Indian chart of accounts; reports ignore per-user company permissions)</li>
 </ul>
 <hr />
 

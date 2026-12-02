@@ -3125,6 +3125,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#launch_check-erpnext-v16-ke-liye-read-only-go-live-readiness-checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        launch_check — ERPNext v16 ke liye read-only go-live readiness checks
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3503,6 +3514,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#launch_check-erpnext-v16-ke-liye-read-only-go-live-readiness-checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        launch_check — ERPNext v16 ke liye read-only go-live readiness checks
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3538,7 +3560,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 9 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 10 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3593,6 +3615,12 @@
 <li><strong>What/why:</strong> site ke whitelisted API methods ko scan karke un ki interactive Swagger UI documentation serve karta hai — endpoints try karein, request/response shapes dekhein, aur API docs un sab ke saath share karein jo site se integrate kar rahe hain.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> har client project par lagayein jis mein mobile app, website ya third-party integration ho — "site kaun se APIs expose karti hai?" ka live, browsable jawab mil jata hai, stale document ki bajaye.</li>
 <li><strong>GitHub:</strong> https://github.com/jaihindkushwah/frappe_swagger_ui — <code>bench get-app https://github.com/jaihindkushwah/frappe_swagger_ui.git</code> (MIT, Frappe v15/v16)</li>
+</ul>
+<h3 id="launch_check-erpnext-v16-ke-liye-read-only-go-live-readiness-checks">launch_check — ERPNext v16 ke liye read-only go-live readiness checks<a class="headerlink" href="#launch_check-erpnext-v16-ke-liye-read-only-go-live-readiness-checks" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> Launch Readiness report jo real transactions se pehle opening balances, company defaults, stock valuation, duplicate masters aur draft documents check karti hai — har check Pass, Warning ya Blocker. Read-only hai, kuch change nahi karti. MIT.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> har client site par go-live se ek din pehle run karein aur Blockers pehle fix karein — NexTash go-live checklist ka standard step bana dein.</li>
+<li><strong>GitHub:</strong> https://github.com/s1dharthpv/launch_check — <code>bench get-app https://github.com/s1dharthpv/launch_check --branch develop</code> (MIT; bilkul naya, 0 stars — sirf chhoti demo company aur Indian chart of accounts par tested; reports per-user company permissions apply nahi karti)</li>
 </ul>
 <hr />
 
