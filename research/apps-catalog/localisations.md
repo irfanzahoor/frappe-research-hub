@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 13 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 14 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -67,5 +67,10 @@
 - **What/why:** Almarai font served locally (works offline), Arabic wording of core Frappe/ERPNext/HRMS/Insights strings, an RTL chart fix and small Desk improvements — Arabic-ready ERPNext in one install, no core edits. MIT, v16 only.
 - **How we can use it:** install it on every demo for Arabic-speaking prospects and add it to the standard checklist for Middle East implementations — it makes ERPNext look built for them.
 - **GitHub:** https://github.com/ahmadibrahimdev47/erp_enhancements — `bench get-app https://github.com/ahmadibrahimdev47/erp_enhancements.git`
+
+### alad-frappe — Alad payment gateway for Ethiopia (Telebirr, CBE, bank payments)
+- **What/why:** adds Alad as a payment gateway to Frappe/ERPNext v15/v16 — customers pay Payment Requests with Telebirr, CBE and other Ethiopian banks and wallets; Alad confirms each payment before ERPNext records it, and the webhook payload is never trusted. MIT, tests + CI. ETB only.
+- **How we can use it:** offer it to Ethiopian clients that take online payments — a ready-made Telebirr/CBE gateway instead of a custom integration per client.
+- **GitHub:** https://github.com/aladpay/alad-frappe — `bench get-app https://github.com/aladpay/alad-frappe` (MIT; brand-new, 0 stars — needs the Payments app + an Alad API key; ETB only)
 
 ---

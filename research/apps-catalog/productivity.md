@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 9 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 10 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -47,5 +47,10 @@
 - **What/why:** contracts with a counterparty portal API, built with CI (install + unit tests on every push) and Frappe Semgrep linting.
 - **How we can use it:** offer it to clients who still track supplier and customer contracts in spreadsheets — the counterparty portal lets the other side see their contract without email chains.
 - **GitHub:** https://github.com/susan2610/contract_management — `bench get-app https://github.com/susan2610/contract_management --branch develop` (MIT)
+
+### lily-productivity — ERPNext enhancement suite: toolbar, themes, direct payment vouchers
+- **What/why:** a universal toolbar with 37 context-sensitive functions, a Theme Manager with 10 presets, and a Direct Payment Voucher for cash/bank/cheque expense payments that posts native Journal Entries with duplicate protection. MIT, tested on v16.61.0.
+- **How we can use it:** try the Direct Payment Voucher on the dev bench for small cash expenses — one-screen expense payments with native accounting; if it holds up, add it to the standard site setup for accounts-heavy clients.
+- **GitHub:** https://github.com/Nuwankcs/lily-productivity — `bench get-app https://github.com/Nuwankcs/lily-productivity.git` (MIT; brand-new, 0 stars — test on a dev bench first; Direct Payment Voucher is company-currency only, no foreign currency, does not settle invoices)
 
 ---

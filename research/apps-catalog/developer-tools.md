@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 9 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 10 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -47,5 +47,10 @@
 - **What/why:** scans the site's whitelisted API methods and serves interactive Swagger UI docs — try endpoints, see request/response shapes, share API docs with anyone integrating against the site.
 - **How we can use it:** put it on every client project with a mobile app, website or third-party integration — "what APIs does the site expose?" gets a live browsable answer instead of a stale document.
 - **GitHub:** https://github.com/jaihindkushwah/frappe_swagger_ui — `bench get-app https://github.com/jaihindkushwah/frappe_swagger_ui.git` (MIT, Frappe v15/v16)
+
+### launch_check — read-only go-live readiness checks for ERPNext v16
+- **What/why:** a Launch Readiness report that checks opening balances, company defaults, stock valuation, duplicate masters and draft documents before a site posts real transactions — each check Pass, Warning or Blocker. Read-only, it changes nothing. MIT.
+- **How we can use it:** run it on every client site the day before go-live and fix the Blockers first — make it a standard step in the NexTash go-live checklist.
+- **GitHub:** https://github.com/s1dharthpv/launch_check — `bench get-app https://github.com/s1dharthpv/launch_check --branch develop` (MIT; brand-new, 0 stars — tested only on a small demo company with the Indian chart of accounts; reports ignore per-user company permissions)
 
 ---

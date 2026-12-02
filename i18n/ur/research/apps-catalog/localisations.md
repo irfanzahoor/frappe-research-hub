@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 13 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 14 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -67,5 +67,10 @@
 - **What/why:** Almarai font app se hi serve hota hai (offline bhi chalta hai), core Frappe/ERPNext/HRMS/Insights strings ki Arabic wording, RTL chart fix aur chhoti Desk improvements — ek install mein Arabic-ready ERPNext, core mein koi change nahi. MIT, sirf v16.
 - **Hum isay kaise istemal kar sakte hain:** Arabic-speaking prospects ke har demo par install karein aur Middle East implementations ki standard checklist mein shamil karein — ERPNext un ke liye bana hua lagta hai.
 - **GitHub:** https://github.com/ahmadibrahimdev47/erp_enhancements — `bench get-app https://github.com/ahmadibrahimdev47/erp_enhancements.git`
+
+### alad-frappe — Ethiopia ke liye Alad payment gateway (Telebirr, CBE, bank payments)
+- **What/why:** Frappe/ERPNext v15/v16 mein Alad payment gateway — customers Payment Requests Telebirr, CBE aur doosre Ethiopian banks aur wallets se pay kar sakte hain; Alad har payment bank/wallet se confirm karta hai phir ERPNext record karta hai, aur webhook payload par kabhi trust nahi karta. MIT, tests + CI ke saath. Sirf ETB.
+- **Hum isay kaise istemal kar sakte hain:** Ethiopian clients ko offer karein jo online payments lete hain — har client ke liye custom integration ki bajaye tayyar Telebirr/CBE gateway.
+- **GitHub:** https://github.com/aladpay/alad-frappe — `bench get-app https://github.com/aladpay/alad-frappe` (MIT; bilkul naya, 0 stars — Payments app + Alad API key chahiye; sirf ETB)
 
 ---

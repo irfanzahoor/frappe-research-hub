@@ -1,5 +1,5 @@
 ---
-description: "14 categories mein 86 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
+description: "14 categories mein 91 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -21,11 +21,11 @@ description: "14 categories mein 86 waqai useful Frappe aur ERPNext apps — har
 - [Manufacturing](apps-catalog/manufacturing.md) — 4 apps: garments, gold, planning, agriculture
 - [E-commerce](apps-catalog/ecommerce.md) — 3 apps: Shopify, WooCommerce sync
 - [Integrations](apps-catalog/integrations.md) — 12 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking
-- [Localisations](apps-catalog/localisations.md) — 13 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic
-- [Developer Tools](apps-catalog/developer-tools.md) — 9 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs
-- [Productivity](apps-catalog/productivity.md) — 9 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts
+- [Localisations](apps-catalog/localisations.md) — 14 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic
+- [Developer Tools](apps-catalog/developer-tools.md) — 10 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs
+- [Productivity](apps-catalog/productivity.md) — 10 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts
 - [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)
-- [Themes](apps-catalog/themes.md) — 1 app: modern ERPNext v16 Desk themes
+- [Themes](apps-catalog/themes.md) — 3 apps: modern ERPNext v16 Desk themes
 
 ## Gaps — jin ka pata hona chahiye
 

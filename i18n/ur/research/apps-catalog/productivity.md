@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 9 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 10 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -47,5 +47,10 @@
 - **What/why:** contracts, counterparty portal API ke saath; CI ke saath bana hai (har push par install + unit tests) aur Frappe Semgrep linting.
 - **Hum isay kaise istemal kar sakte hain:** un clients ko offer karein jo supplier aur customer contracts abhi bhi spreadsheets mein track karte hain — counterparty portal se doosri party apna contract email chains ke baghair dekh sakti hai.
 - **GitHub:** https://github.com/susan2610/contract_management — `bench get-app https://github.com/susan2610/contract_management --branch develop` (MIT)
+
+### lily-productivity — ERPNext enhancement suite: toolbar, themes, direct payment vouchers
+- **What/why:** universal toolbar 37 context-sensitive functions ke saath, 10 presets wala Theme Manager, aur Direct Payment Voucher — cash/bank/cheque expense payments jo native Journal Entries post karte hain, duplicate protection ke saath. MIT, v16.61.0 par tested.
+- **Hum isay kaise istemal kar sakte hain:** dev bench par Direct Payment Voucher se chhoti cash expenses try karein — ek screen mein expense payments, accounting native; agar theek chale to accounts-heavy clients ki standard site setup mein shamil karein.
+- **GitHub:** https://github.com/Nuwankcs/lily-productivity — `bench get-app https://github.com/Nuwankcs/lily-productivity.git` (MIT; bilkul naya, 0 stars — pehle dev bench par test karein; Direct Payment Voucher sirf company currency mein, foreign currency nahi, invoices settle nahi karta)
 
 ---

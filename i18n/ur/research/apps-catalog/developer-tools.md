@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 9 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 10 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -47,5 +47,10 @@
 - **What/why:** site ke whitelisted API methods ko scan karke un ki interactive Swagger UI documentation serve karta hai — endpoints try karein, request/response shapes dekhein, aur API docs un sab ke saath share karein jo site se integrate kar rahe hain.
 - **Hum isay kaise istemal kar sakte hain:** har client project par lagayein jis mein mobile app, website ya third-party integration ho — "site kaun se APIs expose karti hai?" ka live, browsable jawab mil jata hai, stale document ki bajaye.
 - **GitHub:** https://github.com/jaihindkushwah/frappe_swagger_ui — `bench get-app https://github.com/jaihindkushwah/frappe_swagger_ui.git` (MIT, Frappe v15/v16)
+
+### launch_check — ERPNext v16 ke liye read-only go-live readiness checks
+- **What/why:** Launch Readiness report jo real transactions se pehle opening balances, company defaults, stock valuation, duplicate masters aur draft documents check karti hai — har check Pass, Warning ya Blocker. Read-only hai, kuch change nahi karti. MIT.
+- **Hum isay kaise istemal kar sakte hain:** har client site par go-live se ek din pehle run karein aur Blockers pehle fix karein — NexTash go-live checklist ka standard step bana dein.
+- **GitHub:** https://github.com/s1dharthpv/launch_check — `bench get-app https://github.com/s1dharthpv/launch_check --branch develop` (MIT; bilkul naya, 0 stars — sirf chhoti demo company aur Indian chart of accounts par tested; reports per-user company permissions apply nahi karti)
 
 ---
