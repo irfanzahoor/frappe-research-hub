@@ -2930,6 +2930,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#sales_commission_management-mukammal-sales-commission-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sales_commission_management — mukammal sales-commission engine
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3393,6 +3404,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#sales_commission_management-mukammal-sales-commission-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sales_commission_management — mukammal sales-commission engine
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3428,7 +3450,7 @@
 
 <h1 id="crm-support-frappe-erpnext-apps">CRM &amp; Support — Frappe / ERPNext Apps<a class="headerlink" href="#crm-support-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 4 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 5 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <p><strong>Baselines:</strong> <strong>Frappe CRM</strong> (official) — https://github.com/frappe/crm, <code>bench get-app https://github.com/frappe/crm</code> — leads/deals, Kanban pipeline, ERPNext invoicing link. <strong>Frappe Helpdesk</strong> (official) — https://github.com/frappe/helpdesk, <code>bench get-app https://github.com/frappe/helpdesk</code> (v14/v15/v16) — email tickets, SLAs, assignment rules, customer portal, knowledge base. <strong>How we can use them:</strong> CRM ko ERPNext ke legacy CRM module ki bajaye default sales app banayein, aur Helpdesk ko kisi bhi client ka default desk banayein jis ki support shared inbox par chalti hai (unlimited agents, no per-seat fee).</p>
 <h3 id="wati-integration-whatsapp-business-api-via-wati-for-crm-follow-ups">WATI Integration — WhatsApp Business API via WATI, for CRM follow-ups<a class="headerlink" href="#wati-integration-whatsapp-business-api-via-wati-for-crm-follow-ups" title="Permanent link">&para;</a></h3>
@@ -3454,6 +3476,12 @@
 <li><strong>What/why:</strong> GitHub issues, PRs, comments aur commits ko Helpdesk tickets ke saath link karta hai — helpdesk aur repo ke darmiyan copy-paste nahi.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> NexTash ke apne support flow ke liye use karein aur un software-company clients ko offer karein jo Helpdesk chalate hain.</li>
 <li><strong>GitHub:</strong> no public repo verified — Marketplace only (https://cloud.frappe.io/marketplace)</li>
+</ul>
+<h3 id="sales_commission_management-mukammal-sales-commission-engine">sales_commission_management — mukammal sales-commission engine<a class="headerlink" href="#sales_commission_management-mukammal-sales-commission-engine" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> multi-tier commission plans, rules aur slabs; contributor pools jo commission sales persons/partners mein split karte hain; accrual aur collection-based tracking; returns par automatic clawbacks; GL reconciliation ke saath settlements; 15+ reports. 124 test functions; native commissions ko neutralise karta hai taake double-counting na ho. MIT.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> agle sales-heavy client ko native fields se aagay commission chahiye ho to custom build ki bajaye ye propose karein — pehle un ki real commission structure ke saath dev bench par accrual → settlement flow test karein.</li>
+<li><strong>GitHub:</strong> https://github.com/Manaa-Soft/sales_commission_management — <code>bench get-app https://github.com/Manaa-Soft/sales_commission_management.git</code> (author ki expanded features <code>feature/improvment_commission</code> branch par hain — propose karne se pehle test karein)</li>
 </ul>
 <hr />
 

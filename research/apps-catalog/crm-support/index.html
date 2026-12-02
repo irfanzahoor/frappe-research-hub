@@ -2930,6 +2930,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#sales_commission_management-complete-sales-commission-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sales_commission_management — complete sales-commission engine
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3393,6 +3404,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#sales_commission_management-complete-sales-commission-engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sales_commission_management — complete sales-commission engine
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3428,7 +3450,7 @@
 
 <h1 id="crm-support-frappe-erpnext-apps">CRM &amp; Support — Frappe / ERPNext Apps<a class="headerlink" href="#crm-support-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 4 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 5 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <p><strong>Baselines:</strong> <strong>Frappe CRM</strong> (official) — https://github.com/frappe/crm, <code>bench get-app https://github.com/frappe/crm</code> — leads/deals, Kanban pipeline, ERPNext invoicing link. <strong>Frappe Helpdesk</strong> (official) — https://github.com/frappe/helpdesk, <code>bench get-app https://github.com/frappe/helpdesk</code> (v14/v15/v16) — email tickets, SLAs, assignment rules, customer portal, knowledge base. <strong>How we can use them:</strong> make CRM the default sales app instead of ERPNext's legacy CRM module, and Helpdesk the default desk for any client whose support runs on a shared inbox (unlimited agents, no per-seat fee).</p>
 <h3 id="wati-integration-whatsapp-business-api-via-wati-for-crm-follow-ups">WATI Integration — WhatsApp Business API via WATI, for CRM follow-ups<a class="headerlink" href="#wati-integration-whatsapp-business-api-via-wati-for-crm-follow-ups" title="Permanent link">&para;</a></h3>
@@ -3454,6 +3476,12 @@
 <li><strong>What/why:</strong> links GitHub issues, PRs, comments and commits with Helpdesk tickets — no copy-pasting between helpdesk and repo.</li>
 <li><strong>How we can use it:</strong> use it for NexTash's own support flow and offer it to software-company clients who run Helpdesk.</li>
 <li><strong>GitHub:</strong> no public repo verified — Marketplace only (https://cloud.frappe.io/marketplace)</li>
+</ul>
+<h3 id="sales_commission_management-complete-sales-commission-engine">sales_commission_management — complete sales-commission engine<a class="headerlink" href="#sales_commission_management-complete-sales-commission-engine" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> multi-tier commission plans, rules and slabs; contributor pools splitting commissions across sales persons/partners; accrual and collection-based tracking; automatic clawbacks on returns; settlements with GL reconciliation; 15+ reports. 124 test functions; neutralises native commissions so nothing is double-counted. MIT.</li>
+<li><strong>How we can use it:</strong> propose it instead of a custom build the next time a sales-heavy client asks for commissions beyond ERPNext's native fields — test the accrual → settlement flow on a dev bench with their real commission structure first.</li>
+<li><strong>GitHub:</strong> https://github.com/Manaa-Soft/sales_commission_management — <code>bench get-app https://github.com/Manaa-Soft/sales_commission_management.git</code> (author's expanded features are on the <code>feature/improvment_commission</code> branch — test before proposing)</li>
 </ul>
 <hr />
 

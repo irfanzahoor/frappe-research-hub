@@ -2878,6 +2878,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe_voice_ai-conversational-payment-reminders-ai-voice-agents-phone-customers-about-overdue-invoices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe_voice_ai — conversational payment reminders: AI voice agents phone customers about overdue invoices
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#frappe-flow-batch-run-frappe-flow-agents-on-documents-selected-from-desk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe-flow-batch — run Frappe Flow agents on documents selected from Desk
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3569,6 +3591,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe_voice_ai-conversational-payment-reminders-ai-voice-agents-phone-customers-about-overdue-invoices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe_voice_ai — conversational payment reminders: AI voice agents phone customers about overdue invoices
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#frappe-flow-batch-run-frappe-flow-agents-on-documents-selected-from-desk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe-flow-batch — run Frappe Flow agents on documents selected from Desk
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3604,7 +3648,7 @@
 
 <h1 id="ai-tools-frappe-erpnext-apps">AI tools — Frappe / ERPNext Apps<a class="headerlink" href="#ai-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 12 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 14 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="erpsmith-ai-dev-copilot-for-erpnext-mcp">ERPSmith — AI dev copilot for ERPNext (MCP)<a class="headerlink" href="#erpsmith-ai-dev-copilot-for-erpnext-mcp" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3677,6 +3721,18 @@
 <li><strong>What/why:</strong> dictate or type inside Desk; an optional AI assistant works out the task and prepares leads and quotes — nothing is created until you Confirm, quotations stay drafts.</li>
 <li><strong>How we can use it:</strong> demo voice-to-lead/quote capture to sales-heavy clients — dictate a visit note, get a draft lead to confirm; offer it as a small AI add-on for field sales teams.</li>
 <li><strong>GitHub:</strong> https://github.com/BrasidasVI/erpnext-ai-assistant — <code>bench get-app https://github.com/BrasidasVI/erpnext-ai-assistant.git</code> (GPL-3.0; needs Whisper large-v3, 3.1 GB, or an external STT service, plus a Claude/Codex CLI login — test on a dev bench first)</li>
+</ul>
+<h3 id="frappe_voice_ai-conversational-payment-reminders-ai-voice-agents-phone-customers-about-overdue-invoices">frappe_voice_ai — conversational payment reminders: AI voice agents phone customers about overdue invoices<a class="headerlink" href="#frappe_voice_ai-conversational-payment-reminders-ai-voice-agents-phone-customers-about-overdue-invoices" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> build a voice agent in ERPNext (ElevenLabs or Bolna); it dials the customer through a Plivo SIP trunk, verifies them, looks up the invoice and extracts the outcome plus any promised payment date — transcript, audio and a follow-up ToDo stay in ERPNext.</li>
+<li><strong>How we can use it:</strong> offer "AI collections" as a paid add-on to clients with receivables trouble — pilot it on our own overdue invoices first, then sell the same setup.</li>
+<li><strong>GitHub:</strong> https://github.com/Sandeepambala/frappe_voice_ai — non-standard install: <code>bench get-app https://github.com/Sandeepambala/frappe_voice_ai.git</code>, then <code>env/bin/python -m pip install -e apps/frappe_voice_ai</code>, add to <code>sites/apps.txt</code>, then <code>install-app frappe_voice_ai</code> (no licence stated; needs an ElevenLabs key + Plivo number — test on a dev bench first)</li>
+</ul>
+<h3 id="frappe-flow-batch-run-frappe-flow-agents-on-documents-selected-from-desk">frappe-flow-batch — run Frappe Flow agents on documents selected from Desk<a class="headerlink" href="#frappe-flow-batch-run-frappe-flow-agents-on-documents-selected-from-desk" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> pick up to 25 rows in a Desk list (or a saved form) and run a Flow agent on all of them — Actions → Process with Flow — with live per-document progress under Flow → Batches. Turns Flow from one-document-at-a-time into batch processing.</li>
+<li><strong>How we can use it:</strong> pair it with the v16.62.0 Flow builder in demos — build the flow, then run it on a batch of draft invoices and show the live receipts; offer batch agent runs as part of an AI-automation package.</li>
+<li><strong>GitHub:</strong> https://github.com/aXeTech-NL/frappe-flow-batch — <code>bench get-app --branch feat/run-selected-trigger https://github.com/aXeTech-NL/frappe-flow-batch.git</code> (Apache-2.0; needs Frappe v16.60.2+ with native Flow — install from the feature branch until PR #2 is merged)</li>
 </ul>
 <hr />
 
