@@ -2883,6 +2883,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../real-estate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Real Estate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ecommerce/" class="md-nav__link">
         
   
@@ -3140,6 +3168,28 @@
     <span class="md-ellipsis">
       
         Ecommerce Core — standalone ecommerce connectors ki shared foundation (Aerele)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#erpnext-shipping-integrations-delivery-note-se-postnl-shipping-labels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        erpnext-shipping-integrations — Delivery Note se PostNL shipping labels
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#express_tally-tally-prime-erpnext-migration-masters-transactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        express_tally — Tally Prime → ERPNext migration (masters + transactions)
       
     </span>
   </a>
@@ -3657,6 +3707,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#erpnext-shipping-integrations-delivery-note-se-postnl-shipping-labels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        erpnext-shipping-integrations — Delivery Note se PostNL shipping labels
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#express_tally-tally-prime-erpnext-migration-masters-transactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        express_tally — Tally Prime → ERPNext migration (masters + transactions)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3692,7 +3764,7 @@
 
 <h1 id="integrations-frappe-erpnext-apps">Integrations — Frappe / ERPNext Apps<a class="headerlink" href="#integrations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 16 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 18 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps">Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)<a class="headerlink" href="#frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3789,6 +3861,18 @@
 <li><strong>What/why:</strong> woh shared foundation jis par Shopify aur Unicommerce apps khari hain — product mapping, integration logs, warehouse mapping, inventory sync, scheduling, customer/address mapping aur shared tax/pricing utilities. GPL-3.0.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> isay har future ecommerce connector (WooCommerce, Daraz) ki base banayein — agla integration aik mahine ki bajaye aik hafte ka kaam ban jata hai.</li>
 <li><strong>GitHub:</strong> https://github.com/aerele/ecommerce-core — <code>bench get-app https://github.com/aerele/ecommerce-core --branch develop</code> (khud connector nahi hai — is ke baad connector app install karein)</li>
+</ul>
+<h3 id="erpnext-shipping-integrations-delivery-note-se-postnl-shipping-labels">erpnext-shipping-integrations — Delivery Note se PostNL shipping labels<a class="headerlink" href="#erpnext-shipping-integrations-delivery-note-se-postnl-shipping-labels" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> ERPNext se seedha carrier shipping labels banata hai, shuru mein PostNL se Netherlands, Belgium aur Germany ke parcels ke liye official PostNL APIs par — Delivery Note se aik click mein label, thermal (A6) printer ke liye bulk print runs, void aur reprint, tracking wapas ERPNext mein, return labels. Carrier-neutral hai — doosri apps carriers add kar sakti hain aur is ke shipping events subscribe kar sakti hain. MIT.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> NL/BE/DE se ship karne wale Europe-facing ecommerce clients ko quote karein; carrier-neutral event design ko Pakistani carrier (TCS, Leopards, M&amp;P) add karne ka template banayein.</li>
+<li><strong>GitHub:</strong> https://github.com/candemiralp/erpnext-shipping-integrations — <code>bench get-app https://github.com/candemiralp/erpnext-shipping-integrations</code> (filhaal sirf PostNL, sirf NL/BE/DE — Europe-facing offer hai, Pakistan ki nahi)</li>
+</ul>
+<h3 id="express_tally-tally-prime-erpnext-migration-masters-transactions">express_tally — Tally Prime → ERPNext migration (masters + transactions)<a class="headerlink" href="#express_tally-tally-prime-erpnext-migration-masters-transactions" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> Tally Prime se ERPNext mein data migrate karta hai Frappe REST API se — masters (Account, Customer, Supplier, Contact, Address) aur transactions (Purchase Invoice, Sales Invoice, Payment Entry, Journal Entry), Tally Prime mein load ki gayi TDL files se driven. laxmantandon/express_tally ka fixed fork hai.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> Tally Prime trial company par poori migration test karein, phir isay fixed-price "Tally → ERPNext migration" service ke tor par bechein — Pakistan/India market mein sab se repeatable lead source hai.</li>
+<li><strong>GitHub:</strong> https://github.com/omthakuralera/express_tally — <code>bench get-app https://github.com/omthakuralera/express_tally</code> (fork hai — README ki install command ab bhi original ki taraf point karti hai; pehle india-compliance install hona chahiye)</li>
 </ul>
 <hr />
 

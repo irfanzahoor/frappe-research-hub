@@ -477,6 +477,13 @@
         <xhtml:link rel="alternate" hreflang="ur" href="https://irfanzahoor.github.io/frappe-research-hub/ur/research/apps-catalog/productivity/"/>
     </url>
     <url>
+        <loc>https://irfanzahoor.github.io/frappe-research-hub/research/apps-catalog/real-estate/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://irfanzahoor.github.io/frappe-research-hub/research/apps-catalog/real-estate/"/>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://irfanzahoor.github.io/frappe-research-hub/ur/research/apps-catalog/real-estate/"/>
+    </url>
+    <url>
         <loc>https://irfanzahoor.github.io/frappe-research-hub/research/apps-catalog/themes/</loc>
         <lastmod>2026-12-03</lastmod>
         <changefreq>daily</changefreq>
@@ -958,6 +965,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="ur" href="https://irfanzahoor.github.io/frappe-research-hub/ur/research/apps-catalog/productivity/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://irfanzahoor.github.io/frappe-research-hub/research/apps-catalog/productivity/"/>
+    </url>
+    <url>
+        <loc>https://irfanzahoor.github.io/frappe-research-hub/ur/research/apps-catalog/real-estate/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ur" href="https://irfanzahoor.github.io/frappe-research-hub/ur/research/apps-catalog/real-estate/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://irfanzahoor.github.io/frappe-research-hub/research/apps-catalog/real-estate/"/>
     </url>
     <url>
         <loc>https://irfanzahoor.github.io/frappe-research-hub/ur/research/apps-catalog/themes/</loc>

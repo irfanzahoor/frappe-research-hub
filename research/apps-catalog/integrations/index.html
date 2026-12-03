@@ -2883,6 +2883,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../real-estate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Real Estate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../ecommerce/" class="md-nav__link">
         
   
@@ -3140,6 +3168,28 @@
     <span class="md-ellipsis">
       
         Ecommerce Core — shared foundation for the standalone ecommerce connectors (Aerele)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#erpnext-shipping-integrations-postnl-shipping-labels-from-the-delivery-note" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        erpnext-shipping-integrations — PostNL shipping labels from the Delivery Note
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#express_tally-tally-prime-erpnext-migration-masters-transactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        express_tally — Tally Prime → ERPNext migration (masters + transactions)
       
     </span>
   </a>
@@ -3657,6 +3707,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#erpnext-shipping-integrations-postnl-shipping-labels-from-the-delivery-note" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        erpnext-shipping-integrations — PostNL shipping labels from the Delivery Note
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#express_tally-tally-prime-erpnext-migration-masters-transactions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        express_tally — Tally Prime → ERPNext migration (masters + transactions)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3692,7 +3764,7 @@
 
 <h1 id="integrations-frappe-erpnext-apps">Integrations — Frappe / ERPNext Apps<a class="headerlink" href="#integrations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 16 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 18 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps">Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)<a class="headerlink" href="#frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3789,6 +3861,18 @@
 <li><strong>What/why:</strong> the shared foundation the Shopify and Unicommerce apps sit on — product mapping, integration logs, warehouse mapping, inventory sync, scheduling, customer/address mapping and shared tax/pricing utilities. GPL-3.0.</li>
 <li><strong>How we can use it:</strong> adopt it as the base for any future ecommerce connector we build (WooCommerce, Daraz) — the next integration becomes a week of work instead of a month.</li>
 <li><strong>GitHub:</strong> https://github.com/aerele/ecommerce-core — <code>bench get-app https://github.com/aerele/ecommerce-core --branch develop</code> (not a connector by itself — install a connector app after it)</li>
+</ul>
+<h3 id="erpnext-shipping-integrations-postnl-shipping-labels-from-the-delivery-note">erpnext-shipping-integrations — PostNL shipping labels from the Delivery Note<a class="headerlink" href="#erpnext-shipping-integrations-postnl-shipping-labels-from-the-delivery-note" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> creates carrier shipping labels directly from ERPNext, starting with PostNL for parcels to the Netherlands, Belgium and Germany via the official PostNL APIs — one-click label from the Delivery Note, bulk print runs for a thermal (A6) printer, void and reprint, tracking polled back into ERPNext, return labels. Carrier-neutral — other apps can add carriers and subscribe to its shipping events. MIT.</li>
+<li><strong>How we can use it:</strong> quote it for Europe-facing ecommerce clients shipping from NL/BE/DE; use the carrier-neutral event design as the template for adding a Pakistani carrier (TCS, Leopards, M&amp;P) the same way.</li>
+<li><strong>GitHub:</strong> https://github.com/candemiralp/erpnext-shipping-integrations — <code>bench get-app https://github.com/candemiralp/erpnext-shipping-integrations</code> (PostNL only for now, NL/BE/DE only — a Europe-facing offer, not a Pakistan one)</li>
+</ul>
+<h3 id="express_tally-tally-prime-erpnext-migration-masters-transactions">express_tally — Tally Prime → ERPNext migration (masters + transactions)<a class="headerlink" href="#express_tally-tally-prime-erpnext-migration-masters-transactions" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> migrates data from Tally Prime to ERPNext over the Frappe REST API — masters (Account, Customer, Supplier, Contact, Address) and transactions (Purchase Invoice, Sales Invoice, Payment Entry, Journal Entry), driven by TDL files loaded in Tally Prime. A fixed fork of laxmantandon/express_tally.</li>
+<li><strong>How we can use it:</strong> test the full migration on a Tally Prime trial company, then sell it as a fixed-price "Tally → ERPNext migration" service — the most repeatable lead source in the Pakistan/India market.</li>
+<li><strong>GitHub:</strong> https://github.com/omthakuralera/express_tally — <code>bench get-app https://github.com/omthakuralera/express_tally</code> (a fork — the README's install command still points at the original; needs india-compliance installed first)</li>
 </ul>
 <hr />
 

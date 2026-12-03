@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://irfanzahoor.github.io/frappe-research-hub/research/apps-catalog/ecommerce/">
       
       
-        <link rel="prev" href="../manufacturing/">
+        <link rel="prev" href="../real-estate/">
       
       
         <link rel="next" href="../integrations/">
@@ -2880,6 +2880,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../real-estate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Real Estate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -2969,6 +2997,17 @@
     <span class="md-ellipsis">
       
         WooCommerce Connector — WooCommerce sync (Libracore)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#erpnext-ecommerce-integrations-shopify-extensions-refunds-payouts-and-fulfilment-back-to-shopify" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        erpnext-ecommerce-integrations-shopify-extensions — refunds, payouts and fulfilment back to Shopify
       
     </span>
   </a>
@@ -3371,6 +3410,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#erpnext-ecommerce-integrations-shopify-extensions-refunds-payouts-and-fulfilment-back-to-shopify" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        erpnext-ecommerce-integrations-shopify-extensions — refunds, payouts and fulfilment back to Shopify
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3406,7 +3456,7 @@
 
 <h1 id="e-commerce-frappe-erpnext-apps">E-commerce — Frappe / ERPNext Apps<a class="headerlink" href="#e-commerce-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 3 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 4 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="ecommerce-integrations-shopify-amazon-unicommerce-official-frappe">Ecommerce Integrations — Shopify / Amazon / Unicommerce (official Frappe)<a class="headerlink" href="#ecommerce-integrations-shopify-amazon-unicommerce-official-frappe" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3425,6 +3475,12 @@
 <li><strong>What/why:</strong> the long-running alternative WooCommerce connector — worth comparing against CAZ WooSync before committing a client.</li>
 <li><strong>How we can use it:</strong> test both connectors on a staging store and pick the one that fits the client's order volume and product count.</li>
 <li><strong>GitHub:</strong> https://github.com/libracore/WooCommerceConnector — <code>bench get-app https://github.com/libracore/WooCommerceConnector</code></li>
+</ul>
+<h3 id="erpnext-ecommerce-integrations-shopify-extensions-refunds-payouts-and-fulfilment-back-to-shopify">erpnext-ecommerce-integrations-shopify-extensions — refunds, payouts and fulfilment back to Shopify<a class="headerlink" href="#erpnext-ecommerce-integrations-shopify-extensions-refunds-payouts-and-fulfilment-back-to-shopify" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> fills the gaps in the old <code>ecommerce_integrations</code> Shopify connector (v15) — fulfilment and tracking pushed back to Shopify, delivery updates as the parcel moves, Shopify refunds becoming credit notes and refund payments with restocked items back in stock, return labels, Shopify Payments payouts and fees booked against the bank. MIT.</li>
+<li><strong>How we can use it:</strong> offer it as a fix-up for clients still on the old v15 Shopify connector whose refunds and payouts never reach the books — new Shopify clients go on the standalone Aerele app instead.</li>
+<li><strong>GitHub:</strong> https://github.com/candemiralp/erpnext-ecommerce-integrations-shopify-extensions — <code>bench get-app https://github.com/candemiralp/erpnext-ecommerce-integrations-shopify-extensions</code> (under construction — each feature behind its own setting, off by default; does NOT work with the new standalone Aerele Shopify app)</li>
 </ul>
 <hr />
 

@@ -2941,6 +2941,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#rfm_erpnext-rfm-customer-segmentation-churn-alerts-aur-win-back" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        rfm_erpnext — RFM customer segmentation, churn alerts aur win-back
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2965,6 +2976,34 @@
     
   
     Manufacturing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../real-estate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Real Estate
   
 
     
@@ -3415,6 +3454,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#rfm_erpnext-rfm-customer-segmentation-churn-alerts-aur-win-back" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        rfm_erpnext — RFM customer segmentation, churn alerts aur win-back
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3450,7 +3500,7 @@
 
 <h1 id="crm-support-frappe-erpnext-apps">CRM &amp; Support — Frappe / ERPNext Apps<a class="headerlink" href="#crm-support-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 5 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 6 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <p><strong>Baselines:</strong> <strong>Frappe CRM</strong> (official) — https://github.com/frappe/crm, <code>bench get-app https://github.com/frappe/crm</code> — leads/deals, Kanban pipeline, ERPNext invoicing link. <strong>Frappe Helpdesk</strong> (official) — https://github.com/frappe/helpdesk, <code>bench get-app https://github.com/frappe/helpdesk</code> (v14/v15/v16) — email tickets, SLAs, assignment rules, customer portal, knowledge base. <strong>How we can use them:</strong> CRM ko ERPNext ke legacy CRM module ki bajaye default sales app banayein, aur Helpdesk ko kisi bhi client ka default desk banayein jis ki support shared inbox par chalti hai (unlimited agents, no per-seat fee).</p>
 <h3 id="wati-integration-whatsapp-business-api-via-wati-for-crm-follow-ups">WATI Integration — WhatsApp Business API via WATI, for CRM follow-ups<a class="headerlink" href="#wati-integration-whatsapp-business-api-via-wati-for-crm-follow-ups" title="Permanent link">&para;</a></h3>
@@ -3482,6 +3532,12 @@
 <li><strong>What/why:</strong> multi-tier commission plans, rules aur slabs; contributor pools jo commission sales persons/partners mein split karte hain; accrual aur collection-based tracking; returns par automatic clawbacks; GL reconciliation ke saath settlements; 15+ reports. 124 test functions; native commissions ko neutralise karta hai taake double-counting na ho. MIT.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> agle sales-heavy client ko native fields se aagay commission chahiye ho to custom build ki bajaye ye propose karein — pehle un ki real commission structure ke saath dev bench par accrual → settlement flow test karein.</li>
 <li><strong>GitHub:</strong> https://github.com/Manaa-Soft/sales_commission_management — <code>bench get-app https://github.com/Manaa-Soft/sales_commission_management.git</code> (author ki expanded features <code>feature/improvment_commission</code> branch par hain — propose karne se pehle test karein)</li>
+</ul>
+<h3 id="rfm_erpnext-rfm-customer-segmentation-churn-alerts-aur-win-back">rfm_erpnext — RFM customer segmentation, churn alerts aur win-back<a class="headerlink" href="#rfm_erpnext-rfm-customer-segmentation-churn-alerts-aur-win-back" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> har customer ko Recency, Frequency aur Monetary value par score karta hai submitted Sales Invoices se, segments mein rakhta hai (Champions, Loyal Customers, At Risk, Cannot Lose Them) aur result visual workspace aur Customer list/form par dikhata hai. Configurable quantile ya threshold scoring, churn alerts aur win-back follow-ups. MIT.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> kisi real client ke database ki copy par run karein aur "At Risk / Cannot Lose Them" list agle sales review mein le jayein — routine install retention ki conversation ban jati hai.</li>
+<li><strong>GitHub:</strong> https://github.com/OneBook-ERP/rfm_erpnext — <code>bench get-app https://github.com/OneBook-ERP/rfm_erpnext --branch develop</code> (kuch ghante purana, 1 star — pehle real data par segments sanity-check karein)</li>
 </ul>
 <hr />
 
