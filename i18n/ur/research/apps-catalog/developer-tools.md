@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 10 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 11 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -52,5 +52,10 @@
 - **What/why:** Launch Readiness report jo real transactions se pehle opening balances, company defaults, stock valuation, duplicate masters aur draft documents check karti hai — har check Pass, Warning ya Blocker. Read-only hai, kuch change nahi karti. MIT.
 - **Hum isay kaise istemal kar sakte hain:** har client site par go-live se ek din pehle run karein aur Blockers pehle fix karein — NexTash go-live checklist ka standard step bana dein.
 - **GitHub:** https://github.com/s1dharthpv/launch_check — `bench get-app https://github.com/s1dharthpv/launch_check --branch develop` (MIT; bilkul naya, 0 stars — sirf chhoti demo company aur Indian chart of accounts par tested; reports per-user company permissions apply nahi karti)
+
+### frappe-web-form-recaptcha — public Frappe Web Forms par Google reCAPTCHA v2
+- **What/why:** har public Web Form par Google reCAPTCHA v2 (checkbox) — baad mein banne wale forms par bhi, har form ki alag setup nahi. Token save hone se pehle Google se verify hota hai; missing, invalid ya reused token, ghalat hostname ya Google unreachable ho to form refuse ho jata hai. MIT, Frappe v16.
+- **Hum isay kaise istemal kar sakte hain:** demo site aur har client site par lagayein jis ka public lead form hai — paanch minute ki install jo form spam rok deti hai.
+- **GitHub:** https://github.com/team-obi-wan/frappe-web-form-recaptcha — `bench get-app https://github.com/team-obi-wan/frappe-web-form-recaptcha` (Google reCAPTCHA site key + secret site config mein chahiye; dono ke baghair app kuch nahi karti)
 
 ---

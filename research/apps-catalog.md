@@ -1,5 +1,5 @@
 ---
-description: "98 genuinely useful Frappe and ERPNext apps in 14 categories, each with what it does, why it helps and how to use it."
+description: "105 genuinely useful Frappe and ERPNext apps in 15 categories, each with what it does, why it helps and how to use it."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -15,14 +15,15 @@ description: "98 genuinely useful Frappe and ERPNext apps in 14 categories, each
 - [AI tools](apps-catalog/ai.md) — 14 apps: AI copilots, in-Desk assistants, MCP servers, AI agents
 - [POS & Retail](apps-catalog/pos-retail.md) — 10 apps: modern and offline-first POS, restaurant POS, card terminals, van sales
 - [Invoicing & OCR](apps-catalog/invoicing-ocr.md) — 2 apps: OCR and AI invoice import
-- [Finance](apps-catalog/finance.md) — 1 app: customer payment recovery, receivables follow-up
+- [Finance](apps-catalog/finance.md) — 2 apps: customer payment recovery, receivables follow-up, asset depreciation report
 - [HR](apps-catalog/hr.md) — 3 apps: attendance discipline, biometric sync, ZKTeco gateway (+ official HRMS)
-- [CRM & Support](apps-catalog/crm-support.md) — 5 apps: WhatsApp, IndiaMART, Mautic, GitHub, commissions (+ official CRM/Helpdesk)
+- [CRM & Support](apps-catalog/crm-support.md) — 6 apps: WhatsApp, IndiaMART, Mautic, GitHub, commissions, RFM segmentation (+ official CRM/Helpdesk)
 - [Manufacturing](apps-catalog/manufacturing.md) — 4 apps: garments, gold, planning, agriculture
-- [E-commerce](apps-catalog/ecommerce.md) — 3 apps: Shopify, WooCommerce sync
-- [Integrations](apps-catalog/integrations.md) — 16 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce
+- [Real Estate](apps-catalog/real-estate.md) — 1 app: property management, leasing, billing, maintenance, tenant portal
+- [E-commerce](apps-catalog/ecommerce.md) — 4 apps: Shopify, WooCommerce sync, Shopify extensions
+- [Integrations](apps-catalog/integrations.md) — 18 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL
 - [Localisations](apps-catalog/localisations.md) — 15 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany
-- [Developer tools](apps-catalog/developer-tools.md) — 10 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs
+- [Developer tools](apps-catalog/developer-tools.md) — 11 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA
 - [Productivity](apps-catalog/productivity.md) — 10 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts
 - [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)
 - [Themes](apps-catalog/themes.md) — 4 apps: modern ERPNext v16 Desk themes

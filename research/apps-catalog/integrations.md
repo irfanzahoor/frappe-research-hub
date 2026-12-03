@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 16 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 18 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -82,5 +82,15 @@
 - **What/why:** the shared foundation the Shopify and Unicommerce apps sit on — product mapping, integration logs, warehouse mapping, inventory sync, scheduling, customer/address mapping and shared tax/pricing utilities. GPL-3.0.
 - **How we can use it:** adopt it as the base for any future ecommerce connector we build (WooCommerce, Daraz) — the next integration becomes a week of work instead of a month.
 - **GitHub:** https://github.com/aerele/ecommerce-core — `bench get-app https://github.com/aerele/ecommerce-core --branch develop` (not a connector by itself — install a connector app after it)
+
+### erpnext-shipping-integrations — PostNL shipping labels from the Delivery Note
+- **What/why:** creates carrier shipping labels directly from ERPNext, starting with PostNL for parcels to the Netherlands, Belgium and Germany via the official PostNL APIs — one-click label from the Delivery Note, bulk print runs for a thermal (A6) printer, void and reprint, tracking polled back into ERPNext, return labels. Carrier-neutral — other apps can add carriers and subscribe to its shipping events. MIT.
+- **How we can use it:** quote it for Europe-facing ecommerce clients shipping from NL/BE/DE; use the carrier-neutral event design as the template for adding a Pakistani carrier (TCS, Leopards, M&P) the same way.
+- **GitHub:** https://github.com/candemiralp/erpnext-shipping-integrations — `bench get-app https://github.com/candemiralp/erpnext-shipping-integrations` (PostNL only for now, NL/BE/DE only — a Europe-facing offer, not a Pakistan one)
+
+### express_tally — Tally Prime → ERPNext migration (masters + transactions)
+- **What/why:** migrates data from Tally Prime to ERPNext over the Frappe REST API — masters (Account, Customer, Supplier, Contact, Address) and transactions (Purchase Invoice, Sales Invoice, Payment Entry, Journal Entry), driven by TDL files loaded in Tally Prime. A fixed fork of laxmantandon/express_tally.
+- **How we can use it:** test the full migration on a Tally Prime trial company, then sell it as a fixed-price "Tally → ERPNext migration" service — the most repeatable lead source in the Pakistan/India market.
+- **GitHub:** https://github.com/omthakuralera/express_tally — `bench get-app https://github.com/omthakuralera/express_tally` (a fork — the README's install command still points at the original; needs india-compliance installed first)
 
 ---

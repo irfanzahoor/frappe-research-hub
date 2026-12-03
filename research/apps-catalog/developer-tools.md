@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 10 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 11 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -52,5 +52,10 @@
 - **What/why:** a Launch Readiness report that checks opening balances, company defaults, stock valuation, duplicate masters and draft documents before a site posts real transactions — each check Pass, Warning or Blocker. Read-only, it changes nothing. MIT.
 - **How we can use it:** run it on every client site the day before go-live and fix the Blockers first — make it a standard step in the NexTash go-live checklist.
 - **GitHub:** https://github.com/s1dharthpv/launch_check — `bench get-app https://github.com/s1dharthpv/launch_check --branch develop` (MIT; brand-new, 0 stars — tested only on a small demo company with the Indian chart of accounts; reports ignore per-user company permissions)
+
+### frappe-web-form-recaptcha — Google reCAPTCHA v2 on public Frappe Web Forms
+- **What/why:** Google reCAPTCHA v2 (checkbox) on every public Web Form, including ones created later — no per-form setup. The token is verified with Google before anything is saved; a missing, invalid or reused token, a wrong hostname or an unreachable Google refuses the form. MIT, Frappe v16.
+- **How we can use it:** put it on the demo site and every client site with a public lead form — a five-minute install that stops form spam.
+- **GitHub:** https://github.com/team-obi-wan/frappe-web-form-recaptcha — `bench get-app https://github.com/team-obi-wan/frappe-web-form-recaptcha` (needs a Google reCAPTCHA site key + secret in site config; without both keys the app does nothing)
 
 ---

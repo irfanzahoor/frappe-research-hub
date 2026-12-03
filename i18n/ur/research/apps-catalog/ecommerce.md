@@ -1,6 +1,6 @@
 # E-commerce — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 3 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 4 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Ecommerce Integrations — Shopify / Amazon / Unicommerce (official Frappe)
@@ -17,5 +17,10 @@
 - **What/why:** lamba arsa chalne wala alternative WooCommerce connector — client ko commit karne se pehle CAZ WooSync se compare karna chahiye.
 - **Hum isay kaise istemal kar sakte hain:** staging store par dono connectors test karein aur woh chunein jo client ke order volume aur product count ke hisab se fit baithta hai.
 - **GitHub:** https://github.com/libracore/WooCommerceConnector — `bench get-app https://github.com/libracore/WooCommerceConnector`
+
+### erpnext-ecommerce-integrations-shopify-extensions — refunds, payouts aur fulfilment wapas Shopify tak
+- **What/why:** purane `ecommerce_integrations` Shopify connector (v15) ke gaps bharta hai — fulfilment aur tracking wapas Shopify par, parcel move hote hi delivery updates, Shopify refunds se credit notes aur refund payments jin mein restocked items wapas stock mein, return labels, Shopify Payments payouts aur fees bank ke against book. MIT.
+- **Hum isay kaise istemal kar sakte hain:** purane v15 Shopify connector par chalne wale clients ko fix-up ke tor par offer karein jin ke refunds aur payouts books tak nahi pohanchte — naye Shopify clients standalone Aerele app par jayein.
+- **GitHub:** https://github.com/candemiralp/erpnext-ecommerce-integrations-shopify-extensions — `bench get-app https://github.com/candemiralp/erpnext-ecommerce-integrations-shopify-extensions` (under construction hai — har feature apni setting ke peeche, default off; nayi standalone Aerele Shopify app ke saath kaam NAHI karta)
 
 ---

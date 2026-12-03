@@ -1,6 +1,6 @@
 # CRM & Support — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 5 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 6 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 **Baselines:** **Frappe CRM** (official) — https://github.com/frappe/crm, `bench get-app https://github.com/frappe/crm` — leads/deals, Kanban pipeline, ERPNext invoicing link. **Frappe Helpdesk** (official) — https://github.com/frappe/helpdesk, `bench get-app https://github.com/frappe/helpdesk` (v14/v15/v16) — email tickets, SLAs, assignment rules, customer portal, knowledge base. **How we can use them:** make CRM the default sales app instead of ERPNext's legacy CRM module, and Helpdesk the default desk for any client whose support runs on a shared inbox (unlimited agents, no per-seat fee).
@@ -29,5 +29,10 @@
 - **What/why:** multi-tier commission plans, rules and slabs; contributor pools splitting commissions across sales persons/partners; accrual and collection-based tracking; automatic clawbacks on returns; settlements with GL reconciliation; 15+ reports. 124 test functions; neutralises native commissions so nothing is double-counted. MIT.
 - **How we can use it:** propose it instead of a custom build the next time a sales-heavy client asks for commissions beyond ERPNext's native fields — test the accrual → settlement flow on a dev bench with their real commission structure first.
 - **GitHub:** https://github.com/Manaa-Soft/sales_commission_management — `bench get-app https://github.com/Manaa-Soft/sales_commission_management.git` (author's expanded features are on the `feature/improvment_commission` branch — test before proposing)
+
+### rfm_erpnext — RFM customer segmentation, churn alerts and win-back
+- **What/why:** scores every customer on Recency, Frequency and Monetary value from submitted Sales Invoices, places them in segments (Champions, Loyal Customers, At Risk, Cannot Lose Them) and shows the result in a visual workspace and on the Customer list/form. Configurable quantile or threshold scoring, churn alerts and win-back follow-ups. MIT.
+- **How we can use it:** run it against a copy of a real client's database and take the "At Risk / Cannot Lose Them" list into the next sales review — it turns a routine install into a retention conversation.
+- **GitHub:** https://github.com/OneBook-ERP/rfm_erpnext — `bench get-app https://github.com/OneBook-ERP/rfm_erpnext --branch develop` (hours old, 1 star — sanity-check the segments on real data first)
 
 ---
