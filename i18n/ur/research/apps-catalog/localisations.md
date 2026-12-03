@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 14 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 15 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -72,5 +72,10 @@
 - **What/why:** Frappe/ERPNext v15/v16 mein Alad payment gateway — customers Payment Requests Telebirr, CBE aur doosre Ethiopian banks aur wallets se pay kar sakte hain; Alad har payment bank/wallet se confirm karta hai phir ERPNext record karta hai, aur webhook payload par kabhi trust nahi karta. MIT, tests + CI ke saath. Sirf ETB.
 - **Hum isay kaise istemal kar sakte hain:** Ethiopian clients ko offer karein jo online payments lete hain — har client ke liye custom integration ki bajaye tayyar Telebirr/CBE gateway.
 - **GitHub:** https://github.com/aladpay/alad-frappe — `bench get-app https://github.com/aladpay/alad-frappe` (MIT; bilkul naya, 0 stars — Payments app + Alad API key chahiye; sirf ETB)
+
+### frappe-euer — German EÜR cash-basis profit report + VAT annual return (ERPNext v16)
+- **What/why:** German sole traders ke liye EÜR profit report, VAT annual return figures aur AVEÜR banata hai, seedha ERPNext ledger se. GPL-3.0, CI ke saath.
+- **Hum isay kaise istemal kar sakte hain:** DACH package mein shamil karein — German sole-trader prospect ko custom-build estimate ki bajaye EÜR ka tayyar jawab mile; quote karne se pehle aik dafa German tax adviser se output verify karwa lein.
+- **GitHub:** https://github.com/hotfix/frappe-euer — `bench get-app https://github.com/hotfix/frappe-euer` (sirf Germany; bilkul naya, 0 stars)
 
 ---

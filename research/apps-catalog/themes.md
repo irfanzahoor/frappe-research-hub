@@ -1,6 +1,6 @@
 # Themes — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 3 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 4 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### fizmoh-theme — modern ERPNext v16 theme for Frappe Desk
@@ -17,5 +17,10 @@
 - **What/why:** festival decorations for a Frappe site (Christmas, Ramazan, Vesak, Deepavali and more, on a date window) plus ten professional colour themes, each with a light and a dark look. MIT, with tests.
 - **How we can use it:** use the ten professional colour themes as a quick, reversible Desk refresh for a client site; leave the festival decorations off unless a client asks for seasonal fun.
 - **GitHub:** https://github.com/pasinduthambugala/Frappe-Theme-App — `bench get-app https://github.com/pasinduthambugala/Frappe-Theme-App.git` (MIT; brand-new, 0 stars)
+
+### erpnext_ui_theme — design-token theme engine for Desk
+- **What/why:** a design system and theme engine — a central `--ui-*` token registry, six restrained presets (four light, two dark), Light/Dark/Automatic appearance, per-user preferences and live preview. MIT; a professional look, no decorative effects.
+- **How we can use it:** put it on the demo site before the next client walkthrough and offer the same "Desk refresh" to existing clients as a low-cost add-on.
+- **GitHub:** https://github.com/Kunalgadgi/erpnext_ui_theme — `bench get-app https://github.com/Kunalgadgi/erpnext_ui_theme` (brand-new, 0 stars; default branch `master` — test on staging first)
 
 ---

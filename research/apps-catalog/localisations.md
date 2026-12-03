@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 14 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 15 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -72,5 +72,10 @@
 - **What/why:** adds Alad as a payment gateway to Frappe/ERPNext v15/v16 — customers pay Payment Requests with Telebirr, CBE and other Ethiopian banks and wallets; Alad confirms each payment before ERPNext records it, and the webhook payload is never trusted. MIT, tests + CI. ETB only.
 - **How we can use it:** offer it to Ethiopian clients that take online payments — a ready-made Telebirr/CBE gateway instead of a custom integration per client.
 - **GitHub:** https://github.com/aladpay/alad-frappe — `bench get-app https://github.com/aladpay/alad-frappe` (MIT; brand-new, 0 stars — needs the Payments app + an Alad API key; ETB only)
+
+### frappe-euer — German EÜR cash-basis profit report + VAT annual return (ERPNext v16)
+- **What/why:** produces the German EÜR profit report, VAT annual return figures and AVEÜR for sole traders, reading straight from the ERPNext ledger. GPL-3.0, with CI.
+- **How we can use it:** add it to the DACH package for German sole-trader prospects — a concrete EÜR answer instead of a custom-build estimate; verify the output with a German tax adviser once before quoting.
+- **GitHub:** https://github.com/hotfix/frappe-euer — `bench get-app https://github.com/hotfix/frappe-euer` (Germany-only; brand-new, 0 stars)
 
 ---

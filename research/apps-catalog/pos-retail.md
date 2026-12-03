@@ -1,6 +1,6 @@
 # POS & Retail — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 9 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 10 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### POSNext — modern offline POS for ERPNext (Vue 3)
@@ -47,5 +47,10 @@
 - **What/why:** connects ERPNext POS with Australian EFTPOS terminals powered by mx51 (e.g. CommBank Smart Sync, Westpac Presto).
 - **How we can use it:** the ready answer for any Australian retail or hospitality client — card-terminal integration is the missing piece in most POS rollouts.
 - **GitHub:** https://github.com/shodgson/erpnext_sci — `bench get-app https://github.com/shodgson/erpnext_sci.git --branch develop` (MIT; Australia-only, install from `develop`)
+
+### frappe_van_sales — van-sales backend API for ERPNext v15/v16
+- **What/why:** the backend for a Van Sales Flutter app — token-auth login, POS Profile access, one-call bootstrap (items, images, prices, stock) and order sync, so a delivery rep's van route runs off ERPNext data.
+- **How we can use it:** pair it with a small Flutter front end and offer it as a route-sales package to FMCG/distribution clients — orders, stock and pricing straight from ERPNext, no paper route sheets.
+- **GitHub:** https://github.com/hafeesk/frappe_van_sales — `bench get-app https://github.com/hafeesk/frappe_van_sales` (no licence stated; backend only — needs the companion Flutter app)
 
 ---

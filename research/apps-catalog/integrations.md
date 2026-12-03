@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 12 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 16 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -62,5 +62,25 @@
 - **What/why:** automates business transactions by fixed rules — uncertain decisions land in a review queue and every decision is recorded in a log; first pack books from bank and PayPal data (transfers, invoice payments, fees, authority and payroll payments).
 - **How we can use it:** the automation clients ask for most — bank/PayPal booking with a human review queue and an audit log instead of a black box; test it now, sell it once it leaves construction.
 - **GitHub:** https://github.com/encircle360-oss/automatisierungsbote — `bench get-app https://github.com/encircle360-oss/automatisierungsbote.git` (AGPL-3.0; under construction — test sites only, not production yet)
+
+### GoHighLevel Connector — two-way GoHighLevel ↔ Frappe/ERPNext contact sync
+- **What/why:** two-way contact sync between GoHighLevel (leads, tags, owners, conversations) and Frappe/ERPNext (customers, quotes, invoices, projects) — names, email, phone and address sync both ways with a conflict policy, without either side overwriting the other's business data.
+- **How we can use it:** test it on a dev bench against a GoHighLevel trial, then sell it as a fixed-price "GoHighLevel ↔ ERPNext sync" service to agency clients — the sync itself is the demo.
+- **GitHub:** https://github.com/Get-Growth-Venture/gohighlevel_connector — `bench get-app https://github.com/Get-Growth-Venture/gohighlevel_connector` (no licence stated; hours old, 0 stars — test on a dev bench first)
+
+### Shopify Integration — standalone Shopify connector, now GraphQL (Aerele)
+- **What/why:** connects ERPNext with Shopify over GraphQL with webhooks — orders, invoices, payments and delivery notes flow in the moment Shopify records them; items and stock publish back to Shopify locations; historical order import and multi-store support. GPL-3.0.
+- **How we can use it:** quote it as a packaged Shopify ↔ ERPNext offer (fixed scope, fixed price) for any client selling on Shopify — the modern replacement for the old bundled REST connector.
+- **GitHub:** https://github.com/aerele/shopify — `bench get-app https://github.com/aerele/shopify.git --branch develop` (needs Ecommerce Core first; install `ecommerce_core` before `shopify_integration`)
+
+### Unicommerce Integration — standalone Unicommerce Uniware connector (Aerele)
+- **What/why:** connects ERPNext with Unicommerce Uniware — catalogue and stock push to every channel, order/invoice/fulfilment import, cancellations and RTO/returns with draft Credit Notes, shipment manifests, and GRN upload. GPL-3.0.
+- **How we can use it:** offer it to sellers on Indian marketplaces already running Uniware — ERPNext becomes their back office without double entry.
+- **GitHub:** https://github.com/aerele/unicommerce — `bench get-app https://github.com/aerele/unicommerce.git --branch develop` (needs Ecommerce Core first)
+
+### Ecommerce Core — shared foundation for the standalone ecommerce connectors (Aerele)
+- **What/why:** the shared foundation the Shopify and Unicommerce apps sit on — product mapping, integration logs, warehouse mapping, inventory sync, scheduling, customer/address mapping and shared tax/pricing utilities. GPL-3.0.
+- **How we can use it:** adopt it as the base for any future ecommerce connector we build (WooCommerce, Daraz) — the next integration becomes a week of work instead of a month.
+- **GitHub:** https://github.com/aerele/ecommerce-core — `bench get-app https://github.com/aerele/ecommerce-core --branch develop` (not a connector by itself — install a connector app after it)
 
 ---

@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 12 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 16 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -62,5 +62,25 @@
 - **What/why:** fixed rules se business transactions automate karta hai — jo faisla certain nahi hota woh review queue mein jata hai aur har faisla decision log mein record hota hai; pehla pack bank aur PayPal data se booking karta hai (transfers, invoice payments, fees, authority aur payroll payments).
 - **Hum isay kaise istemal kar sakte hain:** yeh woh automation hai jo clients sab se zyada mangte hain — human review queue aur audit log ke saath bank/PayPal booking, black box ki bajaye; abhi test karein, construction se nikalne par bechein.
 - **GitHub:** https://github.com/encircle360-oss/automatisierungsbote — `bench get-app https://github.com/encircle360-oss/automatisierungsbote.git` (AGPL-3.0; under construction — sirf test sites, abhi production ke liye nahi)
+
+### GoHighLevel Connector — GoHighLevel ↔ Frappe/ERPNext two-way contact sync
+- **What/why:** GoHighLevel (leads, tags, owners, conversations) aur Frappe/ERPNext (customers, quotes, invoices, projects) ke darmiyan two-way contact sync — names, email, phone aur address dono taraf sync hote hain, conflict policy ke saath, kisi bhi side ka business data overwrite kiye baghair.
+- **Hum isay kaise istemal kar sakte hain:** GoHighLevel trial ke saath dev bench par test karein, phir agency clients ko fixed-price "GoHighLevel ↔ ERPNext sync" service ke tor par bechein — sync khud demo hai.
+- **GitHub:** https://github.com/Get-Growth-Venture/gohighlevel_connector — `bench get-app https://github.com/Get-Growth-Venture/gohighlevel_connector` (koi licence nahi likhi; chand ghante purana, 0 stars — pehle dev bench par test karein)
+
+### Shopify Integration — standalone Shopify connector, ab GraphQL (Aerele)
+- **What/why:** ERPNext ko Shopify se GraphQL aur webhooks ke zariye jorta hai — orders, invoices, payments aur delivery notes Shopify par record hote hi ERPNext mein aa jate hain; items aur stock wapas Shopify locations par publish hote hain; historical order import aur multi-store support bhi hai. GPL-3.0.
+- **Hum isay kaise istemal kar sakte hain:** Shopify par bechne wale kisi bhi client ko packaged Shopify ↔ ERPNext offer dein (fixed scope, fixed price) — purane bundled REST connector ki modern replacement.
+- **GitHub:** https://github.com/aerele/shopify — `bench get-app https://github.com/aerele/shopify.git --branch develop` (pehle Ecommerce Core chahiye; `ecommerce_core` ko `shopify_integration` se pehle install karein)
+
+### Unicommerce Integration — standalone Unicommerce Uniware connector (Aerele)
+- **What/why:** ERPNext ko Unicommerce Uniware se jorta hai — har channel par catalogue aur stock push, order/invoice/fulfilment import, cancellations aur RTO/customer returns draft Credit Notes ke saath, shipment manifests, aur Auto GRN API se GRN upload. GPL-3.0.
+- **Hum isay kaise istemal kar sakte hain:** Indian marketplaces par bechne wale aur Uniware chalane wale sellers ko offer karein — ERPNext un ka back office ban jata hai, double entry ke baghair.
+- **GitHub:** https://github.com/aerele/unicommerce — `bench get-app https://github.com/aerele/unicommerce.git --branch develop` (pehle Ecommerce Core chahiye)
+
+### Ecommerce Core — standalone ecommerce connectors ki shared foundation (Aerele)
+- **What/why:** woh shared foundation jis par Shopify aur Unicommerce apps khari hain — product mapping, integration logs, warehouse mapping, inventory sync, scheduling, customer/address mapping aur shared tax/pricing utilities. GPL-3.0.
+- **Hum isay kaise istemal kar sakte hain:** isay har future ecommerce connector (WooCommerce, Daraz) ki base banayein — agla integration aik mahine ki bajaye aik hafte ka kaam ban jata hai.
+- **GitHub:** https://github.com/aerele/ecommerce-core — `bench get-app https://github.com/aerele/ecommerce-core --branch develop` (khud connector nahi hai — is ke baad connector app install karein)
 
 ---

@@ -1,6 +1,6 @@
 # Themes — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 3 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 4 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### fizmoh-theme — Frappe Desk ke liye modern ERPNext v16 theme
@@ -17,5 +17,10 @@
 - **What/why:** Frappe site ke liye festival decorations (Christmas, Ramazan, Vesak, Deepavali aur zyada, date window par) aur dus professional colour themes, har aik light aur dark look ke saath. MIT, tests ke saath.
 - **Hum isay kaise istemal kar sakte hain:** dus professional colour themes ko client site ke liye quick, reversible Desk refresh ke tor par use karein; festival decorations tab hi on karein jab client seasonal fun maange.
 - **GitHub:** https://github.com/pasinduthambugala/Frappe-Theme-App — `bench get-app https://github.com/pasinduthambugala/Frappe-Theme-App.git` (MIT; bilkul naya, 0 stars)
+
+### erpnext_ui_theme — Desk ke liye design-token theme engine
+- **What/why:** Desk ke liye design system aur theme engine — central `--ui-*` token registry, chhe restrained presets (chaar light, do dark), Light/Dark/Automatic appearance, per-user preferences aur live preview. MIT; professional look, decorative effects nahi.
+- **Hum isay kaise istemal kar sakte hain:** agle client walkthrough se pehle demo site par lagayein aur maujooda clients ko bhi wahi "Desk refresh" low-cost add-on ke tor par offer karein.
+- **GitHub:** https://github.com/Kunalgadgi/erpnext_ui_theme — `bench get-app https://github.com/Kunalgadgi/erpnext_ui_theme` (bilkul naya, 0 stars; default branch `master` — pehle staging par test karein)
 
 ---
