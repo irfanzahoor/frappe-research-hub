@@ -66,7 +66,7 @@
 ### GoHighLevel Connector — GoHighLevel ↔ Frappe/ERPNext two-way contact sync
 - **What/why:** GoHighLevel (leads, tags, owners, conversations) aur Frappe/ERPNext (customers, quotes, invoices, projects) ke darmiyan two-way contact sync — names, email, phone aur address dono taraf sync hote hain, conflict policy ke saath, kisi bhi side ka business data overwrite kiye baghair.
 - **Hum isay kaise istemal kar sakte hain:** GoHighLevel trial ke saath dev bench par test karein, phir agency clients ko fixed-price "GoHighLevel ↔ ERPNext sync" service ke tor par bechein — sync khud demo hai.
-- **GitHub:** https://github.com/Get-Growth-Venture/gohighlevel_connector — `bench get-app https://github.com/Get-Growth-Venture/gohighlevel_connector` (koi licence nahi likhi; chand ghante purana, 0 stars — pehle dev bench par test karein)
+- **GitHub:** https://github.com/Get-Growth-Venture/gohighlevel_app — `bench get-app https://github.com/Get-Growth-Venture/gohighlevel_app` (MIT licence; chand ghante purana, 0 stars — pehle dev bench par test karein)
 
 ### Shopify Integration — standalone Shopify connector, ab GraphQL (Aerele)
 - **What/why:** ERPNext ko Shopify se GraphQL aur webhooks ke zariye jorta hai — orders, invoices, payments aur delivery notes Shopify par record hote hi ERPNext mein aa jate hain; items aur stock wapas Shopify locations par publish hote hain; historical order import aur multi-store support bhi hai. GPL-3.0.
