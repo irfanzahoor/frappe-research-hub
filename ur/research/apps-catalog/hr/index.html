@@ -2891,6 +2891,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#welcome-aboard-erpnext-onboarding-ke-liye-telegram-mein-access-request-approvals" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welcome Aboard — ERPNext onboarding ke liye Telegram mein access-request approvals
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3399,6 +3410,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#welcome-aboard-erpnext-onboarding-ke-liye-telegram-mein-access-request-approvals" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welcome Aboard — ERPNext onboarding ke liye Telegram mein access-request approvals
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3434,7 +3456,7 @@
 
 <h1 id="hr-frappe-erpnext-apps">HR — Frappe / ERPNext Apps<a class="headerlink" href="#hr-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 3 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 4 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <p><strong>Baseline:</strong> <strong>Frappe HR / HRMS</strong> (official) — https://github.com/frappe/hrms, <code>bench get-app hrms</code> — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. <strong>Hum isay kaise istemal kar sakte hain:</strong> HRMS ko un clients ko standalone add-on ke tor par bechein jo ERPNext bina HR ke chala rahe hain; <code>/hrms</code> par ESS PWA shift workers wali factories ke liye mobile attendance pitch hai.</p>
 <h3 id="discipline-hr-attendance-discipline-automated-payroll-penalties">Discipline HR — attendance discipline &amp; automated payroll penalties<a class="headerlink" href="#discipline-hr-attendance-discipline-automated-payroll-penalties" title="Permanent link">&para;</a></h3>
@@ -3454,6 +3476,12 @@
 <li><strong>What/why:</strong> ZKTeco ADMS <code>/iclock</code> endpoints khud serve karta hai (nginx rewrite nahi chahiye): terminals punches aur biometric templates bhejte hain, jo append-only event log mein rehte hain aur HRMS Employee Checkin records mein project hote hain; protocol layer stdlib-only aur fixture-tested hai.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> HRMS mein ZKTeco attendance lane ke is mustaqil sawal ka tested gateway — one-off script ki bajaye HRMS implementations mein ready-made piece offer karein.</li>
 <li><strong>GitHub:</strong> https://github.com/azharul-islam/washingtonia_attendance — <code>bench get-app https://github.com/azharul-islam/washingtonia_attendance.git</code> (MIT, Frappe v16)</li>
+</ul>
+<h3 id="welcome-aboard-erpnext-onboarding-ke-liye-telegram-mein-access-request-approvals">Welcome Aboard — ERPNext onboarding ke liye Telegram mein access-request approvals<a class="headerlink" href="#welcome-aboard-erpnext-onboarding-ke-liye-telegram-mein-access-request-approvals" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> employee access requests ERPNext mein rehti hain aur managers Telegram mein approve karte hain (Activepieces flows se). Core rules database-free hain aur bench ke baghair unit-tested hain.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> agle HRMS implementation ke saath offer karein jahan onboarding access aaj manual WhatsApp/email chase hai — approvals Telegram mein, tracking ERPNext mein.</li>
+<li><strong>GitHub:</strong> https://github.com/AlionaVr/welcome_aboard — <code>bench get-app https://github.com/AlionaVr/welcome_aboard --branch main</code> (MIT; bilkul naya, 0 stars — end to end chalne ke liye project repo ki Activepieces flows chahiye; pehle dev bench par test karein)</li>
 </ul>
 <hr />
 

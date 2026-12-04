@@ -2891,6 +2891,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#welcome-aboard-access-request-approvals-in-telegram-for-erpnext-onboarding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welcome Aboard — access-request approvals in Telegram for ERPNext onboarding
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3399,6 +3410,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#welcome-aboard-access-request-approvals-in-telegram-for-erpnext-onboarding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Welcome Aboard — access-request approvals in Telegram for ERPNext onboarding
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3434,7 +3456,7 @@
 
 <h1 id="hr-frappe-erpnext-apps">HR — Frappe / ERPNext Apps<a class="headerlink" href="#hr-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 3 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 4 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <p><strong>Baseline:</strong> <strong>Frappe HR / HRMS</strong> (official) — https://github.com/frappe/hrms, <code>bench get-app hrms</code> — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. <strong>How we can use it:</strong> sell HRMS as a standalone add-on to clients running ERPNext without HR; the ESS PWA at <code>/hrms</code> is a mobile attendance pitch for factories with shift workers.</p>
 <h3 id="discipline-hr-attendance-discipline-automated-payroll-penalties">Discipline HR — attendance discipline &amp; automated payroll penalties<a class="headerlink" href="#discipline-hr-attendance-discipline-automated-payroll-penalties" title="Permanent link">&para;</a></h3>
@@ -3454,6 +3476,12 @@
 <li><strong>What/why:</strong> serves the ZKTeco ADMS <code>/iclock</code> endpoints itself (no nginx rewrite): terminals push punches and biometric templates, kept as an append-only event log and projected into HRMS Employee Checkin records; protocol layer stdlib-only and fixture-tested.</li>
 <li><strong>How we can use it:</strong> the tested gateway for the constant HRMS ask of pushing ZKTeco attendance in — offer it as a ready-made piece in HRMS implementations instead of a one-off script.</li>
 <li><strong>GitHub:</strong> https://github.com/azharul-islam/washingtonia_attendance — <code>bench get-app https://github.com/azharul-islam/washingtonia_attendance.git</code> (MIT, Frappe v16)</li>
+</ul>
+<h3 id="welcome-aboard-access-request-approvals-in-telegram-for-erpnext-onboarding">Welcome Aboard — access-request approvals in Telegram for ERPNext onboarding<a class="headerlink" href="#welcome-aboard-access-request-approvals-in-telegram-for-erpnext-onboarding" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> employee access requests live in ERPNext and managers approve them in Telegram (via Activepieces flows). Core rules are database-free and unit-tested without a bench.</li>
+<li><strong>How we can use it:</strong> offer it with the next HRMS implementation where onboarding access is a manual WhatsApp/email chase — approvals in Telegram, tracked in ERPNext.</li>
+<li><strong>GitHub:</strong> https://github.com/AlionaVr/welcome_aboard — <code>bench get-app https://github.com/AlionaVr/welcome_aboard --branch main</code> (MIT; brand-new, 0 stars — needs the Activepieces flows from the project repo to run end to end; test on a dev bench first)</li>
 </ul>
 <hr />
 
