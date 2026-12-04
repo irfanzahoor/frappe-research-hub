@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 10 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 11 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -52,5 +52,10 @@
 - **What/why:** a universal toolbar with 37 context-sensitive functions, a Theme Manager with 10 presets, and a Direct Payment Voucher for cash/bank/cheque expense payments that posts native Journal Entries with duplicate protection. MIT, tested on v16.61.0.
 - **How we can use it:** try the Direct Payment Voucher on the dev bench for small cash expenses — one-screen expense payments with native accounting; if it holds up, add it to the standard site setup for accounts-heavy clients.
 - **GitHub:** https://github.com/Nuwankcs/lily-productivity — `bench get-app https://github.com/Nuwankcs/lily-productivity.git` (MIT; brand-new, 0 stars — test on a dev bench first; Direct Payment Voucher is company-currency only, no foreign currency, does not settle invoices)
+
+### Benchpress Scheduler — self-hosted booking links on your own Frappe site (Frappe v16)
+- **What/why:** booking and scheduling for Frappe v16 — booking links, team round robin, Google Meet and Zoho integrations, embeds on any page, and reports. Vue + Reka UI frontend, wiki user guide.
+- **How we can use it:** put booking links for intro calls and support slots on NexTash's own Frappe site instead of an external scheduler; then offer the same setup to clinics, consultants and training clients who take appointments.
+- **GitHub:** https://github.com/Venkateshvenki404224/benchpress_scheduler — `bench get-app https://github.com/Venkateshvenki404224/benchpress_scheduler` (MIT; brand-new, 0 stars — test on a dev bench first; Frappe v16 only)
 
 ---

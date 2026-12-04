@@ -1,10 +1,10 @@
 ---
-description: "105 genuinely useful Frappe and ERPNext apps in 15 categories, each with what it does, why it helps and how to use it."
+description: "108 genuinely useful Frappe and ERPNext apps in 15 categories, each with what it does, why it helps and how to use it."
 ---
 
 # Frappe / ERPNext Apps Catalog
 
-> Every genuinely useful Frappe/ERPNext app found by global research up to 3 December 2026 — kept current from the daily Frappe/ERPNext updates, so newly verified apps are added here as they appear. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first; never promise a version you have not tested — entries marked "not stated" need a README check before proposing.
+> Every genuinely useful Frappe/ERPNext app found by global research up to 4 December 2026 — kept current from the daily Frappe/ERPNext updates, so newly verified apps are added here as they appear. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first; never promise a version you have not tested — entries marked "not stated" need a README check before proposing.
 >
 > **Already in [new-apps.md](https://github.com/irfanzahoor/frappe-updates/blob/main/new-apps.md) (not repeated here):** frappex-client, Vendalto, RedLine, Itemflow Community, Frappe Flow, Frappe Studio, Frappe Assistant Core, Raven v3, Orchestra AI, ChangAI, Zikpro AI Invoice OCR, Invoice OCR (free, Tesseract), Frappe Email Flow, DocStudio, VunaPOS, Lumen Restaurants, Auri PMS, Jarvis, mForm, Sales AI, Zikpro UK VAT, Tabadul, Compendium, ERPNext Sri Lankan Localisation, OHADA ERPNext Localisation.
 
@@ -16,15 +16,15 @@ description: "105 genuinely useful Frappe and ERPNext apps in 15 categories, eac
 - [POS & Retail](apps-catalog/pos-retail.md) — 10 apps: modern and offline-first POS, restaurant POS, card terminals, van sales
 - [Invoicing & OCR](apps-catalog/invoicing-ocr.md) — 2 apps: OCR and AI invoice import
 - [Finance](apps-catalog/finance.md) — 2 apps: customer payment recovery, receivables follow-up, asset depreciation report
-- [HR](apps-catalog/hr.md) — 3 apps: attendance discipline, biometric sync, ZKTeco gateway (+ official HRMS)
+- [HR](apps-catalog/hr.md) — 4 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals (+ official HRMS)
 - [CRM & Support](apps-catalog/crm-support.md) — 6 apps: WhatsApp, IndiaMART, Mautic, GitHub, commissions, RFM segmentation (+ official CRM/Helpdesk)
 - [Manufacturing](apps-catalog/manufacturing.md) — 4 apps: garments, gold, planning, agriculture
 - [Real Estate](apps-catalog/real-estate.md) — 1 app: property management, leasing, billing, maintenance, tenant portal
 - [E-commerce](apps-catalog/ecommerce.md) — 4 apps: Shopify, WooCommerce sync, Shopify extensions
-- [Integrations](apps-catalog/integrations.md) — 18 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL
+- [Integrations](apps-catalog/integrations.md) — 19 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom
 - [Localisations](apps-catalog/localisations.md) — 15 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany
 - [Developer tools](apps-catalog/developer-tools.md) — 11 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA
-- [Productivity](apps-catalog/productivity.md) — 10 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts
+- [Productivity](apps-catalog/productivity.md) — 11 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links
 - [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)
 - [Themes](apps-catalog/themes.md) — 4 apps: modern ERPNext v16 Desk themes
 

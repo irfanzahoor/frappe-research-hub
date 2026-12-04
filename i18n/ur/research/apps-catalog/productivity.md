@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 10 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 11 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -52,5 +52,10 @@
 - **What/why:** universal toolbar 37 context-sensitive functions ke saath, 10 presets wala Theme Manager, aur Direct Payment Voucher — cash/bank/cheque expense payments jo native Journal Entries post karte hain, duplicate protection ke saath. MIT, v16.61.0 par tested.
 - **Hum isay kaise istemal kar sakte hain:** dev bench par Direct Payment Voucher se chhoti cash expenses try karein — ek screen mein expense payments, accounting native; agar theek chale to accounts-heavy clients ki standard site setup mein shamil karein.
 - **GitHub:** https://github.com/Nuwankcs/lily-productivity — `bench get-app https://github.com/Nuwankcs/lily-productivity.git` (MIT; bilkul naya, 0 stars — pehle dev bench par test karein; Direct Payment Voucher sirf company currency mein, foreign currency nahi, invoices settle nahi karta)
+
+### Benchpress Scheduler — apni Frappe site par self-hosted booking links (Frappe v16)
+- **What/why:** Frappe v16 ke liye booking aur scheduling — booking links, team round robin, Google Meet aur Zoho integrations, kisi bhi page par embeds, aur reports. Vue + Reka UI frontend, wiki user guide.
+- **Hum isay kaise istemal kar sakte hain:** intro calls aur support slots ke booking links external scheduler ke bajaye NexTash ki apni Frappe site par lagayein; phir yehi setup clinics, consultants aur training clients ko offer karein jo appointments lete hain.
+- **GitHub:** https://github.com/Venkateshvenki404224/benchpress_scheduler — `bench get-app https://github.com/Venkateshvenki404224/benchpress_scheduler` (MIT; bilkul naya, 0 stars — pehle dev bench par test karein; sirf Frappe v16)
 
 ---

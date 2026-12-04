@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 18 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 19 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -92,5 +92,10 @@
 - **What/why:** Tally Prime se ERPNext mein data migrate karta hai Frappe REST API se — masters (Account, Customer, Supplier, Contact, Address) aur transactions (Purchase Invoice, Sales Invoice, Payment Entry, Journal Entry), Tally Prime mein load ki gayi TDL files se driven. laxmantandon/express_tally ka fixed fork hai.
 - **Hum isay kaise istemal kar sakte hain:** Tally Prime trial company par poori migration test karein, phir isay fixed-price "Tally → ERPNext migration" service ke tor par bechein — Pakistan/India market mein sab se repeatable lead source hai.
 - **GitHub:** https://github.com/omthakuralera/express_tally — `bench get-app https://github.com/omthakuralera/express_tally` (fork hai — README ki install command ab bhi original ki taraf point karti hai; pehle india-compliance install hona chahiye)
+
+### ZoomOps — Frappe Desk se multi-account Zoom meetings + webinars
+- **What/why:** Desk se taqreeban 10 alag Zoom accounts ki meetings aur webinars manage karein — schedule, edit aur cancel; two-way sync; attendance tracking; har Zoom API call aur meeting change ka audit trail. Ek DocType mein meetings aur webinars dono; panelists ko personal join links; registration approve/deny bulk mein. Har account ke liye Server-to-Server OAuth, encrypted secrets. Frappe v15 ke liye bana hai, v16 bhi target karta hai.
+- **Hum isay kaise istemal kar sakte hain:** training sessions aur client demos Desk se schedule karein, attendance customer record ke saath — agle service-client proposal mein isay "training & webinar" workflow ke tor par offer karein.
+- **GitHub:** https://github.com/sharif-basha/zoomops — `bench get-app https://github.com/sharif-basha/zoomops` (MIT; bilkul naya, 0 stars — pehle dev bench par test karein; har account ke liye Zoom Server-to-Server OAuth app chahiye)
 
 ---

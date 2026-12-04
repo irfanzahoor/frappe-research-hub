@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 18 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 19 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -92,5 +92,10 @@
 - **What/why:** migrates data from Tally Prime to ERPNext over the Frappe REST API — masters (Account, Customer, Supplier, Contact, Address) and transactions (Purchase Invoice, Sales Invoice, Payment Entry, Journal Entry), driven by TDL files loaded in Tally Prime. A fixed fork of laxmantandon/express_tally.
 - **How we can use it:** test the full migration on a Tally Prime trial company, then sell it as a fixed-price "Tally → ERPNext migration" service — the most repeatable lead source in the Pakistan/India market.
 - **GitHub:** https://github.com/omthakuralera/express_tally — `bench get-app https://github.com/omthakuralera/express_tally` (a fork — the README's install command still points at the original; needs india-compliance installed first)
+
+### ZoomOps — multi-account Zoom meetings + webinars from Frappe Desk
+- **What/why:** manage meetings and webinars across about 10 separate Zoom accounts from Desk — schedule, edit and cancel; two-way sync; attendance tracking; audit trail of every Zoom API call and meeting change. One DocType holds meetings and webinars; panelists with personal join links; registration with approve/deny in bulk. Server-to-Server OAuth per account, encrypted secrets. Built for Frappe v15, also targets v16.
+- **How we can use it:** schedule training sessions and client demos from Desk with attendance next to the customer record — offer it as the "training & webinar" workflow in the next service-client proposal.
+- **GitHub:** https://github.com/sharif-basha/zoomops — `bench get-app https://github.com/sharif-basha/zoomops` (MIT; brand-new, 0 stars — test on a dev bench first; needs a Zoom Server-to-Server OAuth app per account)
 
 ---

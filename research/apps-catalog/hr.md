@@ -1,6 +1,6 @@
 # HR — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 3 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 4 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 **Baseline:** **Frappe HR / HRMS** (official) — https://github.com/frappe/hrms, `bench get-app hrms` — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. **How we can use it:** sell HRMS as a standalone add-on to clients running ERPNext without HR; the ESS PWA at `/hrms` is a mobile attendance pitch for factories with shift workers.
@@ -19,5 +19,10 @@
 - **What/why:** serves the ZKTeco ADMS `/iclock` endpoints itself (no nginx rewrite): terminals push punches and biometric templates, kept as an append-only event log and projected into HRMS Employee Checkin records; protocol layer stdlib-only and fixture-tested.
 - **How we can use it:** the tested gateway for the constant HRMS ask of pushing ZKTeco attendance in — offer it as a ready-made piece in HRMS implementations instead of a one-off script.
 - **GitHub:** https://github.com/azharul-islam/washingtonia_attendance — `bench get-app https://github.com/azharul-islam/washingtonia_attendance.git` (MIT, Frappe v16)
+
+### Welcome Aboard — access-request approvals in Telegram for ERPNext onboarding
+- **What/why:** employee access requests live in ERPNext and managers approve them in Telegram (via Activepieces flows). Core rules are database-free and unit-tested without a bench.
+- **How we can use it:** offer it with the next HRMS implementation where onboarding access is a manual WhatsApp/email chase — approvals in Telegram, tracked in ERPNext.
+- **GitHub:** https://github.com/AlionaVr/welcome_aboard — `bench get-app https://github.com/AlionaVr/welcome_aboard --branch main` (MIT; brand-new, 0 stars — needs the Activepieces flows from the project repo to run end to end; test on a dev bench first)
 
 ---
