@@ -1,6 +1,6 @@
 # Manufacturing — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 4 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 5 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 Note: ERPNext core already ships multi-level BOMs, work orders, job cards, Production Plan/MRP, subcontracting and quality inspection — these apps add industry or planning depth.
@@ -24,5 +24,10 @@ Note: ERPNext core already ships multi-level BOMs, work orders, job cards, Produ
 - **What/why:** crop/livestock management domain for agri-business clients, inside the same ERP.
 - **How we can use it:** offer it to sugar mills, dairy farms and seed companies — a large Pakistani segment most ERP vendors ignore.
 - **GitHub:** https://github.com/frappe/agriculture — `bench get-app https://github.com/frappe/agriculture`
+
+### Rebuilds — rebuild jobs for Frappe/ERPNext (ECUs, gearboxes, …)
+- **What/why:** rebuild/remanufacturing service jobs — a customer asks for a unit to be rebuilt through a public web form, gets an instant reply with job number, price and shipping instructions, and the job moves through an 8-stage workflow to an invoice with a payment link and a payable to the rebuilder. Uses ERPNext's own Web Forms, Workflow, Email Templates and Item Prices.
+- **How we can use it:** pitch it to electronics and auto rebuild/repair shops (ECU, gearbox, industrial equipment) — a niche most ERP vendors ignore — and demo the request-form-to-paid flow on a staging bench.
+- **GitHub:** https://github.com/JamesonRGrieve/frappe-rebuilds — `bench get-app https://github.com/JamesonRGrieve/frappe-rebuilds` (AGPL-3.0; published 5 Dec 2026, 0 stars — test on a dev bench first; requires ERPNext)
 
 ---

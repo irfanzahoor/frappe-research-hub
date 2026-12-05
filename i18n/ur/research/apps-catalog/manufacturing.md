@@ -1,6 +1,6 @@
 # Manufacturing — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 4 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 5 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 Note: ERPNext core mein pehle se multi-level BOMs, work orders, job cards, Production Plan/MRP, subcontracting aur quality inspection hain — ye apps industry ya planning depth add karte hain.
@@ -24,5 +24,10 @@ Note: ERPNext core mein pehle se multi-level BOMs, work orders, job cards, Produ
 - **What/why:** agri-business clients ke liye crop/livestock management domain, usi ERP ke andar.
 - **Hum isay kaise istemal kar sakte hain:** sugar mills, dairy farms aur seed companies ko offer karein — ek bara Pakistani segment jise zyada tar ERP vendors ignore karte hain.
 - **GitHub:** https://github.com/frappe/agriculture — `bench get-app https://github.com/frappe/agriculture`
+
+### Rebuilds — rebuild jobs for Frappe/ERPNext (ECUs, gearboxes, …)
+- **What/why:** rebuild/remanufacturing service jobs — customer web form se unit rebuild karne ki request karta hai, foran job number, price aur shipping instructions ke saath reply milta hai, aur job 8-stage workflow se guzar kar invoice + payment link aur rebuilder ko payable tak jata hai. ERPNext ke apne Web Forms, Workflow, Email Templates aur Item Prices istemal karta hai.
+- **Hum isay kaise istemal kar sakte hain:** electronics aur auto rebuild/repair shops (ECU, gearbox, industrial equipment) ko pitch karein — ek aisa niche jise zyada tar ERP vendors ignore karte hain — aur request-form-se-Paid-tak ka flow staging bench par demo karein.
+- **GitHub:** https://github.com/JamesonRGrieve/frappe-rebuilds — `bench get-app https://github.com/JamesonRGrieve/frappe-rebuilds` (AGPL-3.0; 5 Dec 2026 ko publish hua, 0 stars — pehle dev bench par test karein; ERPNext chahiye)
 
 ---
