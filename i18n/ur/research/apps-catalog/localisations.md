@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 15 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 16 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -77,5 +77,10 @@
 - **What/why:** German sole traders ke liye EÜR profit report, VAT annual return figures aur AVEÜR banata hai, seedha ERPNext ledger se. GPL-3.0, CI ke saath.
 - **Hum isay kaise istemal kar sakte hain:** DACH package mein shamil karein — German sole-trader prospect ko custom-build estimate ki bajaye EÜR ka tayyar jawab mile; quote karne se pehle aik dafa German tax adviser se output verify karwa lein.
 - **GitHub:** https://github.com/hotfix/frappe-euer — `bench get-app https://github.com/hotfix/frappe-euer` (sirf Germany; bilkul naya, 0 stars)
+
+### NBrain MENA Compliance — Pan-MENA e-invoicing (Saudi ZATCA, Egypt ETA, 8 VAT jurisdictions)
+- **What/why:** Frappe v15/v16 aur ERPNext ke liye drop-in app — 8 MENA VAT jurisdictions mein e-invoicing compliance: Saudi ZATCA Phase 1 aur 2 (TLV Base64 QR + PIH hash chain), Egypt ETA v1.0 (canonical serializer + SHA-256 hash), 2- aur 3-decimal MENA VAT (SA 15%, EG 14%, AE 5%, BH 10%, OM 5%, JO 16%, MA 20%, TN 19%), aur Arabic Tafqeet, ZATCA QR, ETA hash, exact VAT aur IBAN validation ke liye Jinja2 print-format filters. Sales Invoice aur POS Invoice submit par validate hote hain.
+- **Hum isay kaise istemal kar sakte hain:** Saudi clients ko fixed-price "ZATCA-ready" service offer karein — valid QR + hash chain qanooni zaroorat hai, nice-to-have nahi — aur wahi app Egypt, UAE, Bahrain, Oman, Jordan, Morocco aur Tunisia ke liye reuse karein; quote karne se pehle QR aur PIH chain ko ZATCA ke apne validator se verify karein.
+- **GitHub:** https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance — `bench get-app https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance` (MIT; bilkul naya, 0 stars — validation hooks + print-format helpers, koi naya DocType nahi; pehle dev bench par test karein)
 
 ---

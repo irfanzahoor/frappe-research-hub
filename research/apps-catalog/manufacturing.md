@@ -1,6 +1,6 @@
 # Manufacturing — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 5 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 6 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 Note: ERPNext core already ships multi-level BOMs, work orders, job cards, Production Plan/MRP, subcontracting and quality inspection — these apps add industry or planning depth.
@@ -29,5 +29,10 @@ Note: ERPNext core already ships multi-level BOMs, work orders, job cards, Produ
 - **What/why:** rebuild/remanufacturing service jobs — a customer asks for a unit to be rebuilt through a public web form, gets an instant reply with job number, price and shipping instructions, and the job moves through an 8-stage workflow to an invoice with a payment link and a payable to the rebuilder. Uses ERPNext's own Web Forms, Workflow, Email Templates and Item Prices.
 - **How we can use it:** pitch it to electronics and auto rebuild/repair shops (ECU, gearbox, industrial equipment) — a niche most ERP vendors ignore — and demo the request-form-to-paid flow on a staging bench.
 - **GitHub:** https://github.com/JamesonRGrieve/frappe-rebuilds — `bench get-app https://github.com/JamesonRGrieve/frappe-rebuilds` (AGPL-3.0; published 5 Dec 2026, 0 stars — test on a dev bench first; requires ERPNext)
+
+### Warehouse Labels — barcode/QR labels + hierarchical storage locations (ERPNext v16)
+- **What/why:** hierarchical physical storage locations (up to 4 levels, bulk creation, native Warehouse integration) plus configurable barcode labels (Code 128 and QR, batch generation, rendered previews) printed via PDF, PNG, ZPL or direct CUPS/IPP printing, with printer profiles and print-job history. Hardware-tested on Brother PT-P700; Zebra-compatible via ZPL.
+- **How we can use it:** sell a small fixed-price "warehouse labelling" job to spare-parts, workshop and warehouse clients — labelled, scannable locations on top of ERPNext's Warehouse tree, paired with a Brother or Zebra printer; confirm the client's printer model against the tested profiles first.
+- **GitHub:** https://github.com/bebbo666/warehouse-labels — `bench get-app https://github.com/bebbo666/warehouse-labels` (MIT, v0.2.0; brand-new, 0 stars — requires ERPNext v16; Zebra hardware validation still pending per the README — test on a dev bench first)
 
 ---

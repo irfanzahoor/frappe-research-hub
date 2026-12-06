@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 19 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 20 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -97,5 +97,10 @@
 - **What/why:** manage meetings and webinars across about 10 separate Zoom accounts from Desk — schedule, edit and cancel; two-way sync; attendance tracking; audit trail of every Zoom API call and meeting change. One DocType holds meetings and webinars; panelists with personal join links; registration with approve/deny in bulk. Server-to-Server OAuth per account, encrypted secrets. Built for Frappe v15, also targets v16.
 - **How we can use it:** schedule training sessions and client demos from Desk with attendance next to the customer record — offer it as the "training & webinar" workflow in the next service-client proposal.
 - **GitHub:** https://github.com/sharif-basha/zoomops — `bench get-app https://github.com/sharif-basha/zoomops` (MIT; brand-new, 0 stars — test on a dev bench first; needs a Zoom Server-to-Server OAuth app per account)
+
+### Frappe S3 Integration — S3-compatible attachment storage (AWS S3, R2, MinIO, B2)
+- **What/why:** offloads attachments to S3-compatible storage with zero core modifications — native hooks, DocType include/exclude lists, multipart upload for files ≥ 8 MB, two-way migration (Local ↔ S3), private files behind Frappe permission checks + short-lived pre-signed URLs, audit logging, and a settings dashboard with live counts. Cloudflare R2 and custom CDN support for zero-egress delivery.
+- **How we can use it:** offer it as an infra add-on to clients whose backups ballooned because of attachments — move files to cheap object storage (R2's zero egress keeps running costs near zero) and keep database backups fast; use it on NexTash's own demo benches too.
+- **GitHub:** https://github.com/b0yx/frappe_s3_integration — `bench get-app https://github.com/b0yx/frappe_s3_integration` (MIT; brand-new, 0 stars — Frappe v16, Python 3.14+, has CI; a different, fuller-featured app than the official frappe/s3-attachment already listed in Developer tools — test on a dev bench first, and plan the migration of existing local files)
 
 ---

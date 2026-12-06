@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 14 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 15 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -72,5 +72,10 @@
 - **What/why:** pick up to 25 rows in a Desk list (or a saved form) and run a Flow agent on all of them — Actions → Process with Flow — with live per-document progress under Flow → Batches. Turns Flow from one-document-at-a-time into batch processing.
 - **How we can use it:** pair it with the v16.62.0 Flow builder in demos — build the flow, then run it on a batch of draft invoices and show the live receipts; offer batch agent runs as part of an AI-automation package.
 - **GitHub:** https://github.com/aXeTech-NL/frappe-flow-batch — `bench get-app --branch feat/run-selected-trigger https://github.com/aXeTech-NL/frappe-flow-batch.git` (Apache-2.0; needs Frappe v16.60.2+ with native Flow — install from the feature branch until PR #2 is merged)
+
+### Frappe Files MCP — MCP gateway + ChatGPT file exchange + report/document exports (Frappe v16+)
+- **What/why:** wraps Frappe's built-in MCP server and adds bidirectional ChatGPT file exchange, Desk-parity private attachment reading (native MCP image vision, pure-Python extraction for PDF/DOCX/XLSX/CSV/TXT/JSON) and on-demand report/document exports — 21 tools behind one OAuth-protected endpoint. SSRF-hardened downloads, files default to private with SHA-256 proof.
+- **How we can use it:** build the AI-assistant demo that touches real documents — show a client ChatGPT reading their attached invoice and exporting a report as XLSX/PDF, with Desk permissions enforced; keep the endpoint on a dev bench until the OAuth/host-allowlist settings are reviewed.
+- **GitHub:** https://github.com/ztechnium/frappe_files_mcp — `bench get-app https://github.com/ztechnium/frappe_files_mcp` (MIT; brand-new, 0 stars — enable MCP in System Settings first; test on a dev bench first)
 
 ---

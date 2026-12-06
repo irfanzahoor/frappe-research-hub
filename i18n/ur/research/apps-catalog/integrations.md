@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 19 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 20 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -97,5 +97,10 @@
 - **What/why:** Desk se taqreeban 10 alag Zoom accounts ki meetings aur webinars manage karein — schedule, edit aur cancel; two-way sync; attendance tracking; har Zoom API call aur meeting change ka audit trail. Ek DocType mein meetings aur webinars dono; panelists ko personal join links; registration approve/deny bulk mein. Har account ke liye Server-to-Server OAuth, encrypted secrets. Frappe v15 ke liye bana hai, v16 bhi target karta hai.
 - **Hum isay kaise istemal kar sakte hain:** training sessions aur client demos Desk se schedule karein, attendance customer record ke saath — agle service-client proposal mein isay "training & webinar" workflow ke tor par offer karein.
 - **GitHub:** https://github.com/sharif-basha/zoomops — `bench get-app https://github.com/sharif-basha/zoomops` (MIT; bilkul naya, 0 stars — pehle dev bench par test karein; har account ke liye Zoom Server-to-Server OAuth app chahiye)
+
+### Frappe S3 Integration — S3-compatible attachment storage (AWS S3, R2, MinIO, B2)
+- **What/why:** attachments ko S3-compatible storage par shift karta hai — zero core modifications, native hooks, DocType include/exclude lists, 8 MB+ files ke liye multipart upload, two-way migration (Local ↔ S3), private files Frappe permission checks + short-lived pre-signed URLs ke peeche, audit logging, aur live counts wala settings dashboard. Cloudflare R2 aur custom CDN support — zero-egress delivery.
+- **Hum isay kaise istemal kar sakte hain:** un clients ko infra add-on offer karein jin ke backups attachments ki wajah se balloon ho gaye hain — files cheap object storage par, database backups tez; R2 ki zero egress se running cost taqreeban zero; NexTash ke apne demo benches par bhi use karein.
+- **GitHub:** https://github.com/b0yx/frappe_s3_integration — `bench get-app https://github.com/b0yx/frappe_s3_integration` (MIT; bilkul naya, 0 stars — Frappe v16, Python 3.14+, CI hai; Developer tools mein pehle se listed official frappe/s3-attachment se mukhtalif, zyada feature-full app hai — pehle dev bench par test karein, aur maujooda local files ki migration plan karein)
 
 ---

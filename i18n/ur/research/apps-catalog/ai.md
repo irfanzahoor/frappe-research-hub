@@ -1,6 +1,6 @@
 # AI Tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 14 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 15 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -72,5 +72,10 @@
 - **What/why:** Desk list mein 25 rows tak select karke (ya saved form par) Flow agent chalaiye — Actions → Process with Flow — Flow → Batches mein har document ki live progress. Flow ko ek-ek document se batch processing bana deta hai.
 - **Hum isay kaise istemal kar sakte hain:** v16.62.0 ke Flow builder ke saath demo mein pair karein — flow banayein, phir 25 draft invoices par ek saath chalakar live receipts dikhayein; batch agent runs ko AI-automation package ka hissa banakar offer karein.
 - **GitHub:** https://github.com/aXeTech-NL/frappe-flow-batch — `bench get-app --branch feat/run-selected-trigger https://github.com/aXeTech-NL/frappe-flow-batch.git` (Apache-2.0; Frappe v16.60.2+ with native Flow chahiye — PR #2 merge hone tak feature branch se install karein)
+
+### Frappe Files MCP — MCP gateway + ChatGPT file exchange + report/document exports (Frappe v16+)
+- **What/why:** Frappe ke built-in MCP server ko wrap karta hai aur bidirectional ChatGPT file exchange, Desk-parity private attachment reading (native MCP image vision, PDF/DOCX/XLSX/CSV/TXT/JSON ke liye pure-Python extraction) aur on-demand report/document exports add karta hai — 21 tools, ek OAuth-protected endpoint ke peeche. SSRF-hardened downloads, files by default private hoti hain (SHA-256 proof ke saath).
+- **Hum isay kaise istemal kar sakte hain:** AI-assistant demo banayein jo asal documents ko touch kare — client ko dikhayein ke ChatGPT un ka attached invoice parh kar report XLSX/PDF mein export kar sakta hai, Desk permissions ke saath; OAuth/host-allowlist settings review karne tak endpoint dev bench par hi rakhein.
+- **GitHub:** https://github.com/ztechnium/frappe_files_mcp — `bench get-app https://github.com/ztechnium/frappe_files_mcp` (MIT; bilkul naya, 0 stars — pehle System Settings mein MCP enable karein; dev bench par test karein)
 
 ---

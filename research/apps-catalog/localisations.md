@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 15 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 16 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -77,5 +77,10 @@
 - **What/why:** produces the German EÜR profit report, VAT annual return figures and AVEÜR for sole traders, reading straight from the ERPNext ledger. GPL-3.0, with CI.
 - **How we can use it:** add it to the DACH package for German sole-trader prospects — a concrete EÜR answer instead of a custom-build estimate; verify the output with a German tax adviser once before quoting.
 - **GitHub:** https://github.com/hotfix/frappe-euer — `bench get-app https://github.com/hotfix/frappe-euer` (Germany-only; brand-new, 0 stars)
+
+### NBrain MENA Compliance — Pan-MENA e-invoicing (Saudi ZATCA, Egypt ETA, 8 VAT jurisdictions)
+- **What/why:** drop-in Frappe v15/v16 & ERPNext app for e-invoicing compliance across 8 MENA VAT jurisdictions — Saudi ZATCA Phase 1 & 2 (TLV Base64 QR + PIH hash chain), Egypt ETA v1.0 (canonical serializer + SHA-256 hash), 2- and 3-decimal MENA VAT (SA 15%, EG 14%, AE 5%, BH 10%, OM 5%, JO 16%, MA 20%, TN 19%), plus Jinja2 print-format filters for Arabic Tafqeet, ZATCA QR, ETA hash, exact VAT and IBAN validation. Hooks validate Sales Invoice and POS Invoice at submit.
+- **How we can use it:** package it as a fixed-price "ZATCA-ready" service for Saudi clients — valid QR + hash chain is a legal requirement, not a nice-to-have — and reuse the same app for Egypt, UAE, Bahrain, Oman, Jordan, Morocco and Tunisia; verify the QR and PIH chain against ZATCA's own validator before quoting.
+- **GitHub:** https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance — `bench get-app https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance` (MIT; brand-new, 0 stars — validation hooks + print-format helpers, no new DocTypes; test on a dev bench first)
 
 ---
