@@ -1,6 +1,6 @@
 # Manufacturing — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 6 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 7 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 Note: ERPNext core already ships multi-level BOMs, work orders, job cards, Production Plan/MRP, subcontracting and quality inspection — these apps add industry or planning depth.
@@ -34,5 +34,10 @@ Note: ERPNext core already ships multi-level BOMs, work orders, job cards, Produ
 - **What/why:** hierarchical physical storage locations (up to 4 levels, bulk creation, native Warehouse integration) plus configurable barcode labels (Code 128 and QR, batch generation, rendered previews) printed via PDF, PNG, ZPL or direct CUPS/IPP printing, with printer profiles and print-job history. Hardware-tested on Brother PT-P700; Zebra-compatible via ZPL.
 - **How we can use it:** sell a small fixed-price "warehouse labelling" job to spare-parts, workshop and warehouse clients — labelled, scannable locations on top of ERPNext's Warehouse tree, paired with a Brother or Zebra printer; confirm the client's printer model against the tested profiles first.
 - **GitHub:** https://github.com/bebbo666/warehouse-labels — `bench get-app https://github.com/bebbo666/warehouse-labels` (MIT, v0.2.0; brand-new, 0 stars — requires ERPNext v16; Zebra hardware validation still pending per the README — test on a dev bench first)
+
+### frappe-part11 — FDA 21 CFR Part 11 compliance for ERPNext
+- **What/why:** FDA 21 CFR Part 11 compliance — hash-chained audit trails, electronic signatures, immutable records — for ERPNext sites in regulated production.
+- **How we can use it:** pitch a fixed-price "Part 11 readiness" service to pharma and life-science clients — e-signatures + tamper-evident audit trails verified on a dev bench first; pair it with Warehouse Labels for a pharma-warehouse story.
+- **GitHub:** https://github.com/GuapoCloud69/frappe-part11 — `bench get-app https://github.com/GuapoCloud69/frappe-part11.git` (no licence file visible; 1 commit, very thin README — verify the hash chain and e-signature flow on a dev bench before promising Part 11 compliance to any client)
 
 ---

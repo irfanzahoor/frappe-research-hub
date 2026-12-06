@@ -1,6 +1,6 @@
 # Manufacturing — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 6 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 7 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 Note: ERPNext core mein pehle se multi-level BOMs, work orders, job cards, Production Plan/MRP, subcontracting aur quality inspection hain — ye apps industry ya planning depth add karte hain.
@@ -34,5 +34,10 @@ Note: ERPNext core mein pehle se multi-level BOMs, work orders, job cards, Produ
 - **What/why:** hierarchical physical storage locations (4 levels tak, bulk creation, native Warehouse integration) aur configurable barcode labels (Code 128 aur QR, batch generation, rendered previews) — print PDF, PNG, ZPL ya direct CUPS/IPP se, printer profiles aur print-job history ke saath. Brother PT-P700 par hardware-tested; ZPL se Zebra-compatible.
 - **Hum isay kaise istemal kar sakte hain:** spare-parts, workshop aur warehouse clients ko chhota fixed-price "warehouse labelling" job offer karein — ERPNext ke Warehouse tree par labelled, scannable locations, Brother ya Zebra printer ke saath; pehle client ke printer model ko tested profiles se match karein.
 - **GitHub:** https://github.com/bebbo666/warehouse-labels — `bench get-app https://github.com/bebbo666/warehouse-labels` (MIT, v0.2.0; bilkul naya, 0 stars — ERPNext v16 chahiye; README ke mutabiq Zebra hardware validation abhi pending hai — pehle dev bench par test karein)
+
+### frappe-part11 — FDA 21 CFR Part 11 compliance for ERPNext
+- **What/why:** regulated production mein ERPNext sites ke liye FDA 21 CFR Part 11 compliance — hash-chained audit trails, electronic signatures, immutable records.
+- **Hum isay kaise istemal kar sakte hain:** pharma aur life-science clients ko fixed-price "Part 11 readiness" service offer karein — e-signatures + tamper-evident audit trails, pehle dev bench par verify kar ke; pharma-warehouse story ke liye Warehouse Labels ke saath pair karein.
+- **GitHub:** https://github.com/GuapoCloud69/frappe-part11 — `bench get-app https://github.com/GuapoCloud69/frappe-part11.git` (koi licence file nazar nahi aa rahi; 1 commit, bahut mukhtasar README — kisi client ko Part 11 compliance promise karne se pehle hash chain aur e-signature flow dev bench par verify karein)
 
 ---

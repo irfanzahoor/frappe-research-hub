@@ -1,6 +1,6 @@
 # AI Tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 15 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 16 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -77,5 +77,10 @@
 - **What/why:** Frappe ke built-in MCP server ko wrap karta hai aur bidirectional ChatGPT file exchange, Desk-parity private attachment reading (native MCP image vision, PDF/DOCX/XLSX/CSV/TXT/JSON ke liye pure-Python extraction) aur on-demand report/document exports add karta hai — 21 tools, ek OAuth-protected endpoint ke peeche. SSRF-hardened downloads, files by default private hoti hain (SHA-256 proof ke saath).
 - **Hum isay kaise istemal kar sakte hain:** AI-assistant demo banayein jo asal documents ko touch kare — client ko dikhayein ke ChatGPT un ka attached invoice parh kar report XLSX/PDF mein export kar sakta hai, Desk permissions ke saath; OAuth/host-allowlist settings review karne tak endpoint dev bench par hi rakhein.
 - **GitHub:** https://github.com/ztechnium/frappe_files_mcp — `bench get-app https://github.com/ztechnium/frappe_files_mcp` (MIT; bilkul naya, 0 stars — pehle System Settings mein MCP enable karein; dev bench par test karein)
+
+### CremaFrappe — AI brochure writer + in-Desk AI chat
+- **What/why:** ek Frappe app (`frappe_crema`) jis mein do Desk pages hain — Brochure page company name + website se mukammal company brochure markdown mein likhta hai (Save as PDF se Company Brochure record mein PDF attach ho jata hai), aur CremaChat page markdown replies, Stop/Copy/Regenerate/New chat ke saath, har chat Crema Assistant record ke tor par save hoti hai. LLM Crema Setting mein configure hota hai: Ollama, Gemini, OpenAI, Claude ya Deepseek.
+- **Hum isay kaise istemal kar sakte hain:** client meetings mein foran AI demo chalayein — prospect ki apni website se brochure PDF bana kar dein, phir Desk mein chat karein; Ollama par locally chalayein to demo ki koi cost nahi; "aapki website se AI company profile" ek chhoti fixed-price service ke tor par offer karein.
+- **GitHub:** https://github.com/PatelAasif-Official/CremaFrappe — `bench get-app https://github.com/PatelAasif-Official/CremaFrappe` (MIT; bilkul naya, 0 stars — README wala `--branch version-1` flag maujood nahi, plain URL se install karein; `openai` package abhi pyproject.toml mein nahi — pehle dev bench par test karein; ye woh "Frappe Crema" LLM toolkit nahi hai jo is category mein pehle se listed hai)
 
 ---

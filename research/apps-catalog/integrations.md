@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 20 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 21 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -102,5 +102,10 @@
 - **What/why:** offloads attachments to S3-compatible storage with zero core modifications — native hooks, DocType include/exclude lists, multipart upload for files ≥ 8 MB, two-way migration (Local ↔ S3), private files behind Frappe permission checks + short-lived pre-signed URLs, audit logging, and a settings dashboard with live counts. Cloudflare R2 and custom CDN support for zero-egress delivery.
 - **How we can use it:** offer it as an infra add-on to clients whose backups ballooned because of attachments — move files to cheap object storage (R2's zero egress keeps running costs near zero) and keep database backups fast; use it on NexTash's own demo benches too.
 - **GitHub:** https://github.com/b0yx/frappe_s3_integration — `bench get-app https://github.com/b0yx/frappe_s3_integration` (MIT; brand-new, 0 stars — Frappe v16, Python 3.14+, has CI; a different, fuller-featured app than the official frappe/s3-attachment already listed in Developer tools — test on a dev bench first, and plan the migration of existing local files)
+
+### VEX Pay — payment gateway for ERPNext (Venezuela, VES/USDT)
+- **What/why:** adds VEX Pay as a payment gateway to ERPNext v15/v16 — customers pay a Payment Request on VEX Pay's hosted checkout in bolívares or USDT, and ERPNext records the Payment Entry; webhook registered on save plus a 10-minute scheduled check for missed webhooks. v0.1.0 beta, tests included.
+- **How we can use it:** Venezuela-only, so not a product for our clients — use it as the reference build for a JazzCash/Easypaisa gateway for Pakistani clients: study the webhook + reconciliation-check pattern before writing gateway code.
+- **GitHub:** https://github.com/chuventures/vexpay-erpnext — `bench get-app https://github.com/chuventures/vexpay-erpnext` (MIT; Venezuela-only, beta — needs the `payments` app on the same site; refunds are recorded by hand; read-only mirror, PRs can't be merged there — test with a Test key first)
 
 ---

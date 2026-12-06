@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 11 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 12 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -57,5 +57,10 @@
 - **What/why:** Frappe v16 ke liye booking aur scheduling — booking links, team round robin, Google Meet aur Zoho integrations, kisi bhi page par embeds, aur reports. Vue + Reka UI frontend, wiki user guide.
 - **Hum isay kaise istemal kar sakte hain:** intro calls aur support slots ke booking links external scheduler ke bajaye NexTash ki apni Frappe site par lagayein; phir yehi setup clinics, consultants aur training clients ko offer karein jo appointments lete hain.
 - **GitHub:** https://github.com/Venkateshvenki404224/benchpress_scheduler — `bench get-app https://github.com/Venkateshvenki404224/benchpress_scheduler` (MIT; bilkul naya, 0 stars — pehle dev bench par test karein; sirf Frappe v16)
+
+### Project From Sales Order — submit par templated projects
+- **What/why:** submitted Sales Order ke liye us ke Project Template se project banata hai, to project apni tasks ke saath start hota hai — ERPNext ka built-in Create → Project template khali chhor deta hai, aur baad mein lagaya hua template kabhi tasks nahi banata. Order kabhi block nahi hota (creation commit ke baad queue hoti hai), idempotent hai, Administrator ke tor par chalta hai.
+- **Hum isay kaise istemal kar sakte hain:** project-based clients (engineering, services, construction) ko offer karein — Sales Order → Project handover automatic ho jata hai; ek asal project template ke saath demo bench par dikhayein ke order submit hote hi project tasks ke saath ban jata hai.
+- **GitHub:** https://github.com/openso-de/project-from-sales-order — `bench get-app https://git.openso.de/openso/project-from-sales-order` (MIT; canonical repo git.openso.de hai, GitHub us ka mirror hai — app install ke baad switched off rehta hai jab tak settings mein enable na karein; ERPNext v15, v16 aur v17)
 
 ---

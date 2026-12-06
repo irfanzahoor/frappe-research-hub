@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 11 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 12 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -57,5 +57,10 @@
 - **What/why:** booking and scheduling for Frappe v16 — booking links, team round robin, Google Meet and Zoho integrations, embeds on any page, and reports. Vue + Reka UI frontend, wiki user guide.
 - **How we can use it:** put booking links for intro calls and support slots on NexTash's own Frappe site instead of an external scheduler; then offer the same setup to clinics, consultants and training clients who take appointments.
 - **GitHub:** https://github.com/Venkateshvenki404224/benchpress_scheduler — `bench get-app https://github.com/Venkateshvenki404224/benchpress_scheduler` (MIT; brand-new, 0 stars — test on a dev bench first; Frappe v16 only)
+
+### Project From Sales Order — templated projects on submit
+- **What/why:** creates the project for a submitted Sales Order from its Project Template, so the project starts with its tasks — ERPNext's built-in Create → Project leaves the template empty and a template set later never creates tasks. Never blocks an order (creation is queued after commit), idempotent, runs as Administrator.
+- **How we can use it:** offer it to project-based clients (engineering, services, construction) — the Sales Order → Project handover becomes automatic; demo it on a bench with a real project template and show the order-to-project flow end to end.
+- **GitHub:** https://github.com/openso-de/project-from-sales-order — `bench get-app https://git.openso.de/openso/project-from-sales-order` (MIT; canonical repo is git.openso.de, GitHub is its mirror — the app installs switched off until enabled in settings; ERPNext v15, v16 and v17)
 
 ---

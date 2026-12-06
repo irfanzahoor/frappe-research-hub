@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 15 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 16 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -77,5 +77,10 @@
 - **What/why:** wraps Frappe's built-in MCP server and adds bidirectional ChatGPT file exchange, Desk-parity private attachment reading (native MCP image vision, pure-Python extraction for PDF/DOCX/XLSX/CSV/TXT/JSON) and on-demand report/document exports — 21 tools behind one OAuth-protected endpoint. SSRF-hardened downloads, files default to private with SHA-256 proof.
 - **How we can use it:** build the AI-assistant demo that touches real documents — show a client ChatGPT reading their attached invoice and exporting a report as XLSX/PDF, with Desk permissions enforced; keep the endpoint on a dev bench until the OAuth/host-allowlist settings are reviewed.
 - **GitHub:** https://github.com/ztechnium/frappe_files_mcp — `bench get-app https://github.com/ztechnium/frappe_files_mcp` (MIT; brand-new, 0 stars — enable MCP in System Settings first; test on a dev bench first)
+
+### CremaFrappe — AI brochure writer + in-Desk AI chat
+- **What/why:** a Frappe app (`frappe_crema`) with two Desk pages — a Brochure page that writes a full company brochure in markdown from a company name + website (Save as PDF stores it as a Company Brochure record), and a CremaChat page with markdown replies, Stop/Copy/Regenerate/New chat, each chat saved as a Crema Assistant record. LLM configured in Crema Setting: Ollama, Gemini, OpenAI, Claude or Deepseek.
+- **How we can use it:** run the instant AI demo in client meetings — feed a prospect's own website and hand them a brochure PDF, then chat in Desk; run it on Ollama locally so the demo costs nothing; offer "AI company profile from your website" as a small fixed-price service.
+- **GitHub:** https://github.com/PatelAasif-Official/CremaFrappe — `bench get-app https://github.com/PatelAasif-Official/CremaFrappe` (MIT; brand-new, 0 stars — README's `--branch version-1` flag does not exist, install from the plain URL; the `openai` package is not in pyproject.toml yet — test on a dev bench first; not the same app as the "Frappe Crema" LLM toolkit already listed here)
 
 ---
