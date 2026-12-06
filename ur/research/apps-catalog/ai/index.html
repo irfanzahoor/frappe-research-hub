@@ -2900,6 +2900,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-files-mcp-mcp-gateway-chatgpt-file-exchange-reportdocument-exports-frappe-v16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Files MCP — MCP gateway + ChatGPT file exchange + report/document exports (Frappe v16+)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3669,6 +3680,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-files-mcp-mcp-gateway-chatgpt-file-exchange-reportdocument-exports-frappe-v16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Files MCP — MCP gateway + ChatGPT file exchange + report/document exports (Frappe v16+)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3704,7 +3726,7 @@
 
 <h1 id="ai-tools-frappe-erpnext-apps">AI Tools — Frappe / ERPNext Apps<a class="headerlink" href="#ai-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 14 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 15 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="erpsmith-ai-dev-copilot-for-erpnext-mcp">ERPSmith — AI dev copilot for ERPNext (MCP)<a class="headerlink" href="#erpsmith-ai-dev-copilot-for-erpnext-mcp" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3789,6 +3811,12 @@
 <li><strong>What/why:</strong> Desk list mein 25 rows tak select karke (ya saved form par) Flow agent chalaiye — Actions → Process with Flow — Flow → Batches mein har document ki live progress. Flow ko ek-ek document se batch processing bana deta hai.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> v16.62.0 ke Flow builder ke saath demo mein pair karein — flow banayein, phir 25 draft invoices par ek saath chalakar live receipts dikhayein; batch agent runs ko AI-automation package ka hissa banakar offer karein.</li>
 <li><strong>GitHub:</strong> https://github.com/aXeTech-NL/frappe-flow-batch — <code>bench get-app --branch feat/run-selected-trigger https://github.com/aXeTech-NL/frappe-flow-batch.git</code> (Apache-2.0; Frappe v16.60.2+ with native Flow chahiye — PR #2 merge hone tak feature branch se install karein)</li>
+</ul>
+<h3 id="frappe-files-mcp-mcp-gateway-chatgpt-file-exchange-reportdocument-exports-frappe-v16">Frappe Files MCP — MCP gateway + ChatGPT file exchange + report/document exports (Frappe v16+)<a class="headerlink" href="#frappe-files-mcp-mcp-gateway-chatgpt-file-exchange-reportdocument-exports-frappe-v16" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> Frappe ke built-in MCP server ko wrap karta hai aur bidirectional ChatGPT file exchange, Desk-parity private attachment reading (native MCP image vision, PDF/DOCX/XLSX/CSV/TXT/JSON ke liye pure-Python extraction) aur on-demand report/document exports add karta hai — 21 tools, ek OAuth-protected endpoint ke peeche. SSRF-hardened downloads, files by default private hoti hain (SHA-256 proof ke saath).</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> AI-assistant demo banayein jo asal documents ko touch kare — client ko dikhayein ke ChatGPT un ka attached invoice parh kar report XLSX/PDF mein export kar sakta hai, Desk permissions ke saath; OAuth/host-allowlist settings review karne tak endpoint dev bench par hi rakhein.</li>
+<li><strong>GitHub:</strong> https://github.com/ztechnium/frappe_files_mcp — <code>bench get-app https://github.com/ztechnium/frappe_files_mcp</code> (MIT; bilkul naya, 0 stars — pehle System Settings mein MCP enable karein; dev bench par test karein)</li>
 </ul>
 <hr />
 

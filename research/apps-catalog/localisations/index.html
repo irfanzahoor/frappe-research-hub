@@ -3219,6 +3219,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#nbrain-mena-compliance-pan-mena-e-invoicing-saudi-zatca-egypt-eta-8-vat-jurisdictions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NBrain MENA Compliance — Pan-MENA e-invoicing (Saudi ZATCA, Egypt ETA, 8 VAT jurisdictions)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3691,6 +3702,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#nbrain-mena-compliance-pan-mena-e-invoicing-saudi-zatca-egypt-eta-8-vat-jurisdictions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NBrain MENA Compliance — Pan-MENA e-invoicing (Saudi ZATCA, Egypt ETA, 8 VAT jurisdictions)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3726,7 +3748,7 @@
 
 <h1 id="localisations-frappe-erpnext-apps">Localisations — Frappe / ERPNext Apps<a class="headerlink" href="#localisations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 15 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 16 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="pakistan-localisation-official-erpnext-15">Pakistan Localisation (official, ERPNext 15+)<a class="headerlink" href="#pakistan-localisation-official-erpnext-15" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3817,6 +3839,12 @@
 <li><strong>What/why:</strong> produces the German EÜR profit report, VAT annual return figures and AVEÜR for sole traders, reading straight from the ERPNext ledger. GPL-3.0, with CI.</li>
 <li><strong>How we can use it:</strong> add it to the DACH package for German sole-trader prospects — a concrete EÜR answer instead of a custom-build estimate; verify the output with a German tax adviser once before quoting.</li>
 <li><strong>GitHub:</strong> https://github.com/hotfix/frappe-euer — <code>bench get-app https://github.com/hotfix/frappe-euer</code> (Germany-only; brand-new, 0 stars)</li>
+</ul>
+<h3 id="nbrain-mena-compliance-pan-mena-e-invoicing-saudi-zatca-egypt-eta-8-vat-jurisdictions">NBrain MENA Compliance — Pan-MENA e-invoicing (Saudi ZATCA, Egypt ETA, 8 VAT jurisdictions)<a class="headerlink" href="#nbrain-mena-compliance-pan-mena-e-invoicing-saudi-zatca-egypt-eta-8-vat-jurisdictions" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> drop-in Frappe v15/v16 &amp; ERPNext app for e-invoicing compliance across 8 MENA VAT jurisdictions — Saudi ZATCA Phase 1 &amp; 2 (TLV Base64 QR + PIH hash chain), Egypt ETA v1.0 (canonical serializer + SHA-256 hash), 2- and 3-decimal MENA VAT (SA 15%, EG 14%, AE 5%, BH 10%, OM 5%, JO 16%, MA 20%, TN 19%), plus Jinja2 print-format filters for Arabic Tafqeet, ZATCA QR, ETA hash, exact VAT and IBAN validation. Hooks validate Sales Invoice and POS Invoice at submit.</li>
+<li><strong>How we can use it:</strong> package it as a fixed-price "ZATCA-ready" service for Saudi clients — valid QR + hash chain is a legal requirement, not a nice-to-have — and reuse the same app for Egypt, UAE, Bahrain, Oman, Jordan, Morocco and Tunisia; verify the QR and PIH chain against ZATCA's own validator before quoting.</li>
+<li><strong>GitHub:</strong> https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance — <code>bench get-app https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance</code> (MIT; brand-new, 0 stars — validation hooks + print-format helpers, no new DocTypes; test on a dev bench first)</li>
 </ul>
 <hr />
 

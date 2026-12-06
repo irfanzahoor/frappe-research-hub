@@ -3235,6 +3235,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-s3-integration-s3-compatible-attachment-storage-aws-s3-r2-minio-b2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe S3 Integration — S3-compatible attachment storage (AWS S3, R2, MinIO, B2)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3779,6 +3790,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-s3-integration-s3-compatible-attachment-storage-aws-s3-r2-minio-b2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe S3 Integration — S3-compatible attachment storage (AWS S3, R2, MinIO, B2)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3814,7 +3836,7 @@
 
 <h1 id="integrations-frappe-erpnext-apps">Integrations — Frappe / ERPNext Apps<a class="headerlink" href="#integrations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 19 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 20 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps">Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)<a class="headerlink" href="#frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3929,6 +3951,12 @@
 <li><strong>What/why:</strong> manage meetings and webinars across about 10 separate Zoom accounts from Desk — schedule, edit and cancel; two-way sync; attendance tracking; audit trail of every Zoom API call and meeting change. One DocType holds meetings and webinars; panelists with personal join links; registration with approve/deny in bulk. Server-to-Server OAuth per account, encrypted secrets. Built for Frappe v15, also targets v16.</li>
 <li><strong>How we can use it:</strong> schedule training sessions and client demos from Desk with attendance next to the customer record — offer it as the "training &amp; webinar" workflow in the next service-client proposal.</li>
 <li><strong>GitHub:</strong> https://github.com/sharif-basha/zoomops — <code>bench get-app https://github.com/sharif-basha/zoomops</code> (MIT; brand-new, 0 stars — test on a dev bench first; needs a Zoom Server-to-Server OAuth app per account)</li>
+</ul>
+<h3 id="frappe-s3-integration-s3-compatible-attachment-storage-aws-s3-r2-minio-b2">Frappe S3 Integration — S3-compatible attachment storage (AWS S3, R2, MinIO, B2)<a class="headerlink" href="#frappe-s3-integration-s3-compatible-attachment-storage-aws-s3-r2-minio-b2" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> offloads attachments to S3-compatible storage with zero core modifications — native hooks, DocType include/exclude lists, multipart upload for files ≥ 8 MB, two-way migration (Local ↔ S3), private files behind Frappe permission checks + short-lived pre-signed URLs, audit logging, and a settings dashboard with live counts. Cloudflare R2 and custom CDN support for zero-egress delivery.</li>
+<li><strong>How we can use it:</strong> offer it as an infra add-on to clients whose backups ballooned because of attachments — move files to cheap object storage (R2's zero egress keeps running costs near zero) and keep database backups fast; use it on NexTash's own demo benches too.</li>
+<li><strong>GitHub:</strong> https://github.com/b0yx/frappe_s3_integration — <code>bench get-app https://github.com/b0yx/frappe_s3_integration</code> (MIT; brand-new, 0 stars — Frappe v16, Python 3.14+, has CI; a different, fuller-featured app than the official frappe/s3-attachment already listed in Developer tools — test on a dev bench first, and plan the migration of existing local files)</li>
 </ul>
 <hr />
 
