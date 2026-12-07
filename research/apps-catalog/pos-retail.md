@@ -1,6 +1,6 @@
 # POS & Retail — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 10 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 11 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### POSNext — modern offline POS for ERPNext (Vue 3)
@@ -52,5 +52,10 @@
 - **What/why:** the backend for a Van Sales Flutter app — token-auth login, POS Profile access, one-call bootstrap (items, images, prices, stock) and order sync, so a delivery rep's van route runs off ERPNext data.
 - **How we can use it:** pair it with a small Flutter front end and offer it as a route-sales package to FMCG/distribution clients — orders, stock and pricing straight from ERPNext, no paper route sheets.
 - **GitHub:** https://github.com/hafeesk/frappe_van_sales — `bench get-app https://github.com/hafeesk/frappe_van_sales` (no licence stated; backend only — needs the companion Flutter app)
+
+### tillpost — offline-first POS for small clothing shops (Android + Linux counter, ERPNext backend)
+- **What/why:** offline-first POS for small clothing shops — an Android phone app and a Linux counter app from one Flutter codebase, with ERPNext as the backend. Sells offline (outbox, never counted twice), offline catalog with photos, camera barcode scan, Bluetooth label printing; counter does keyboard-first selling, held carts, discounts, split payment, bKash/Nagad mobile payments matched from SMS, purchasing with landed costs, customers/loyalty/halkhata credit, cash shifts and reports. ERPNext does the real bookkeeping.
+- **How we can use it:** offer retail and clothing clients a "POS that works without internet" package — run the Docker demo shop in the meeting, price it as a fixed setup; the bKash/Nagad matching is the pattern a JazzCash/Easypaisa flow would follow.
+- **GitHub:** https://github.com/sbferdous/tillpost — no direct `bench get-app` (the Frappe app is in `backend/`); demo shop via `docker compose up -d` (GPL-3.0; running in production in a family clothing shop in Bangladesh since Nov 2026 — bKash/Nagad are Bangladesh mobile money, adapting to JazzCash/Easypaisa is work, not a given; test on a dev bench first)
 
 ---

@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 11 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 12 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -57,5 +57,10 @@
 - **What/why:** har public Web Form par Google reCAPTCHA v2 (checkbox) — baad mein banne wale forms par bhi, har form ki alag setup nahi. Token save hone se pehle Google se verify hota hai; missing, invalid ya reused token, ghalat hostname ya Google unreachable ho to form refuse ho jata hai. MIT, Frappe v16.
 - **Hum isay kaise istemal kar sakte hain:** demo site aur har client site par lagayein jis ka public lead form hai — paanch minute ki install jo form spam rok deti hai.
 - **GitHub:** https://github.com/team-obi-wan/frappe-web-form-recaptcha — `bench get-app https://github.com/team-obi-wan/frappe-web-form-recaptcha` (Google reCAPTCHA site key + secret site config mein chahiye; dono ke baghair app kuch nahi karti)
+
+### closeout — Period Closing Voucher post karne se pehle pre-close checklist
+- **What/why:** aik company aur fiscal year ke liye read-only "Close Readiness" report: saal ke end tak GL balanced, koi drafts nahi, bank reconciled, koi unallocated payments nahi, pehle saal closed, koi pending/failed repost jobs nahi, Stock Closing Entry done, depreciation booked, FX balances year-end rate se compare. Ledger parhta hai, kuch post nahi karta.
+- **Hum isay kaise istemal kar sakte hain:** year-end close service bechein — Closeout chalayein, jo flag ho use fix karein, phir Period Closing Voucher post karein; December year end wale har client ke liye chhota repeatable kaam.
+- **GitHub:** https://github.com/s1dharthpv/closeout — `bench get-app https://github.com/s1dharthpv/closeout --branch develop` (MIT; 7 Dec 2026 ko forum par announce hua; depreciation check apni journal entries se booked rows ko flag karta hai; FX sirf site ke Currency Exchange records use karta hai; sirf chhoti demo company par tested)
 
 ---

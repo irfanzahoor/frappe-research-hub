@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 11 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 12 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -57,5 +57,10 @@
 - **What/why:** Google reCAPTCHA v2 (checkbox) on every public Web Form, including ones created later — no per-form setup. The token is verified with Google before anything is saved; a missing, invalid or reused token, a wrong hostname or an unreachable Google refuses the form. MIT, Frappe v16.
 - **How we can use it:** put it on the demo site and every client site with a public lead form — a five-minute install that stops form spam.
 - **GitHub:** https://github.com/team-obi-wan/frappe-web-form-recaptcha — `bench get-app https://github.com/team-obi-wan/frappe-web-form-recaptcha` (needs a Google reCAPTCHA site key + secret in site config; without both keys the app does nothing)
+
+### closeout — pre-close checklist before you post a Period Closing Voucher
+- **What/why:** a read-only "Close Readiness" report for one company and fiscal year: GL balanced to year end, no drafts, bank reconciled, no unallocated payments, earlier years closed, no pending/failed repost jobs, Stock Closing Entry done, depreciation booked, FX balances vs the year-end rate. It reads the ledger and posts nothing.
+- **How we can use it:** sell a year-end close service — run Closeout, fix what it flags, then post the Period Closing Voucher; a small repeatable job for every client with a December year end.
+- **GitHub:** https://github.com/s1dharthpv/closeout — `bench get-app https://github.com/s1dharthpv/closeout --branch develop` (MIT; announced on the forum 7 Dec 2026; depreciation check flags rows booked with your own journal entries; FX uses only the site's Currency Exchange records; tested on a small demo company only)
 
 ---

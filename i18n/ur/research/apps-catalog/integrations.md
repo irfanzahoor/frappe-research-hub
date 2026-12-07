@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 22 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 23 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -112,5 +112,10 @@
 - **What/why:** SimpleFIN Bridge ($15/saal, read-only) ke zariye US/Canadian bank transactions ERPNext mein pull karta hai — Bank, GL Account aur Bank Account records khud bana leta hai, settled transactions ko submitted Bank Transaction rows ke tor par Bank Reconciliation Tool mein daal deta hai, dedup, idempotent syncs aur balance-checksum fields ke saath. Free public demo bridge se poora flow bank credentials ke baghair test kar sakte hain.
 - **Hum isay kaise istemal kar sakte hain:** kisi bhi US-based client (ya US entity wale client) ko fixed-price "automated bank feed" job offer karein — meeting mein demo sync chalayein, phir unka real SimpleFIN account connect karein; alag se is ka sync pattern (scheduled sync, dedup keys, checksum fields, reconciled-row protection) parh kar samjhein, phir koi Pakistani bank-feed ya JazzCash reconciliation feature banayein.
 - **GitHub:** https://github.com/KANNAHWORLD/frappe-simplefin — `bench get-app https://github.com/KANNAHWORLD/frappe-simplefin.git` (MIT; bilkul naya, 0 stars, 1 commit — Frappe v16.62.2 / ERPNext v16.62.0 par tested hai; sirf US/Canadian banks ke liye, Pakistani bank accounts ke liye directly koi faida nahi — pehli real sync se pehle Sync Start Date opening balance date par set karein; pehle dev bench par test karein)
+
+### wasal_erpnext — ERPNext documents customers ko WhatsApp par bhejein
+- **What/why:** Sales Invoice, Quotation, Sales Order, Delivery Note aur Payment Entry customers ko WhatsApp par PDF + message ke tor par bhejta hai, WAsal service ke zariye. Company number aik dafa QR scan se link karein (na Meta approval, na templates); submit par auto-send; ERPNext Notifications mein WhatsApp channel (payment reminders samet); har company ka apna number; Jinja messages; customer WhatsApp numbers auto-fill; delivery log (sent/delivered/read/failed).
+- **Hum isay kaise istemal kar sakte hain:** trading aur services clients ko fixed-price "invoices on WhatsApp" add-on offer karein — meeting mein client ke apne phone par test invoice bhejein, phir auto-send on kar dein; pehle WAsal plan aur message limits confirm karein.
+- **GitHub:** https://github.com/UsmanSanawar/wasal_erpnext_whatsapp — `bench get-app --branch version-16 https://github.com/UsmanSanawar/wasal_erpnext_whatsapp` (branches version-14/15/16; MIT; bilkul naya, 0 stars, 4 commits — third-party WAsal service par depend karta hai, free API key, plans/limits apply hote hain; QR-linked sessions official WhatsApp Business API se kam stable ho sakte hain; pehle dev bench par test karein)
 
 ---

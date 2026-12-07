@@ -1,6 +1,6 @@
 # POS & Retail — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 10 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 11 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### POSNext — modern offline POS for ERPNext (Vue 3)
@@ -52,5 +52,10 @@
 - **What/why:** Van Sales Flutter app ka backend — token-auth login, POS Profile access, aik call mein bootstrap (items, images, prices, stock) aur order sync, taake delivery rep ki van route ERPNext data par chale.
 - **Hum isay kaise istemal kar sakte hain:** is ke saath aik chhota Flutter front end bana kar FMCG/distribution clients ko route-sales package offer karein — orders, stock aur pricing seedha ERPNext se, paper route sheets ke baghair.
 - **GitHub:** https://github.com/hafeesk/frappe_van_sales — `bench get-app https://github.com/hafeesk/frappe_van_sales` (koi licence nahi likhi; sirf backend — companion Flutter app chahiye)
+
+### tillpost — chhoti clothing shops ke liye offline-first POS (Android + Linux counter, ERPNext backend)
+- **What/why:** chhoti clothing shops ke liye offline-first POS — aik Flutter codebase se Android phone app aur Linux counter app, backend ERPNext. Offline selling (outbox, kabhi double count nahi), photos wali offline catalog, camera barcode scan, Bluetooth label printing; counter par keyboard-first selling, held carts, discounts, split payment, bKash/Nagad mobile payments SMS se match, landed costs wali purchasing, customers/loyalty/halkhata credit, cash shifts aur reports. Asli bookkeeping ERPNext karta hai.
+- **Hum isay kaise istemal kar sakte hain:** retail aur clothing clients ko "bina internet ke chalne wala POS" package offer karein — meeting mein Docker demo shop chalayein, fixed setup price dein; bKash/Nagad matching wohi pattern hai jo JazzCash/Easypaisa flow ke liye chahiye hoga.
+- **GitHub:** https://github.com/sbferdous/tillpost — direct `bench get-app` nahi (Frappe app `backend/` mein hai); demo shop `docker compose up -d` se (GPL-3.0; Bangladesh ki aik family clothing shop mein Nov 2026 se production mein chal raha hai — bKash/Nagad Bangladesh ki mobile money hai, JazzCash/Easypaisa ke liye adapt karna kaam hai; pehle dev bench par test karein)
 
 ---

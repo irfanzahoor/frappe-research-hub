@@ -1,5 +1,5 @@
 ---
-description: "121 genuinely useful Frappe and ERPNext apps in 16 categories, each with what it does, why it helps and how to use it."
+description: "124 genuinely useful Frappe and ERPNext apps in 16 categories, each with what it does, why it helps and how to use it."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -13,7 +13,7 @@ description: "121 genuinely useful Frappe and ERPNext apps in 16 categories, eac
 ## Categories
 
 - [AI tools](apps-catalog/ai.md) — 17 apps: AI copilots, in-Desk assistants, MCP servers, AI agents, ChatGPT file exchange, voice co-worker
-- [POS & Retail](apps-catalog/pos-retail.md) — 10 apps: modern and offline-first POS, restaurant POS, card terminals, van sales
+- [POS & Retail](apps-catalog/pos-retail.md) — 11 apps: modern and offline-first POS, restaurant POS, card terminals, van sales
 - [Invoicing & OCR](apps-catalog/invoicing-ocr.md) — 2 apps: OCR and AI invoice import
 - [Finance](apps-catalog/finance.md) — 2 apps: customer payment recovery, receivables follow-up, asset depreciation report
 - [HR](apps-catalog/hr.md) — 4 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals (+ official HRMS)
@@ -22,9 +22,9 @@ description: "121 genuinely useful Frappe and ERPNext apps in 16 categories, eac
 - [Real Estate](apps-catalog/real-estate.md) — 1 app: property management, leasing, billing, maintenance, tenant portal
 - [Rental](apps-catalog/rental.md) — 1 app: equipment rental, deposits, serial-tracked hire, rental billing
 - [E-commerce](apps-catalog/ecommerce.md) — 4 apps: Shopify, WooCommerce sync, Shopify extensions
-- [Integrations](apps-catalog/integrations.md) — 22 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds
+- [Integrations](apps-catalog/integrations.md) — 23 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds
 - [Localisations](apps-catalog/localisations.md) — 16 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing
-- [Developer tools](apps-catalog/developer-tools.md) — 11 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA
+- [Developer tools](apps-catalog/developer-tools.md) — 12 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness
 - [Productivity](apps-catalog/productivity.md) — 12 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links
 - [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)
 - [Themes](apps-catalog/themes.md) — 4 apps: modern ERPNext v16 Desk themes
