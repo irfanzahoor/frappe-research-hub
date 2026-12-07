@@ -3203,6 +3203,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#closeout-period-closing-voucher-post-karne-se-pehle-pre-close-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        closeout — Period Closing Voucher post karne se pehle pre-close checklist
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3603,6 +3614,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#closeout-period-closing-voucher-post-karne-se-pehle-pre-close-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        closeout — Period Closing Voucher post karne se pehle pre-close checklist
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3638,7 +3660,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 11 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 12 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3705,6 +3727,12 @@
 <li><strong>What/why:</strong> har public Web Form par Google reCAPTCHA v2 (checkbox) — baad mein banne wale forms par bhi, har form ki alag setup nahi. Token save hone se pehle Google se verify hota hai; missing, invalid ya reused token, ghalat hostname ya Google unreachable ho to form refuse ho jata hai. MIT, Frappe v16.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> demo site aur har client site par lagayein jis ka public lead form hai — paanch minute ki install jo form spam rok deti hai.</li>
 <li><strong>GitHub:</strong> https://github.com/team-obi-wan/frappe-web-form-recaptcha — <code>bench get-app https://github.com/team-obi-wan/frappe-web-form-recaptcha</code> (Google reCAPTCHA site key + secret site config mein chahiye; dono ke baghair app kuch nahi karti)</li>
+</ul>
+<h3 id="closeout-period-closing-voucher-post-karne-se-pehle-pre-close-checklist">closeout — Period Closing Voucher post karne se pehle pre-close checklist<a class="headerlink" href="#closeout-period-closing-voucher-post-karne-se-pehle-pre-close-checklist" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> aik company aur fiscal year ke liye read-only "Close Readiness" report: saal ke end tak GL balanced, koi drafts nahi, bank reconciled, koi unallocated payments nahi, pehle saal closed, koi pending/failed repost jobs nahi, Stock Closing Entry done, depreciation booked, FX balances year-end rate se compare. Ledger parhta hai, kuch post nahi karta.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> year-end close service bechein — Closeout chalayein, jo flag ho use fix karein, phir Period Closing Voucher post karein; December year end wale har client ke liye chhota repeatable kaam.</li>
+<li><strong>GitHub:</strong> https://github.com/s1dharthpv/closeout — <code>bench get-app https://github.com/s1dharthpv/closeout --branch develop</code> (MIT; 7 Dec 2026 ko forum par announce hua; depreciation check apni journal entries se booked rows ko flag karta hai; FX sirf site ke Currency Exchange records use karta hai; sirf chhoti demo company par tested)</li>
 </ul>
 <hr />
 

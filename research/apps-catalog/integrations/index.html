@@ -3268,6 +3268,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#wasal_erpnext-send-erpnext-documents-to-customers-on-whatsapp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        wasal_erpnext — send ERPNext documents to customers on WhatsApp
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3845,6 +3856,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#wasal_erpnext-send-erpnext-documents-to-customers-on-whatsapp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        wasal_erpnext — send ERPNext documents to customers on WhatsApp
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3880,7 +3902,7 @@
 
 <h1 id="integrations-frappe-erpnext-apps">Integrations — Frappe / ERPNext Apps<a class="headerlink" href="#integrations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 22 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 23 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps">Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)<a class="headerlink" href="#frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps" title="Permanent link">&para;</a></h3>
 <ul>
@@ -4013,6 +4035,12 @@
 <li><strong>What/why:</strong> pulls US/Canadian bank transactions into ERPNext through SimpleFIN Bridge ($15/year, read-only) — auto-creates Bank, GL Account and Bank Account records, inserts settled transactions as submitted Bank Transaction rows straight into the Bank Reconciliation Tool, with dedup, idempotent syncs and balance-checksum fields. A free public demo bridge lets you test the whole flow without bank credentials.</li>
 <li><strong>How we can use it:</strong> offer it as a fixed-price "automated bank feed" job to any US-based client (or a client with a US entity) — run the demo sync in the meeting, then connect their real SimpleFIN account; separately, study its sync pattern (scheduled sync, dedup keys, checksum fields, reconciled-row protection) before building any Pakistani bank-feed or JazzCash reconciliation feature.</li>
 <li><strong>GitHub:</strong> https://github.com/KANNAHWORLD/frappe-simplefin — <code>bench get-app https://github.com/KANNAHWORLD/frappe-simplefin.git</code> (MIT; brand-new, 0 stars, 1 commit — tested on Frappe v16.62.2 / ERPNext v16.62.0; US/Canadian banks only, no use for Pakistani bank accounts directly — set Sync Start Date to the opening balance date before the first real sync; test on a dev bench first)</li>
+</ul>
+<h3 id="wasal_erpnext-send-erpnext-documents-to-customers-on-whatsapp">wasal_erpnext — send ERPNext documents to customers on WhatsApp<a class="headerlink" href="#wasal_erpnext-send-erpnext-documents-to-customers-on-whatsapp" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> sends Sales Invoice, Quotation, Sales Order, Delivery Note and Payment Entry to customers on WhatsApp as a PDF with a message, via the WAsal service. Link the company number once by QR scan (no Meta approval, no templates); auto-send on submit; WhatsApp as a channel in ERPNext Notifications (incl. payment reminders); one number per company; Jinja messages; customer WhatsApp numbers auto-filled; delivery log (sent/delivered/read/failed).</li>
+<li><strong>How we can use it:</strong> offer it as a fixed-price "invoices on WhatsApp" add-on to trading and services clients — send a test invoice to the client's own phone in the meeting, then switch on auto-send; confirm the WAsal plan and message limits first.</li>
+<li><strong>GitHub:</strong> https://github.com/UsmanSanawar/wasal_erpnext_whatsapp — <code>bench get-app --branch version-16 https://github.com/UsmanSanawar/wasal_erpnext_whatsapp</code> (branches version-14/15/16; MIT; brand-new, 0 stars, 4 commits — depends on the third-party WAsal service, free API key, plans/limits apply; QR-linked sessions can be less stable than the official WhatsApp Business API; test on a dev bench first)</li>
 </ul>
 <hr />
 

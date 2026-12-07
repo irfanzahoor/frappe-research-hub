@@ -2884,6 +2884,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#tillpost-chhoti-clothing-shops-ke-liye-offline-first-pos-android-linux-counter-erpnext-backend" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tillpost — chhoti clothing shops ke liye offline-first POS (Android + Linux counter, ERPNext backend)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3581,6 +3592,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#tillpost-chhoti-clothing-shops-ke-liye-offline-first-pos-android-linux-counter-erpnext-backend" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tillpost — chhoti clothing shops ke liye offline-first POS (Android + Linux counter, ERPNext backend)
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3616,7 +3638,7 @@
 
 <h1 id="pos-retail-frappe-erpnext-apps">POS &amp; Retail — Frappe / ERPNext Apps<a class="headerlink" href="#pos-retail-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 10 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 11 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="posnext-modern-offline-pos-for-erpnext-vue-3">POSNext — modern offline POS for ERPNext (Vue 3)<a class="headerlink" href="#posnext-modern-offline-pos-for-erpnext-vue-3" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3677,6 +3699,12 @@
 <li><strong>What/why:</strong> Van Sales Flutter app ka backend — token-auth login, POS Profile access, aik call mein bootstrap (items, images, prices, stock) aur order sync, taake delivery rep ki van route ERPNext data par chale.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> is ke saath aik chhota Flutter front end bana kar FMCG/distribution clients ko route-sales package offer karein — orders, stock aur pricing seedha ERPNext se, paper route sheets ke baghair.</li>
 <li><strong>GitHub:</strong> https://github.com/hafeesk/frappe_van_sales — <code>bench get-app https://github.com/hafeesk/frappe_van_sales</code> (koi licence nahi likhi; sirf backend — companion Flutter app chahiye)</li>
+</ul>
+<h3 id="tillpost-chhoti-clothing-shops-ke-liye-offline-first-pos-android-linux-counter-erpnext-backend">tillpost — chhoti clothing shops ke liye offline-first POS (Android + Linux counter, ERPNext backend)<a class="headerlink" href="#tillpost-chhoti-clothing-shops-ke-liye-offline-first-pos-android-linux-counter-erpnext-backend" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> chhoti clothing shops ke liye offline-first POS — aik Flutter codebase se Android phone app aur Linux counter app, backend ERPNext. Offline selling (outbox, kabhi double count nahi), photos wali offline catalog, camera barcode scan, Bluetooth label printing; counter par keyboard-first selling, held carts, discounts, split payment, bKash/Nagad mobile payments SMS se match, landed costs wali purchasing, customers/loyalty/halkhata credit, cash shifts aur reports. Asli bookkeeping ERPNext karta hai.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> retail aur clothing clients ko "bina internet ke chalne wala POS" package offer karein — meeting mein Docker demo shop chalayein, fixed setup price dein; bKash/Nagad matching wohi pattern hai jo JazzCash/Easypaisa flow ke liye chahiye hoga.</li>
+<li><strong>GitHub:</strong> https://github.com/sbferdous/tillpost — direct <code>bench get-app</code> nahi (Frappe app <code>backend/</code> mein hai); demo shop <code>docker compose up -d</code> se (GPL-3.0; Bangladesh ki aik family clothing shop mein Nov 2026 se production mein chal raha hai — bKash/Nagad Bangladesh ki mobile money hai, JazzCash/Easypaisa ke liye adapt karna kaam hai; pehle dev bench par test karein)</li>
 </ul>
 <hr />
 

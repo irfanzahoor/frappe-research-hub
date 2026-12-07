@@ -3203,6 +3203,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#closeout-pre-close-checklist-before-you-post-a-period-closing-voucher" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        closeout — pre-close checklist before you post a Period Closing Voucher
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3603,6 +3614,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#closeout-pre-close-checklist-before-you-post-a-period-closing-voucher" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        closeout — pre-close checklist before you post a Period Closing Voucher
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3638,7 +3660,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 11 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 12 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3705,6 +3727,12 @@
 <li><strong>What/why:</strong> Google reCAPTCHA v2 (checkbox) on every public Web Form, including ones created later — no per-form setup. The token is verified with Google before anything is saved; a missing, invalid or reused token, a wrong hostname or an unreachable Google refuses the form. MIT, Frappe v16.</li>
 <li><strong>How we can use it:</strong> put it on the demo site and every client site with a public lead form — a five-minute install that stops form spam.</li>
 <li><strong>GitHub:</strong> https://github.com/team-obi-wan/frappe-web-form-recaptcha — <code>bench get-app https://github.com/team-obi-wan/frappe-web-form-recaptcha</code> (needs a Google reCAPTCHA site key + secret in site config; without both keys the app does nothing)</li>
+</ul>
+<h3 id="closeout-pre-close-checklist-before-you-post-a-period-closing-voucher">closeout — pre-close checklist before you post a Period Closing Voucher<a class="headerlink" href="#closeout-pre-close-checklist-before-you-post-a-period-closing-voucher" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> a read-only "Close Readiness" report for one company and fiscal year: GL balanced to year end, no drafts, bank reconciled, no unallocated payments, earlier years closed, no pending/failed repost jobs, Stock Closing Entry done, depreciation booked, FX balances vs the year-end rate. It reads the ledger and posts nothing.</li>
+<li><strong>How we can use it:</strong> sell a year-end close service — run Closeout, fix what it flags, then post the Period Closing Voucher; a small repeatable job for every client with a December year end.</li>
+<li><strong>GitHub:</strong> https://github.com/s1dharthpv/closeout — <code>bench get-app https://github.com/s1dharthpv/closeout --branch develop</code> (MIT; announced on the forum 7 Dec 2026; depreciation check flags rows booked with your own journal entries; FX uses only the site's Currency Exchange records; tested on a small demo company only)</li>
 </ul>
 <hr />
 
