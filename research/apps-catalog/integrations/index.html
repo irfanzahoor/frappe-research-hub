@@ -3257,6 +3257,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-simplefin-us-bank-feeds-into-erpnext-via-simplefin-bridge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe-simplefin — US bank feeds into ERPNext via SimpleFIN Bridge
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3823,6 +3834,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-simplefin-us-bank-feeds-into-erpnext-via-simplefin-bridge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe-simplefin — US bank feeds into ERPNext via SimpleFIN Bridge
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3858,7 +3880,7 @@
 
 <h1 id="integrations-frappe-erpnext-apps">Integrations — Frappe / ERPNext Apps<a class="headerlink" href="#integrations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 21 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 22 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps">Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)<a class="headerlink" href="#frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3985,6 +4007,12 @@
 <li><strong>What/why:</strong> adds VEX Pay as a payment gateway to ERPNext v15/v16 — customers pay a Payment Request on VEX Pay's hosted checkout in bolívares or USDT, and ERPNext records the Payment Entry; webhook registered on save plus a 10-minute scheduled check for missed webhooks. v0.1.0 beta, tests included.</li>
 <li><strong>How we can use it:</strong> Venezuela-only, so not a product for our clients — use it as the reference build for a JazzCash/Easypaisa gateway for Pakistani clients: study the webhook + reconciliation-check pattern before writing gateway code.</li>
 <li><strong>GitHub:</strong> https://github.com/chuventures/vexpay-erpnext — <code>bench get-app https://github.com/chuventures/vexpay-erpnext</code> (MIT; Venezuela-only, beta — needs the <code>payments</code> app on the same site; refunds are recorded by hand; read-only mirror, PRs can't be merged there — test with a Test key first)</li>
+</ul>
+<h3 id="frappe-simplefin-us-bank-feeds-into-erpnext-via-simplefin-bridge">frappe-simplefin — US bank feeds into ERPNext via SimpleFIN Bridge<a class="headerlink" href="#frappe-simplefin-us-bank-feeds-into-erpnext-via-simplefin-bridge" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> pulls US/Canadian bank transactions into ERPNext through SimpleFIN Bridge ($15/year, read-only) — auto-creates Bank, GL Account and Bank Account records, inserts settled transactions as submitted Bank Transaction rows straight into the Bank Reconciliation Tool, with dedup, idempotent syncs and balance-checksum fields. A free public demo bridge lets you test the whole flow without bank credentials.</li>
+<li><strong>How we can use it:</strong> offer it as a fixed-price "automated bank feed" job to any US-based client (or a client with a US entity) — run the demo sync in the meeting, then connect their real SimpleFIN account; separately, study its sync pattern (scheduled sync, dedup keys, checksum fields, reconciled-row protection) before building any Pakistani bank-feed or JazzCash reconciliation feature.</li>
+<li><strong>GitHub:</strong> https://github.com/KANNAHWORLD/frappe-simplefin — <code>bench get-app https://github.com/KANNAHWORLD/frappe-simplefin.git</code> (MIT; brand-new, 0 stars, 1 commit — tested on Frappe v16.62.2 / ERPNext v16.62.0; US/Canadian banks only, no use for Pakistani bank accounts directly — set Sync Start Date to the opening balance date before the first real sync; test on a dev bench first)</li>
 </ul>
 <hr />
 

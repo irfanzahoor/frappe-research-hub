@@ -3257,6 +3257,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-simplefin-simplefin-bridge-se-erpnext-mein-us-bank-feeds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe-simplefin — SimpleFIN Bridge se ERPNext mein US bank feeds
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3823,6 +3834,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-simplefin-simplefin-bridge-se-erpnext-mein-us-bank-feeds" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe-simplefin — SimpleFIN Bridge se ERPNext mein US bank feeds
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3858,7 +3880,7 @@
 
 <h1 id="integrations-frappe-erpnext-apps">Integrations — Frappe / ERPNext Apps<a class="headerlink" href="#integrations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 21 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 22 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps">Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)<a class="headerlink" href="#frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3985,6 +4007,12 @@
 <li><strong>What/why:</strong> ERPNext v15/v16 mein VEX Pay ko payment gateway ke tor par add karta hai — customers Payment Request VEX Pay ke hosted checkout par bolívares ya USDT mein pay karte hain, aur ERPNext Payment Entry record kar leta hai; save par webhook register hota hai, aur missed webhooks ke liye 10-minute ka scheduled check bhi hai. v0.1.0 beta, tests shamil hain.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> sirf Venezuela ke liye hai, to hamare clients ke liye product nahi — Pakistani clients ke liye JazzCash/Easypaisa gateway banane se pehle isay reference build ke tor par parhein: webhook + reconciliation-check pattern samajh kar phir gateway code likhein.</li>
 <li><strong>GitHub:</strong> https://github.com/chuventures/vexpay-erpnext — <code>bench get-app https://github.com/chuventures/vexpay-erpnext</code> (MIT; sirf Venezuela, beta — is ke liye <code>payments</code> app usi site par chahiye; refunds haath se record hote hain; read-only mirror hai, PRs merge nahi ho sakte — pehle Test key se test karein)</li>
+</ul>
+<h3 id="frappe-simplefin-simplefin-bridge-se-erpnext-mein-us-bank-feeds">frappe-simplefin — SimpleFIN Bridge se ERPNext mein US bank feeds<a class="headerlink" href="#frappe-simplefin-simplefin-bridge-se-erpnext-mein-us-bank-feeds" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> SimpleFIN Bridge ($15/saal, read-only) ke zariye US/Canadian bank transactions ERPNext mein pull karta hai — Bank, GL Account aur Bank Account records khud bana leta hai, settled transactions ko submitted Bank Transaction rows ke tor par Bank Reconciliation Tool mein daal deta hai, dedup, idempotent syncs aur balance-checksum fields ke saath. Free public demo bridge se poora flow bank credentials ke baghair test kar sakte hain.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> kisi bhi US-based client (ya US entity wale client) ko fixed-price "automated bank feed" job offer karein — meeting mein demo sync chalayein, phir unka real SimpleFIN account connect karein; alag se is ka sync pattern (scheduled sync, dedup keys, checksum fields, reconciled-row protection) parh kar samjhein, phir koi Pakistani bank-feed ya JazzCash reconciliation feature banayein.</li>
+<li><strong>GitHub:</strong> https://github.com/KANNAHWORLD/frappe-simplefin — <code>bench get-app https://github.com/KANNAHWORLD/frappe-simplefin.git</code> (MIT; bilkul naya, 0 stars, 1 commit — Frappe v16.62.2 / ERPNext v16.62.0 par tested hai; sirf US/Canadian banks ke liye, Pakistani bank accounts ke liye directly koi faida nahi — pehli real sync se pehle Sync Start Date opening balance date par set karein; pehle dev bench par test karein)</li>
 </ul>
 <hr />
 

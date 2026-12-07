@@ -2922,6 +2922,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#audrey-gemini-live-voice-co-worker-for-the-factory-floor-linked-to-erpnext" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Audrey — Gemini Live voice co-worker for the factory floor, linked to ERPNext
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3713,6 +3724,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#audrey-gemini-live-voice-co-worker-for-the-factory-floor-linked-to-erpnext" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Audrey — Gemini Live voice co-worker for the factory floor, linked to ERPNext
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3748,7 +3770,7 @@
 
 <h1 id="ai-tools-frappe-erpnext-apps">AI tools — Frappe / ERPNext Apps<a class="headerlink" href="#ai-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 16 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 17 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="erpsmith-ai-dev-copilot-for-erpnext-mcp">ERPSmith — AI dev copilot for ERPNext (MCP)<a class="headerlink" href="#erpsmith-ai-dev-copilot-for-erpnext-mcp" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3845,6 +3867,12 @@
 <li><strong>What/why:</strong> a Frappe app (<code>frappe_crema</code>) with two Desk pages — a Brochure page that writes a full company brochure in markdown from a company name + website (Save as PDF stores it as a Company Brochure record), and a CremaChat page with markdown replies, Stop/Copy/Regenerate/New chat, each chat saved as a Crema Assistant record. LLM configured in Crema Setting: Ollama, Gemini, OpenAI, Claude or Deepseek.</li>
 <li><strong>How we can use it:</strong> run the instant AI demo in client meetings — feed a prospect's own website and hand them a brochure PDF, then chat in Desk; run it on Ollama locally so the demo costs nothing; offer "AI company profile from your website" as a small fixed-price service.</li>
 <li><strong>GitHub:</strong> https://github.com/PatelAasif-Official/CremaFrappe — <code>bench get-app https://github.com/PatelAasif-Official/CremaFrappe</code> (MIT; brand-new, 0 stars — README's <code>--branch version-1</code> flag does not exist, install from the plain URL; the <code>openai</code> package is not in pyproject.toml yet — test on a dev bench first; not the same app as the "Frappe Crema" LLM toolkit already listed here)</li>
+</ul>
+<h3 id="audrey-gemini-live-voice-co-worker-for-the-factory-floor-linked-to-erpnext">Audrey — Gemini Live voice co-worker for the factory floor, linked to ERPNext<a class="headerlink" href="#audrey-gemini-live-voice-co-worker-for-the-factory-floor-linked-to-erpnext" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> a standalone FastAPI + Gemini Live voice co-worker that turns spoken Hindi/Tamil-English floor requests into rule-checked, human-approved transactions in the plant's own systems — including a real ERPNext beside it. Gemini suggests the action; deterministic code decides whether it is allowed (the model never writes to a plant system directly); every sentence passes a commit protocol (draft → read back → confirmed → approval → committed → final, 60-second undo) with risk tiers, a named approver, re-checks at approval and an append-only audit trail. The recorded demo runs one customer order through seven chapters in ten minutes with no API key — Sales Order, Purchase Receipt, Warranty Claim, Quality Inspection — plus a live 3D digital twin per area and camera reads.</li>
+<li><strong>How we can use it:</strong> run the recorded demo in the next manufacturing-client meeting — one spoken sentence becoming a Sales Order, a Purchase Receipt and a Quality Inspection, with approvals and an audit trail — then scope a small paid pilot: a voice layer on the ERPNext the client already runs, on one area of one plant. Use it as the reference for wiring Gemini Live to ERPNext REST APIs safely.</li>
+<li><strong>GitHub:</strong> https://github.com/jaidevk04/Audrey (no licence file visible; built for the Build with Google Gemini: Voice &amp; Conversational AI Challenge — a demo/reference build, not a supported product; live model calls can incur charges; not a Frappe app, no <code>bench get-app</code> — standalone Python 3.11+ service, <code>.venv/bin/python -m audrey.server</code>; test the recorded demo first, wire a real ERPNext only on a dev site)</li>
 </ul>
 <hr />
 
