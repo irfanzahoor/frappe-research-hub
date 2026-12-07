@@ -1,6 +1,6 @@
 # Manufacturing — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 7 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 8 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 Note: ERPNext core mein pehle se multi-level BOMs, work orders, job cards, Production Plan/MRP, subcontracting aur quality inspection hain — ye apps industry ya planning depth add karte hain.
@@ -39,5 +39,10 @@ Note: ERPNext core mein pehle se multi-level BOMs, work orders, job cards, Produ
 - **What/why:** regulated production mein ERPNext sites ke liye FDA 21 CFR Part 11 compliance — hash-chained audit trails, electronic signatures, immutable records.
 - **Hum isay kaise istemal kar sakte hain:** pharma aur life-science clients ko fixed-price "Part 11 readiness" service offer karein — e-signatures + tamper-evident audit trails, pehle dev bench par verify kar ke; pharma-warehouse story ke liye Warehouse Labels ke saath pair karein.
 - **GitHub:** https://github.com/GuapoCloud69/frappe-part11 — `bench get-app https://github.com/GuapoCloud69/frappe-part11.git` (koi licence file nazar nahi aa rahi; 1 commit, bahut mukhtasar README — kisi client ko Part 11 compliance promise karne se pehle hash chain aur e-signature flow dev bench par verify karein)
+
+### mise — ERPNext stock ke liye phone companion: stock check karein, waste log karein, receive karein, shift close karein
+- **What/why:** ek mobile companion app (TypeScript/React/Capacitor — iOS, Android aur web) jo Frappe ke REST API se live ERPNext instance se baat karta hai — kitchen aur floor staff stock aur low stock check kar sakte hain (search + native camera barcode scanning), teen steps mein waste aur spoilage log kar sakte hain (Stock Entry — Material Issue — reason Spoilage, Over-prep, Damaged ya Expired ke saath), quick restock/receiving flow chala sakte hain (Material Receipt), aur daily shift summary aur closing checklist par kaam kar sakte hain. Hidden offline demo mode se live server ke baghair try kar sakte hain.
+- **Hum isay kaise istemal kar sakte hain:** restaurant, catering, bakery aur chhoti manufacturing clients ko "floor phone" add-on offer karein — waste aur receipts kagaz par nahi, usi din ERPNext mein land karte hain; har client ke liye brand kar ke fixed setup price par dein; aur jab koi client full custom build ke baghair mobile app maange to isay Capacitor + REST API companion ki working example ke tor par dikhayein.
+- **GitHub:** https://github.com/Remgr12/mise — mobile companion hai, bench app nahi: clone karein, `npm install`, web ke liye `npm run dev`, native ke liye `npm run cap:sync` + `npm run cap:ios` / `npm run cap:android` (koi licence file nazar nahi aa rahi; v0.1.0, bilkul naya, 0 stars, 17 commits — floor staff ke liye limited-permission API user use karein, aur pehle dev ERPNext site par test karein)
 
 ---

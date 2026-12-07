@@ -1,6 +1,6 @@
 # AI Tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 16 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 17 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -82,5 +82,10 @@
 - **What/why:** ek Frappe app (`frappe_crema`) jis mein do Desk pages hain — Brochure page company name + website se mukammal company brochure markdown mein likhta hai (Save as PDF se Company Brochure record mein PDF attach ho jata hai), aur CremaChat page markdown replies, Stop/Copy/Regenerate/New chat ke saath, har chat Crema Assistant record ke tor par save hoti hai. LLM Crema Setting mein configure hota hai: Ollama, Gemini, OpenAI, Claude ya Deepseek.
 - **Hum isay kaise istemal kar sakte hain:** client meetings mein foran AI demo chalayein — prospect ki apni website se brochure PDF bana kar dein, phir Desk mein chat karein; Ollama par locally chalayein to demo ki koi cost nahi; "aapki website se AI company profile" ek chhoti fixed-price service ke tor par offer karein.
 - **GitHub:** https://github.com/PatelAasif-Official/CremaFrappe — `bench get-app https://github.com/PatelAasif-Official/CremaFrappe` (MIT; bilkul naya, 0 stars — README wala `--branch version-1` flag maujood nahi, plain URL se install karein; `openai` package abhi pyproject.toml mein nahi — pehle dev bench par test karein; ye woh "Frappe Crema" LLM toolkit nahi hai jo is category mein pehle se listed hai)
+
+### Audrey — factory floor ke liye Gemini Live voice co-worker, ERPNext se linked
+- **What/why:** ek standalone FastAPI + Gemini Live voice co-worker jo factory floor par boli gayi Hindi/Tamil-English requests ko rule-checked, human-approved transactions mein badal deta hai — plant ke apne systems mein, jin mein aik real ERPNext bhi shamil hai. Gemini action suggest karta hai; deterministic code faisla karta hai ke allowed hai ya nahi (model kabhi seedha plant system mein nahi likhta); har sentence aik commit protocol se guzarta hai (draft → read back → confirmed → approval → committed → final, 60-second undo), risk tiers, named approver, approval par dobara check aur append-only audit trail ke saath. Recorded demo baghair API key ke das minute mein aik customer order ko saat chapters se guzarta hai — Sales Order, Purchase Receipt, Warranty Claim, Quality Inspection — har area ka live 3D digital twin aur camera reads ke saath.
+- **Hum isay kaise istemal kar sakte hain:** agli manufacturing-client meeting mein recorded demo chalayein — aik boli hui sentence se Sales Order, Purchase Receipt aur Quality Inspection, approvals aur audit trail ke saath — phir aik chhota paid pilot scope karein: client ke maujooda ERPNext par aik voice layer, aik plant ke aik area mein. Gemini Live ko ERPNext REST APIs se safely wire karne ki reference ke tor par bhi use karein.
+- **GitHub:** https://github.com/jaidevk04/Audrey (koi licence file nazar nahi aa rahi; Build with Google Gemini: Voice & Conversational AI Challenge ke liye bana hai — demo/reference build hai, supported product nahi; live model calls par charges lag sakte hain; Frappe app nahi, `bench get-app` nahi — standalone Python 3.11+ service, `.venv/bin/python -m audrey.server`; pehle recorded demo test karein, real ERPNext sirf dev site par wire karein)
 
 ---

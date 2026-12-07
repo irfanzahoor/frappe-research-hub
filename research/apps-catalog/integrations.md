@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 21 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 22 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -107,5 +107,10 @@
 - **What/why:** adds VEX Pay as a payment gateway to ERPNext v15/v16 — customers pay a Payment Request on VEX Pay's hosted checkout in bolívares or USDT, and ERPNext records the Payment Entry; webhook registered on save plus a 10-minute scheduled check for missed webhooks. v0.1.0 beta, tests included.
 - **How we can use it:** Venezuela-only, so not a product for our clients — use it as the reference build for a JazzCash/Easypaisa gateway for Pakistani clients: study the webhook + reconciliation-check pattern before writing gateway code.
 - **GitHub:** https://github.com/chuventures/vexpay-erpnext — `bench get-app https://github.com/chuventures/vexpay-erpnext` (MIT; Venezuela-only, beta — needs the `payments` app on the same site; refunds are recorded by hand; read-only mirror, PRs can't be merged there — test with a Test key first)
+
+### frappe-simplefin — US bank feeds into ERPNext via SimpleFIN Bridge
+- **What/why:** pulls US/Canadian bank transactions into ERPNext through SimpleFIN Bridge ($15/year, read-only) — auto-creates Bank, GL Account and Bank Account records, inserts settled transactions as submitted Bank Transaction rows straight into the Bank Reconciliation Tool, with dedup, idempotent syncs and balance-checksum fields. A free public demo bridge lets you test the whole flow without bank credentials.
+- **How we can use it:** offer it as a fixed-price "automated bank feed" job to any US-based client (or a client with a US entity) — run the demo sync in the meeting, then connect their real SimpleFIN account; separately, study its sync pattern (scheduled sync, dedup keys, checksum fields, reconciled-row protection) before building any Pakistani bank-feed or JazzCash reconciliation feature.
+- **GitHub:** https://github.com/KANNAHWORLD/frappe-simplefin — `bench get-app https://github.com/KANNAHWORLD/frappe-simplefin.git` (MIT; brand-new, 0 stars, 1 commit — tested on Frappe v16.62.2 / ERPNext v16.62.0; US/Canadian banks only, no use for Pakistani bank accounts directly — set Sync Start Date to the opening balance date before the first real sync; test on a dev bench first)
 
 ---
