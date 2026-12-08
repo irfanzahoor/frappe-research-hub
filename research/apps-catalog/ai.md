@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 18 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 19 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -93,4 +93,8 @@
 - **How we can use it:** the starting point for an "AI bookkeeping" service for small clients — the template plus a bank feed (SimpleFIN, already in Integrations) turns monthly bookkeeping into a repeatable, sellable job; reuse the eight role agents and the gate hook in other automation work.
 - **GitHub:** https://github.com/ginogeorge/ai-bookkeeping-erpnext — not a bench app; clone and run `python examples/demo.py` (MIT; a reference template, not a drop-in product — sample data only; not accounting advice, check with a licensed CPA before posting real entries)
 
+### Solvronix Pilot Connector — read-only AI assistant that answers plain-language questions about your ERPNext data
+- **What/why:** an "Ask Pilot" button on every ERPNext desk page answers plain-language questions ("which customers are overdue more than 60 days?") with links to the source lists, records and reports it used, so every number can be checked. Read-only — it never creates, edits or submits documents — and users sign in through ERPNext's own OAuth 2.0, so role permissions apply as normal. Phone alerts for assignments, mentions and approvals come free with it.
+- **How we can use it:** install it on a demo site and ask it a client question in front of a prospect — the sourced answer sells itself; offer it to existing clients as a "ask your data anything" add-on with no data-risk conversation, since it is read-only.
+- **Marketplace:** https://frappecloud.com/marketplace/apps/solvronix_pilot_connector — Frappe Cloud Marketplace; a Pilot account is required, free plan to try (v16 only, no public GitHub repo; self-hosted bench steps at pilot.solvronix.com)
 ---

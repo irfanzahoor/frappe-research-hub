@@ -1,5 +1,5 @@
 ---
-description: "16 categories mein 127 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
+description: "16 categories mein 129 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -12,9 +12,9 @@ description: "16 categories mein 127 waqai useful Frappe aur ERPNext apps — ha
 
 ## Categories
 
-- [AI Tools](apps-catalog/ai.md) — 18 apps: AI copilots, in-Desk assistants, MCP servers, AI agents, ChatGPT file exchange, voice co-worker, AI bookkeeping
+- [AI Tools](apps-catalog/ai.md) — 19 apps: AI copilots, in-Desk assistants, MCP servers, AI agents, ChatGPT file exchange, voice co-worker, AI bookkeeping, read-only AI assistant
 - [POS aur Retail](apps-catalog/pos-retail.md) — 12 apps: modern aur offline-first POS, restaurant POS, card terminals, van sales, pharmacy deliveries
-- [Invoicing aur OCR](apps-catalog/invoicing-ocr.md) — 2 apps: OCR aur AI invoice import
+- [Invoicing aur OCR](apps-catalog/invoicing-ocr.md) — 3 apps: OCR, AI invoice import aur invoice archiving
 - [Finance](apps-catalog/finance.md) — 2 apps: customer payment recovery, receivables follow-up, asset depreciation report
 - [HR](apps-catalog/hr.md) — 5 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals, USB attendance import (+ official HRMS)
 - [CRM aur Support](apps-catalog/crm-support.md) — 6 apps: WhatsApp, IndiaMART, Mautic, GitHub, commissions, RFM segmentation (+ official CRM/Helpdesk)

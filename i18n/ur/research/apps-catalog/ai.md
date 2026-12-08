@@ -1,6 +1,6 @@
 # AI Tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 18 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 19 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -93,4 +93,8 @@
 - **Hum isay kaise istemal kar sakte hain:** chhote clients ke liye "AI bookkeeping" service ki bunyad — template + bank feed (SimpleFIN, Integrations mein pehle se hai) monthly bookkeeping ko repeatable, sellable kaam bana deta hai; aath role agents aur gate hook doosri automation mein bhi reuse karein.
 - **GitHub:** https://github.com/ginogeorge/ai-bookkeeping-erpnext — bench app nahi; clone karke `python examples/demo.py` chalayein (MIT; reference template hai, drop-in product nahi — sirf sample data; accounting advice nahi, real entries post karne se pehle licensed CPA se check karwayein)
 
+### Solvronix Pilot Connector — read-only AI assistant jo ERPNext data ke baare mein plain-language sawalon ka jawab deta hai
+- **What/why:** har ERPNext desk page par aik "Ask Pilot" button plain-language sawalon ka jawab deta hai ("kaun se customers 60 din se zyada overdue hain?") aur un lists, records aur reports ke links dikhata hai jin se jawab aaya, taake har number check ho sake. Read-only hai — kabhi document create, edit ya submit nahi karta — aur users ERPNext ke apne OAuth 2.0 se sign in karte hain, is liye role permissions waise hi lagti hain. Assignments, mentions aur approvals ke phone alerts bhi saath milte hain.
+- **Hum isay kaise istemal kar sakte hain:** demo site par install karke prospect ke saamne client ka sawal poochein — sourced jawab khud bikta hai; maujooda clients ko "apne data se kuch bhi poochein" add-on ke tor par offer karein, kyun ke read-only hone ki wajah se data-risk ki baat hi nahi.
+- **Marketplace:** https://frappecloud.com/marketplace/apps/solvronix_pilot_connector — Frappe Cloud Marketplace; Pilot account zaroori hai, try karne ke liye free plan hai (sirf v16, koi public GitHub repo nahi; self-hosted bench steps pilot.solvronix.com par hain)
 ---
