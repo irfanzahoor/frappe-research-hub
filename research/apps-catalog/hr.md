@@ -1,6 +1,6 @@
 # HR — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 4 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 5 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 **Baseline:** **Frappe HR / HRMS** (official) — https://github.com/frappe/hrms, `bench get-app hrms` — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. **How we can use it:** sell HRMS as a standalone add-on to clients running ERPNext without HR; the ESS PWA at `/hrms` is a mobile attendance pitch for factories with shift workers.
@@ -24,5 +24,10 @@
 - **What/why:** employee access requests live in ERPNext and managers approve them in Telegram (via Activepieces flows). Core rules are database-free and unit-tested without a bench.
 - **How we can use it:** offer it with the next HRMS implementation where onboarding access is a manual WhatsApp/email chase — approvals in Telegram, tracked in ERPNext.
 - **GitHub:** https://github.com/AlionaVr/welcome_aboard — `bench get-app https://github.com/AlionaVr/welcome_aboard --branch main` (MIT; brand-new, 0 stars — needs the Activepieces flows from the project repo to run end to end; test on a dev bench first)
+
+### zk-attendance-erpnext — ZKTeco USB export → ERPNext Attendance, with break-aware hours
+- **What/why:** a small Python CLI tool that imports a ZKTeco fingerprint terminal's USB export (`attlog.dat`) into ERPNext / Frappe HR Attendance — one Attendance record per person per day with net hours, and a flag explaining each day (double taps merged, break found from the times, missing punches handled). Dry run by default, only writes draft records, never touches submitted ones; re-runnable against rolling exports. No dependencies — pure Python 3.11+ standard library.
+- **How we can use it:** the quick billable fix for any client whose HR attendance is still a spreadsheet — export, dry run, review the flags, submit; answer the forum's ZKTeco threads with it (free lead generation in front of people with the exact problem). Keep it in the NexTash toolbox.
+- **GitHub:** https://github.com/TDC-HussainAJ/zk-attendance-erpnext — not a bench app; `pip install git+https://github.com/TDC-HussainAJ/zk-attendance-erpnext` (MIT; brand-new, 0 stars — tested with ZKTeco firmware that writes the documented `attlog.dat` layout; dry-run first on a dev site)
 
 ---

@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 17 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 18 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -87,5 +87,10 @@
 - **What/why:** a standalone FastAPI + Gemini Live voice co-worker that turns spoken Hindi/Tamil-English floor requests into rule-checked, human-approved transactions in the plant's own systems — including a real ERPNext beside it. Gemini suggests the action; deterministic code decides whether it is allowed (the model never writes to a plant system directly); every sentence passes a commit protocol (draft → read back → confirmed → approval → committed → final, 60-second undo) with risk tiers, a named approver, re-checks at approval and an append-only audit trail. The recorded demo runs one customer order through seven chapters in ten minutes with no API key — Sales Order, Purchase Receipt, Warranty Claim, Quality Inspection — plus a live 3D digital twin per area and camera reads.
 - **How we can use it:** run the recorded demo in the next manufacturing-client meeting — one spoken sentence becoming a Sales Order, a Purchase Receipt and a Quality Inspection, with approvals and an audit trail — then scope a small paid pilot: a voice layer on the ERPNext the client already runs, on one area of one plant. Use it as the reference for wiring Gemini Live to ERPNext REST APIs safely.
 - **GitHub:** https://github.com/jaidevk04/Audrey (no licence file visible; built for the Build with Google Gemini: Voice & Conversational AI Challenge — a demo/reference build, not a supported product; live model calls can incur charges; not a Frappe app, no `bench get-app` — standalone Python 3.11+ service, `.venv/bin/python -m audrey.server`; test the recorded demo first, wire a real ERPNext only on a dev site)
+
+### ai-bookkeeping-erpnext — tested template for AI agents running double-entry books on ERPNext
+- **What/why:** a template (Python, stdlib only) for running real double-entry books for several small companies with ERPNext and AI agents — bank feed, payee rules, transfer pairing, separation of duties, an independent auditor, reconciliation to the cent, a gated poster idempotent by bank transaction id, month-end close calendar, period locks and a Monday CFO summary. AI prepares; a person approves every post. A Claude Code plugin (eight role agents, four skills, a gate hook that denies ledger writes without an approval tied to a backup) is included; `python examples/demo.py` runs one invented month end to end.
+- **How we can use it:** the starting point for an "AI bookkeeping" service for small clients — the template plus a bank feed (SimpleFIN, already in Integrations) turns monthly bookkeeping into a repeatable, sellable job; reuse the eight role agents and the gate hook in other automation work.
+- **GitHub:** https://github.com/ginogeorge/ai-bookkeeping-erpnext — not a bench app; clone and run `python examples/demo.py` (MIT; a reference template, not a drop-in product — sample data only; not accounting advice, check with a licensed CPA before posting real entries)
 
 ---

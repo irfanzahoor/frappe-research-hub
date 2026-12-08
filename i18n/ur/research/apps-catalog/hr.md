@@ -1,6 +1,6 @@
 # HR — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 4 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 5 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 **Baseline:** **Frappe HR / HRMS** (official) — https://github.com/frappe/hrms, `bench get-app hrms` — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. **Hum isay kaise istemal kar sakte hain:** HRMS ko un clients ko standalone add-on ke tor par bechein jo ERPNext bina HR ke chala rahe hain; `/hrms` par ESS PWA shift workers wali factories ke liye mobile attendance pitch hai.
@@ -24,5 +24,10 @@
 - **What/why:** employee access requests ERPNext mein rehti hain aur managers Telegram mein approve karte hain (Activepieces flows se). Core rules database-free hain aur bench ke baghair unit-tested hain.
 - **Hum isay kaise istemal kar sakte hain:** agle HRMS implementation ke saath offer karein jahan onboarding access aaj manual WhatsApp/email chase hai — approvals Telegram mein, tracking ERPNext mein.
 - **GitHub:** https://github.com/AlionaVr/welcome_aboard — `bench get-app https://github.com/AlionaVr/welcome_aboard --branch main` (MIT; bilkul naya, 0 stars — end to end chalne ke liye project repo ki Activepieces flows chahiye; pehle dev bench par test karein)
+
+### zk-attendance-erpnext — ZKTeco USB export se ERPNext Attendance, break-aware hours ke saath
+- **What/why:** aik chhota Python CLI tool jo ZKTeco fingerprint terminal ke USB export (`attlog.dat`) ko ERPNext / Frappe HR Attendance mein import karta hai — har shakhs ke har din ke liye aik Attendance record net hours ke saath, aur har din ke liye aik flag jo batata hai ke aisa kyun hua (double taps merge, break times se dhoondha jata hai, missing punches handle hote hain). Default dry run hai, sirf draft records likhta hai, submitted records ko kabhi nahi chherta; rolling exports par dobara chalaya ja sakta hai. Koi dependency nahi — pure Python 3.11+ standard library.
+- **Hum isay kaise istemal kar sakte hain:** kisi bhi client ke liye quick billable fix jis ki HR attendance abhi bhi spreadsheet hai — export, dry run, flags review, submit; forum ke ZKTeco threads ka jawab is se dein (un logon ke samne free lead generation jin ko yehi problem hai). NexTash toolbox mein rakhein.
+- **GitHub:** https://github.com/TDC-HussainAJ/zk-attendance-erpnext — bench app nahi; `pip install git+https://github.com/TDC-HussainAJ/zk-attendance-erpnext` (MIT; bilkul naya, 0 stars — usi ZKTeco firmware par tested hai jo documented `attlog.dat` layout likhta hai; pehle dev site par dry-run karein)
 
 ---
