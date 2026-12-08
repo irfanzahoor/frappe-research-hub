@@ -2895,6 +2895,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#rx-delivery-rx_delivery-erpnext-par-pharmacy-deliveries-till-se-door-tak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rx Delivery (rx_delivery) — ERPNext par pharmacy deliveries, till se door tak
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3603,6 +3614,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#rx-delivery-rx_delivery-erpnext-par-pharmacy-deliveries-till-se-door-tak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rx Delivery (rx_delivery) — ERPNext par pharmacy deliveries, till se door tak
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3638,7 +3660,7 @@
 
 <h1 id="pos-retail-frappe-erpnext-apps">POS &amp; Retail — Frappe / ERPNext Apps<a class="headerlink" href="#pos-retail-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 11 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 12 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="posnext-modern-offline-pos-for-erpnext-vue-3">POSNext — modern offline POS for ERPNext (Vue 3)<a class="headerlink" href="#posnext-modern-offline-pos-for-erpnext-vue-3" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3705,6 +3727,12 @@
 <li><strong>What/why:</strong> chhoti clothing shops ke liye offline-first POS — aik Flutter codebase se Android phone app aur Linux counter app, backend ERPNext. Offline selling (outbox, kabhi double count nahi), photos wali offline catalog, camera barcode scan, Bluetooth label printing; counter par keyboard-first selling, held carts, discounts, split payment, bKash/Nagad mobile payments SMS se match, landed costs wali purchasing, customers/loyalty/halkhata credit, cash shifts aur reports. Asli bookkeeping ERPNext karta hai.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> retail aur clothing clients ko "bina internet ke chalne wala POS" package offer karein — meeting mein Docker demo shop chalayein, fixed setup price dein; bKash/Nagad matching wohi pattern hai jo JazzCash/Easypaisa flow ke liye chahiye hoga.</li>
 <li><strong>GitHub:</strong> https://github.com/sbferdous/tillpost — direct <code>bench get-app</code> nahi (Frappe app <code>backend/</code> mein hai); demo shop <code>docker compose up -d</code> se (GPL-3.0; Bangladesh ki aik family clothing shop mein Nov 2026 se production mein chal raha hai — bKash/Nagad Bangladesh ki mobile money hai, JazzCash/Easypaisa ke liye adapt karna kaam hai; pehle dev bench par test karein)</li>
+</ul>
+<h3 id="rx-delivery-rx_delivery-erpnext-par-pharmacy-deliveries-till-se-door-tak">Rx Delivery (rx_delivery) — ERPNext par pharmacy deliveries, till se door tak<a class="headerlink" href="#rx-delivery-rx_delivery-erpnext-par-pharmacy-deliveries-till-se-door-tak" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> pharmacy deliveries ke liye aik Frappe app: har order ke liye aik Rx Delivery (Sales Invoice, Delivery Note ya Sales Order se), zone ke hisab se dispatch board, courier driver page Call/WhatsApp/Map aur Delivered/Not-delivered recording ke saath (offline bhi kaam karta hai), cash-up jo har courier ko Purchase Invoice aur Journal Entry se settle karta hai (Pay on Delivery account clear ho jata hai), customers ko WhatsApp messages, aur Deliveries + Courier Performance reports. Controlled drugs aur cold-chain flags bhi hain.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> pharmacy, retail aur restaurant clients ko jo pehle se POS chala rahe hain, "deliveries in ERPNext" package offer karein — riders ko driver page, dispatch ko board, aur cash-up se har courier ka din ledger mein close; Pakistan adaptation (MoMo ki jagah JazzCash/Easypaisa, GhanaPost GPS ki jagah local address fields) paid kaam ke tor par scope karein.</li>
+<li><strong>GitHub:</strong> https://github.com/AlexanderApps/rx_delivery — <code>bench get-app https://github.com/AlexanderApps/rx_delivery.git</code> (koi licence file nazar nahi aa rahi; jaisa likha hai Ghana-specific hai — MoMo, GhanaPost GPS, Bolt/Yango; README mein mentioned <code>rx_setup</code> companion public nahi hai, is liye us ki Guide features available nahi; pehle dev bench par test karein)</li>
 </ul>
 <hr />
 

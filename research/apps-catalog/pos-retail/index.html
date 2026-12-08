@@ -2895,6 +2895,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#rx-delivery-rx_delivery-pharmacy-deliveries-on-erpnext-from-the-till-to-the-door" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rx Delivery (rx_delivery) — pharmacy deliveries on ERPNext, from the till to the door
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3603,6 +3614,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#rx-delivery-rx_delivery-pharmacy-deliveries-on-erpnext-from-the-till-to-the-door" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rx Delivery (rx_delivery) — pharmacy deliveries on ERPNext, from the till to the door
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3638,7 +3660,7 @@
 
 <h1 id="pos-retail-frappe-erpnext-apps">POS &amp; Retail — Frappe / ERPNext Apps<a class="headerlink" href="#pos-retail-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 11 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 12 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="posnext-modern-offline-pos-for-erpnext-vue-3">POSNext — modern offline POS for ERPNext (Vue 3)<a class="headerlink" href="#posnext-modern-offline-pos-for-erpnext-vue-3" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3705,6 +3727,12 @@
 <li><strong>What/why:</strong> offline-first POS for small clothing shops — an Android phone app and a Linux counter app from one Flutter codebase, with ERPNext as the backend. Sells offline (outbox, never counted twice), offline catalog with photos, camera barcode scan, Bluetooth label printing; counter does keyboard-first selling, held carts, discounts, split payment, bKash/Nagad mobile payments matched from SMS, purchasing with landed costs, customers/loyalty/halkhata credit, cash shifts and reports. ERPNext does the real bookkeeping.</li>
 <li><strong>How we can use it:</strong> offer retail and clothing clients a "POS that works without internet" package — run the Docker demo shop in the meeting, price it as a fixed setup; the bKash/Nagad matching is the pattern a JazzCash/Easypaisa flow would follow.</li>
 <li><strong>GitHub:</strong> https://github.com/sbferdous/tillpost — no direct <code>bench get-app</code> (the Frappe app is in <code>backend/</code>); demo shop via <code>docker compose up -d</code> (GPL-3.0; running in production in a family clothing shop in Bangladesh since Nov 2026 — bKash/Nagad are Bangladesh mobile money, adapting to JazzCash/Easypaisa is work, not a given; test on a dev bench first)</li>
+</ul>
+<h3 id="rx-delivery-rx_delivery-pharmacy-deliveries-on-erpnext-from-the-till-to-the-door">Rx Delivery (rx_delivery) — pharmacy deliveries on ERPNext, from the till to the door<a class="headerlink" href="#rx-delivery-rx_delivery-pharmacy-deliveries-on-erpnext-from-the-till-to-the-door" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> a Frappe app for pharmacy deliveries: one Rx Delivery per order (from a Sales Invoice, Delivery Note or Sales Order), a dispatch board by zone, a courier driver page with Call/WhatsApp/Map and Delivered/Not-delivered recording (offline-capable), cash-up that settles each courier with a Purchase Invoice and a Journal Entry clearing the Pay on Delivery account, WhatsApp messages to customers, and Deliveries + Courier Performance reports. Controlled-drug and cold-chain flags included.</li>
+<li><strong>How we can use it:</strong> offer pharmacy, retail and restaurant clients that already run POS a "deliveries in ERPNext" package — riders get the driver page, dispatch sees the board, cash-up closes each courier's day in the ledger; scope the Pakistan adaptation (JazzCash/Easypaisa instead of MoMo, local address fields instead of GhanaPost GPS) as the paid part of the job.</li>
+<li><strong>GitHub:</strong> https://github.com/AlexanderApps/rx_delivery — <code>bench get-app https://github.com/AlexanderApps/rx_delivery.git</code> (no licence file visible; Ghana-specific as written — MoMo, GhanaPost GPS, Bolt/Yango; the <code>rx_setup</code> companion mentioned in the README is not public, so its Guide features are unavailable; test on a dev bench first)</li>
 </ul>
 <hr />
 
