@@ -2824,6 +2824,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#erpnext-archive-invoice-pdfs-locked-in-s3-unchanged-for-as-long-as-the-law-demands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ERPNext Archive — invoice PDFs locked in S3, unchanged, for as long as the law demands
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3405,6 +3416,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#erpnext-archive-invoice-pdfs-locked-in-s3-unchanged-for-as-long-as-the-law-demands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ERPNext Archive — invoice PDFs locked in S3, unchanged, for as long as the law demands
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3440,7 +3462,7 @@
 
 <h1 id="invoicing-ocr-frappe-erpnext-apps">Invoicing &amp; OCR — Frappe / ERPNext Apps<a class="headerlink" href="#invoicing-ocr-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 2 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 3 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="erpnext-ocr-tesseract-ocr-inside-frappe-monogramm">ERPNext OCR — Tesseract OCR inside Frappe (Monogramm)<a class="headerlink" href="#erpnext-ocr-tesseract-ocr-inside-frappe-monogramm" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3453,6 +3475,12 @@
 <li><strong>What/why:</strong> supplier invoices (PDF/photo) read by AI — supplier, lines, amounts, VAT extracted and matched — arriving via Drive, email or upload, nothing auto-posted.</li>
 <li><strong>How we can use it:</strong> sell it to accounts teams drowning in supplier bills as a paid AP-automation add-on; the accountant stays in control because nothing posts automatically.</li>
 <li><strong>GitHub:</strong> https://github.com/wphamman/erpocr_integration — no <code>bench get-app</code> stated in source; see the repo README / OCR Quick Start Guide.</li>
+</ul>
+<h3 id="erpnext-archive-invoice-pdfs-locked-in-s3-unchanged-for-as-long-as-the-law-demands">ERPNext Archive — invoice PDFs locked in S3, unchanged, for as long as the law demands<a class="headerlink" href="#erpnext-archive-invoice-pdfs-locked-in-s3-unchanged-for-as-long-as-the-law-demands" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> each submitted Sales Invoice is rendered once, stored as a private File with its SHA-256, and uploaded to S3 (or any S3-compatible store) with Object Lock until the retention date passes; a daily check verifies every invoice has a matching locked object, missing objects are re-uploaded from the stored file (never re-rendered), and cancelling never deletes. Built for German retention rules (GoBD, 8 years), but the render-once + hash + lock pattern is universal for audit-proof retention.</li>
+<li><strong>How we can use it:</strong> offer it to clients who invoice heavily and would struggle if a tax officer asked for the exact invoice a customer received years ago — start in Preview mode on a test bucket, switch to Production only when invoice data is final, since a compliance lock cannot be undone by anyone.</li>
+<li><strong>GitHub:</strong> https://github.com/clicktrend/erpnext_archive — <code>bench get-app https://github.com/clicktrend/erpnext_archive</code> (GPL-3.0; brand-new, hours old — test on a dev bench first; default branch is <code>develop</code>)</li>
 </ul>
 <hr />
 
