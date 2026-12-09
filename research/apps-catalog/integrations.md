@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 23 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 24 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -117,5 +117,10 @@
 - **What/why:** sends Sales Invoice, Quotation, Sales Order, Delivery Note and Payment Entry to customers on WhatsApp as a PDF with a message, via the WAsal service. Link the company number once by QR scan (no Meta approval, no templates); auto-send on submit; WhatsApp as a channel in ERPNext Notifications (incl. payment reminders); one number per company; Jinja messages; customer WhatsApp numbers auto-filled; delivery log (sent/delivered/read/failed).
 - **How we can use it:** offer it as a fixed-price "invoices on WhatsApp" add-on to trading and services clients — send a test invoice to the client's own phone in the meeting, then switch on auto-send; confirm the WAsal plan and message limits first.
 - **GitHub:** https://github.com/UsmanSanawar/wasal_erpnext_whatsapp — `bench get-app --branch version-16 https://github.com/UsmanSanawar/wasal_erpnext_whatsapp` (branches version-14/15/16; MIT; brand-new, 0 stars, 4 commits — depends on the third-party WAsal service, free API key, plans/limits apply; QR-linked sessions can be less stable than the official WhatsApp Business API; test on a dev bench first)
+
+### BOTS4.me Connect — guided setup page connecting ERPNext to BOTS4.me (email orders + payment reminders)
+- **What/why:** a guided setup page (`/app/bots4me-connect`) that walks a System Manager through connecting their ERPNext site to BOTS4.me, an external service by TreeLab OÜ (Estonia) — create the integration user with the right roles (including Sales/Purchase Master Manager, or ERPNext hides prices from the API), generate the API key and secret, enter them in BOTS4.me. The app itself has no business logic and makes no network calls; the real services run on BOTS4.me's servers: Mail2ERP (customer orders and RFQs arriving by email — PDF, Excel, scanned images, any language — go into ERPNext) and AutoCASH (finds overdue invoices and sends payment reminders).
+- **How we can use it:** offer trading/distribution clients "orders from email, straight into ERPNext" — install the page, walk the three steps in the meeting, feed it a real emailed order and show the Sales Order appearing; do the same for AutoCASH with any client whose receivables are chased by hand. Check BOTS4.me pricing before quoting.
+- **GitHub:** https://github.com/support-bots4me/bots4me_connect — `bench get-app https://github.com/support-bots4me/bots4me_connect` (MIT; brand-new, 0 stars, 4 commits — the app is only a setup page; Mail2ERP and AutoCASH run on BOTS4.me's servers and need a BOTS4.me account, pricing not stated; also on the Frappe Cloud Marketplace; requires ERPNext v15/v16; test on a dev bench first)
 
 ---
