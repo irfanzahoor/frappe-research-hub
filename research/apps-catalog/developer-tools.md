@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 12 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 13 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -62,5 +62,10 @@
 - **What/why:** a read-only "Close Readiness" report for one company and fiscal year: GL balanced to year end, no drafts, bank reconciled, no unallocated payments, earlier years closed, no pending/failed repost jobs, Stock Closing Entry done, depreciation booked, FX balances vs the year-end rate. It reads the ledger and posts nothing.
 - **How we can use it:** sell a year-end close service — run Closeout, fix what it flags, then post the Period Closing Voucher; a small repeatable job for every client with a December year end.
 - **GitHub:** https://github.com/s1dharthpv/closeout — `bench get-app https://github.com/s1dharthpv/closeout --branch develop` (MIT; announced on the forum 7 Dec 2026; depreciation check flags rows booked with your own journal entries; FX uses only the site's Currency Exchange records; tested on a small demo company only)
+
+### StageSafe — one command that makes a restored production backup safe to stage on
+- **What/why:** `bench sanitize` disables outbound integrations, locks outgoing mail, removes stored secrets, resets passwords and masks personal data (users, contacts, addresses, employees, party and transaction doctypes) — with `--dry-run` first and a `sanitize-protect` guard for production. Frappe v15/v16, MariaDB only.
+- **How we can use it:** install it on the NexTash bench and run it on the next client restore — "your staging site can never email a real customer" is a trust point in every proposal; always `--dry-run` first, since large sites are untested.
+- **GitHub:** https://github.com/s1dharthpv/stagesafe — `bench get-app https://github.com/s1dharthpv/stagesafe` (MIT; announced on the Forum 9 Dec 2026; also on the Frappe Cloud Marketplace; `User.name` and document names are not masked)
 
 ---

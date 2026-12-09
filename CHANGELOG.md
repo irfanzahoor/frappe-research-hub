@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: stagesafe + lifegence_scanner + my_alerts (130 → 133)** — one command that turns a restored production backup into a safe staging site (`bench sanitize`, with `--dry-run` first; MIT; Frappe v15/v16, MariaDB only; also on the Frappe Cloud Marketplace) to Developer tools (12 → 13); Vision AI document scanning — receipts, POs, quotations into structured data in Lifegence Drive (Apache-2.0; needs the Lifegence Drive companion app — test on a dev bench first) to Invoicing & OCR (3 → 4); and every bell notification as a real-time popup plus desktop notifications (MIT; brand-new — test on a dev bench first) to Productivity (12 → 13).
+
 - **Apps catalog: 12 new apps (66 → 78), new Healthcare category** — from the 27–30 Nov daily updates: chat_assistant, a2frappe, erpnext-agent-tools (AI); mypos, servepos, clover-payment, erpnext_sci (POS & Retail); washingtonia_attendance (HR); contract_management (Productivity); automatisierungsbote (Integrations); frappe_swagger_ui (Developer tools); Fossible HIS (new Healthcare category). Each with the honest caveat from the daily check (test-only, region-specific, subfolder install). **Daily sync set up:** the morning (09:00) and evening (21:00) update runs now also add newly verified apps to this catalog, so it stays current without a separate catch-up.
 
 - **Apps catalog: payment_recovery (78 → 79), new Finance category** — customer payment recovery management for ERPNext v16 (payment commitments, follow-ups, recovery accounts, allocations; MIT). README is minimal — test on a dev bench before proposing.

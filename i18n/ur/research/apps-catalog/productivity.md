@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 12 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 13 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -62,5 +62,10 @@
 - **What/why:** submitted Sales Order ke liye us ke Project Template se project banata hai, to project apni tasks ke saath start hota hai — ERPNext ka built-in Create → Project template khali chhor deta hai, aur baad mein lagaya hua template kabhi tasks nahi banata. Order kabhi block nahi hota (creation commit ke baad queue hoti hai), idempotent hai, Administrator ke tor par chalta hai.
 - **Hum isay kaise istemal kar sakte hain:** project-based clients (engineering, services, construction) ko offer karein — Sales Order → Project handover automatic ho jata hai; ek asal project template ke saath demo bench par dikhayein ke order submit hote hi project tasks ke saath ban jata hai.
 - **GitHub:** https://github.com/openso-de/project-from-sales-order — `bench get-app https://git.openso.de/openso/project-from-sales-order` (MIT; canonical repo git.openso.de hai, GitHub us ka mirror hai — app install ke baad switched off rehta hai jab tak settings mein enable na karein; ERPNext v15, v16 aur v17)
+
+### My Alerts — har bell notification real-time popup ke tor par, plus desktop notifications
+- **What/why:** ERPNext ki har bell notification (Alert, Assignment, Mention, Share, Energy Point) bottom-right popup ke tor par real time mein, plus desktop notification jab browser minimised ho; popup par click karne se document khulta hai.
+- **Hum isay kaise istemal kar sakte hain:** NexTash bench par aur har us client site par install karein jahan "mujhe assignment nazar nahi aayi" baar baar sunne ko mile — paanch minute ki install, foran nazar aane wala farq.
+- **GitHub:** https://github.com/SarveshLahare/my_alerts — `bench get-app https://github.com/SarveshLahare/my_alerts` (MIT; bilkul naya hai, 0 stars — pehle dev bench par test karein; install ke baad `bench build --app my_alerts` aur `bench restart` chalayein)
 
 ---

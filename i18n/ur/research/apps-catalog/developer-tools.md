@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 12 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 13 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -62,5 +62,10 @@
 - **What/why:** aik company aur fiscal year ke liye read-only "Close Readiness" report: saal ke end tak GL balanced, koi drafts nahi, bank reconciled, koi unallocated payments nahi, pehle saal closed, koi pending/failed repost jobs nahi, Stock Closing Entry done, depreciation booked, FX balances year-end rate se compare. Ledger parhta hai, kuch post nahi karta.
 - **Hum isay kaise istemal kar sakte hain:** year-end close service bechein — Closeout chalayein, jo flag ho use fix karein, phir Period Closing Voucher post karein; December year end wale har client ke liye chhota repeatable kaam.
 - **GitHub:** https://github.com/s1dharthpv/closeout — `bench get-app https://github.com/s1dharthpv/closeout --branch develop` (MIT; 7 Dec 2026 ko forum par announce hua; depreciation check apni journal entries se booked rows ko flag karta hai; FX sirf site ke Currency Exchange records use karta hai; sirf chhoti demo company par tested)
+
+### StageSafe — aik command se restored production backup safe staging site ban jata hai
+- **What/why:** `bench sanitize` outbound integrations band kar deta hai, outgoing mail lock kar deta hai, stored secrets hata deta hai, passwords reset kar deta hai aur personal data mask kar deta hai (users, contacts, addresses, employees, party aur transaction doctypes) — pehle `--dry-run`, aur production ke liye `sanitize-protect` guard. Frappe v15/v16, sirf MariaDB.
+- **Hum isay kaise istemal kar sakte hain:** NexTash bench par install karein aur agle client restore par chalayein — "aap ki staging site kabhi asal customer ko email nahi kar sakti" har proposal mein trust point hai; hamesha pehle `--dry-run`, kyun ke bari sites par untested hai.
+- **GitHub:** https://github.com/s1dharthpv/stagesafe — `bench get-app https://github.com/s1dharthpv/stagesafe` (MIT; 9 Dec 2026 ko Forum par announce hua; Frappe Cloud Marketplace par bhi hai; `User.name` aur document names mask nahi hote)
 
 ---

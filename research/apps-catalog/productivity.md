@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 12 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 13 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -62,5 +62,10 @@
 - **What/why:** creates the project for a submitted Sales Order from its Project Template, so the project starts with its tasks — ERPNext's built-in Create → Project leaves the template empty and a template set later never creates tasks. Never blocks an order (creation is queued after commit), idempotent, runs as Administrator.
 - **How we can use it:** offer it to project-based clients (engineering, services, construction) — the Sales Order → Project handover becomes automatic; demo it on a bench with a real project template and show the order-to-project flow end to end.
 - **GitHub:** https://github.com/openso-de/project-from-sales-order — `bench get-app https://git.openso.de/openso/project-from-sales-order` (MIT; canonical repo is git.openso.de, GitHub is its mirror — the app installs switched off until enabled in settings; ERPNext v15, v16 and v17)
+
+### My Alerts — every bell notification as a real-time popup, plus desktop notifications
+- **What/why:** every ERPNext bell notification (Alert, Assignment, Mention, Share, Energy Point) as a bottom-right popup in real time, plus a desktop notification when the browser is minimised; clicking opens the document.
+- **How we can use it:** install it on the NexTash bench and any client site where "I didn't see the assignment" is a recurring complaint — a five-minute install with an immediate, visible difference.
+- **GitHub:** https://github.com/SarveshLahare/my_alerts — `bench get-app https://github.com/SarveshLahare/my_alerts` (MIT; brand-new, 0 stars — test on a dev bench first; run `bench build --app my_alerts` and `bench restart` after install)
 
 ---
