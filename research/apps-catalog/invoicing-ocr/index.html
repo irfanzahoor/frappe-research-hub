@@ -2835,6 +2835,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#lifegence-scanner-vision-ai-document-scanning-into-structured-erpnext-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lifegence Scanner — Vision AI document scanning into structured ERPNext data
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3427,6 +3438,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#lifegence-scanner-vision-ai-document-scanning-into-structured-erpnext-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lifegence Scanner — Vision AI document scanning into structured ERPNext data
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3462,7 +3484,7 @@
 
 <h1 id="invoicing-ocr-frappe-erpnext-apps">Invoicing &amp; OCR — Frappe / ERPNext Apps<a class="headerlink" href="#invoicing-ocr-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 3 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 4 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="erpnext-ocr-tesseract-ocr-inside-frappe-monogramm">ERPNext OCR — Tesseract OCR inside Frappe (Monogramm)<a class="headerlink" href="#erpnext-ocr-tesseract-ocr-inside-frappe-monogramm" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3481,6 +3503,12 @@
 <li><strong>What/why:</strong> each submitted Sales Invoice is rendered once, stored as a private File with its SHA-256, and uploaded to S3 (or any S3-compatible store) with Object Lock until the retention date passes; a daily check verifies every invoice has a matching locked object, missing objects are re-uploaded from the stored file (never re-rendered), and cancelling never deletes. Built for German retention rules (GoBD, 8 years), but the render-once + hash + lock pattern is universal for audit-proof retention.</li>
 <li><strong>How we can use it:</strong> offer it to clients who invoice heavily and would struggle if a tax officer asked for the exact invoice a customer received years ago — start in Preview mode on a test bucket, switch to Production only when invoice data is final, since a compliance lock cannot be undone by anyone.</li>
 <li><strong>GitHub:</strong> https://github.com/clicktrend/erpnext_archive — <code>bench get-app https://github.com/clicktrend/erpnext_archive</code> (GPL-3.0; brand-new, hours old — test on a dev bench first; default branch is <code>develop</code>)</li>
+</ul>
+<h3 id="lifegence-scanner-vision-ai-document-scanning-into-structured-erpnext-data">Lifegence Scanner — Vision AI document scanning into structured ERPNext data<a class="headerlink" href="#lifegence-scanner-vision-ai-document-scanning-into-structured-erpnext-data" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> reads receipts, business cards, quotations, purchase orders and delivery notes from images/PDFs with Vision AI and saves the extracted fields as structured data in Lifegence Drive; scan templates define fields, model instructions and a JSON Schema.</li>
+<li><strong>How we can use it:</strong> offer it to clients whose accounts team still types supplier invoices by hand — a half-day pilot scanning ten real invoices is the pitch; check the Lifegence Drive companion app and Vision AI pricing first.</li>
+<li><strong>GitHub:</strong> https://github.com/lifegence/lifegence_scanner — <code>bench get-app https://github.com/lifegence/lifegence_scanner</code> (Apache-2.0; brand-new, 0 stars — test on a dev bench first; needs the Lifegence Drive companion app)</li>
 </ul>
 <hr />
 

@@ -2835,6 +2835,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#lifegence-scanner-vision-ai-document-scanning-receipts-pos-aur-quotations-structured-erpnext-data-mein" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lifegence Scanner — Vision AI document scanning: receipts, POs aur quotations structured ERPNext data mein
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3427,6 +3438,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#lifegence-scanner-vision-ai-document-scanning-receipts-pos-aur-quotations-structured-erpnext-data-mein" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lifegence Scanner — Vision AI document scanning: receipts, POs aur quotations structured ERPNext data mein
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3462,7 +3484,7 @@
 
 <h1 id="invoicing-ocr-frappe-erpnext-apps">Invoicing &amp; OCR — Frappe / ERPNext Apps<a class="headerlink" href="#invoicing-ocr-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 3 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 4 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="erpnext-ocr-tesseract-ocr-inside-frappe-monogramm">ERPNext OCR — Tesseract OCR inside Frappe (Monogramm)<a class="headerlink" href="#erpnext-ocr-tesseract-ocr-inside-frappe-monogramm" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3481,6 +3503,12 @@
 <li><strong>What/why:</strong> har submitted Sales Invoice aik dafa render hoti hai, private File ke tor par store hoti hai aur us ka SHA-256 record hota hai, phir S3 (ya kisi S3-compatible store) mein Object Lock ke saath upload hoti hai jab tak retention date na guzar jaye; rozana check karta hai ke har invoice ka matching locked object hai, missing objects stored file se dobara upload hote hain (kabhi dobara render nahi), aur cancel karne se kuch delete nahi hota. German retention rules (GoBD, 8 saal) ke liye bana hai, lekin render-once + hash + lock pattern audit-proof retention ke liye har jagah kaam aata hai.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> un clients ko offer karein jo bohat invoicing karte hain aur tax officer ke saalon purani invoice maangne par pareshan ho jayein ge — pehle test bucket par Preview mode mein shuru karein, Production mein sirf tab jayein jab invoice data final ho, kyun ke compliance lock koi bhi undo nahi kar sakta.</li>
 <li><strong>GitHub:</strong> https://github.com/clicktrend/erpnext_archive — <code>bench get-app https://github.com/clicktrend/erpnext_archive</code> (GPL-3.0; bilkul naya hai, ghanton purana — pehle dev bench par test karein; default branch <code>develop</code> hai)</li>
+</ul>
+<h3 id="lifegence-scanner-vision-ai-document-scanning-receipts-pos-aur-quotations-structured-erpnext-data-mein">Lifegence Scanner — Vision AI document scanning: receipts, POs aur quotations structured ERPNext data mein<a class="headerlink" href="#lifegence-scanner-vision-ai-document-scanning-receipts-pos-aur-quotations-structured-erpnext-data-mein" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> receipts, business cards, quotations, purchase orders aur delivery notes ko images/PDFs se Vision AI se parhta hai aur nikale hue fields ko structured data ke tor par Lifegence Drive mein save karta hai; scan templates fields, model instructions aur JSON Schema define karte hain.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> un clients ko offer karein jin ki accounts team abhi bhi supplier invoices haath se type karti hai — das asal invoices scan kar ke dikhana hi pitch hai; pehle Lifegence Drive companion app aur Vision AI pricing check karein.</li>
+<li><strong>GitHub:</strong> https://github.com/lifegence/lifegence_scanner — <code>bench get-app https://github.com/lifegence/lifegence_scanner</code> (Apache-2.0; bilkul naya hai, 0 stars — pehle dev bench par test karein; Lifegence Drive companion app chahiye)</li>
 </ul>
 <hr />
 

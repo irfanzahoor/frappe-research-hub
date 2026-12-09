@@ -3214,6 +3214,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#stagesafe-one-command-that-makes-a-restored-production-backup-safe-to-stage-on" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StageSafe — one command that makes a restored production backup safe to stage on
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3625,6 +3636,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#stagesafe-one-command-that-makes-a-restored-production-backup-safe-to-stage-on" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StageSafe — one command that makes a restored production backup safe to stage on
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3660,7 +3682,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 12 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 13 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3733,6 +3755,12 @@
 <li><strong>What/why:</strong> a read-only "Close Readiness" report for one company and fiscal year: GL balanced to year end, no drafts, bank reconciled, no unallocated payments, earlier years closed, no pending/failed repost jobs, Stock Closing Entry done, depreciation booked, FX balances vs the year-end rate. It reads the ledger and posts nothing.</li>
 <li><strong>How we can use it:</strong> sell a year-end close service — run Closeout, fix what it flags, then post the Period Closing Voucher; a small repeatable job for every client with a December year end.</li>
 <li><strong>GitHub:</strong> https://github.com/s1dharthpv/closeout — <code>bench get-app https://github.com/s1dharthpv/closeout --branch develop</code> (MIT; announced on the forum 7 Dec 2026; depreciation check flags rows booked with your own journal entries; FX uses only the site's Currency Exchange records; tested on a small demo company only)</li>
+</ul>
+<h3 id="stagesafe-one-command-that-makes-a-restored-production-backup-safe-to-stage-on">StageSafe — one command that makes a restored production backup safe to stage on<a class="headerlink" href="#stagesafe-one-command-that-makes-a-restored-production-backup-safe-to-stage-on" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> <code>bench sanitize</code> disables outbound integrations, locks outgoing mail, removes stored secrets, resets passwords and masks personal data (users, contacts, addresses, employees, party and transaction doctypes) — with <code>--dry-run</code> first and a <code>sanitize-protect</code> guard for production. Frappe v15/v16, MariaDB only.</li>
+<li><strong>How we can use it:</strong> install it on the NexTash bench and run it on the next client restore — "your staging site can never email a real customer" is a trust point in every proposal; always <code>--dry-run</code> first, since large sites are untested.</li>
+<li><strong>GitHub:</strong> https://github.com/s1dharthpv/stagesafe — <code>bench get-app https://github.com/s1dharthpv/stagesafe</code> (MIT; announced on the Forum 9 Dec 2026; also on the Frappe Cloud Marketplace; <code>User.name</code> and document names are not masked)</li>
 </ul>
 <hr />
 

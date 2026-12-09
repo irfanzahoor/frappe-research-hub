@@ -3214,6 +3214,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#stagesafe-aik-command-se-restored-production-backup-safe-staging-site-ban-jata-hai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StageSafe — aik command se restored production backup safe staging site ban jata hai
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3625,6 +3636,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#stagesafe-aik-command-se-restored-production-backup-safe-staging-site-ban-jata-hai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StageSafe — aik command se restored production backup safe staging site ban jata hai
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3660,7 +3682,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 12 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 13 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3733,6 +3755,12 @@
 <li><strong>What/why:</strong> aik company aur fiscal year ke liye read-only "Close Readiness" report: saal ke end tak GL balanced, koi drafts nahi, bank reconciled, koi unallocated payments nahi, pehle saal closed, koi pending/failed repost jobs nahi, Stock Closing Entry done, depreciation booked, FX balances year-end rate se compare. Ledger parhta hai, kuch post nahi karta.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> year-end close service bechein — Closeout chalayein, jo flag ho use fix karein, phir Period Closing Voucher post karein; December year end wale har client ke liye chhota repeatable kaam.</li>
 <li><strong>GitHub:</strong> https://github.com/s1dharthpv/closeout — <code>bench get-app https://github.com/s1dharthpv/closeout --branch develop</code> (MIT; 7 Dec 2026 ko forum par announce hua; depreciation check apni journal entries se booked rows ko flag karta hai; FX sirf site ke Currency Exchange records use karta hai; sirf chhoti demo company par tested)</li>
+</ul>
+<h3 id="stagesafe-aik-command-se-restored-production-backup-safe-staging-site-ban-jata-hai">StageSafe — aik command se restored production backup safe staging site ban jata hai<a class="headerlink" href="#stagesafe-aik-command-se-restored-production-backup-safe-staging-site-ban-jata-hai" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> <code>bench sanitize</code> outbound integrations band kar deta hai, outgoing mail lock kar deta hai, stored secrets hata deta hai, passwords reset kar deta hai aur personal data mask kar deta hai (users, contacts, addresses, employees, party aur transaction doctypes) — pehle <code>--dry-run</code>, aur production ke liye <code>sanitize-protect</code> guard. Frappe v15/v16, sirf MariaDB.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> NexTash bench par install karein aur agle client restore par chalayein — "aap ki staging site kabhi asal customer ko email nahi kar sakti" har proposal mein trust point hai; hamesha pehle <code>--dry-run</code>, kyun ke bari sites par untested hai.</li>
+<li><strong>GitHub:</strong> https://github.com/s1dharthpv/stagesafe — <code>bench get-app https://github.com/s1dharthpv/stagesafe</code> (MIT; 9 Dec 2026 ko Forum par announce hua; Frappe Cloud Marketplace par bhi hai; <code>User.name</code> aur document names mask nahi hote)</li>
 </ul>
 <hr />
 
