@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 13 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 14 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -67,5 +67,10 @@
 - **What/why:** every ERPNext bell notification (Alert, Assignment, Mention, Share, Energy Point) as a bottom-right popup in real time, plus a desktop notification when the browser is minimised; clicking opens the document.
 - **How we can use it:** install it on the NexTash bench and any client site where "I didn't see the assignment" is a recurring complaint — a five-minute install with an immediate, visible difference.
 - **GitHub:** https://github.com/SarveshLahare/my_alerts — `bench get-app https://github.com/SarveshLahare/my_alerts` (MIT; brand-new, 0 stars — test on a dev bench first; run `bench build --app my_alerts` and `bench restart` after install)
+
+### Package Desk — security-guard package desk: receive, search and collect parcels, WhatsApp notices
+- **What/why:** a Frappe 15 app for the security-guard package desk — receive packages, search for them ("Where is it?"), collect them with a native signature and photo, and notify residents over WhatsApp via WAHA; roles for Security Guard, Package Desk Manager and System Manager, background sends with retries.
+- **How we can use it:** offer it to housing societies, offices and hospitals that still log parcels in a paper register — the guard desk goes digital and residents get a WhatsApp notice the moment their parcel arrives; adapt the phone format from Malaysia (60) to Pakistan (92) first.
+- **GitHub:** https://github.com/hisham733/package_desk — `bench get-app https://github.com/hisham733/package_desk --branch develop` (MIT; brand-new, 0 stars — test on a dev bench first; Frappe 15 only; needs a WAHA WhatsApp gateway running)
 
 ---

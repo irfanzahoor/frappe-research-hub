@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 13 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 14 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -67,5 +67,10 @@
 - **What/why:** ERPNext ki har bell notification (Alert, Assignment, Mention, Share, Energy Point) bottom-right popup ke tor par real time mein, plus desktop notification jab browser minimised ho; popup par click karne se document khulta hai.
 - **Hum isay kaise istemal kar sakte hain:** NexTash bench par aur har us client site par install karein jahan "mujhe assignment nazar nahi aayi" baar baar sunne ko mile — paanch minute ki install, foran nazar aane wala farq.
 - **GitHub:** https://github.com/SarveshLahare/my_alerts — `bench get-app https://github.com/SarveshLahare/my_alerts` (MIT; bilkul naya hai, 0 stars — pehle dev bench par test karein; install ke baad `bench build --app my_alerts` aur `bench restart` chalayein)
+
+### Package Desk — security-guard package desk: parcels receive, search aur collect karein, WhatsApp notices ke saath
+- **What/why:** security-guard package desk ke liye Frappe 15 app — packages receive karein, unhein search karein ("Where is it?"), native signature aur photo ke saath collect karein, aur residents ko WAHA ke zariye WhatsApp par notify karein; Security Guard, Package Desk Manager aur System Manager roles, retries ke saath background sends.
+- **Hum isay kaise istemal kar sakte hain:** housing societies, offices aur hospitals ko offer karein jo parcels abhi bhi register mein likhte hain — guard desk digital ho jata hai aur resident ko parcel aate hi WhatsApp notice mil jata hai; pehle phone format Malaysia (60) se Pakistan (92) par adapt karein.
+- **GitHub:** https://github.com/hisham733/package_desk — `bench get-app https://github.com/hisham733/package_desk --branch develop` (MIT; bilkul naya hai, 0 stars — pehle dev bench par test karein; sirf Frappe 15; WAHA WhatsApp gateway chahiye)
 
 ---

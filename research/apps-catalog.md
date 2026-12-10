@@ -1,10 +1,10 @@
 ---
-description: "133 genuinely useful Frappe and ERPNext apps in 16 categories, each with what it does, why it helps and how to use it."
+description: "134 genuinely useful Frappe and ERPNext apps in 16 categories, each with what it does, why it helps and how to use it."
 ---
 
 # Frappe / ERPNext Apps Catalog
 
-> Every genuinely useful Frappe/ERPNext app found by global research up to 9 December 2026 — kept current from the daily Frappe/ERPNext updates, so newly verified apps are added here as they appear. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first; never promise a version you have not tested — entries marked "not stated" need a README check before proposing.
+> Every genuinely useful Frappe/ERPNext app found by global research up to 10 December 2026 — kept current from the daily Frappe/ERPNext updates, so newly verified apps are added here as they appear. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first; never promise a version you have not tested — entries marked "not stated" need a README check before proposing.
 >
 > **Already in [new-apps.md](https://github.com/irfanzahoor/frappe-updates/blob/main/new-apps.md) (not repeated here):** frappex-client, Vendalto, RedLine, Itemflow Community, Frappe Flow, Frappe Studio, Frappe Assistant Core, Raven v3, Orchestra AI, ChangAI, Zikpro AI Invoice OCR, Invoice OCR (free, Tesseract), Frappe Email Flow, DocStudio, VunaPOS, Lumen Restaurants, Auri PMS, Jarvis, mForm, Sales AI, Zikpro UK VAT, Tabadul, Compendium, ERPNext Sri Lankan Localisation, OHADA ERPNext Localisation.
 
@@ -25,7 +25,7 @@ description: "133 genuinely useful Frappe and ERPNext apps in 16 categories, eac
 - [Integrations](apps-catalog/integrations.md) — 24 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds, email orders, payment reminders
 - [Localisations](apps-catalog/localisations.md) — 16 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing
 - [Developer tools](apps-catalog/developer-tools.md) — 13 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness
-- [Productivity](apps-catalog/productivity.md) — 13 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links
+- [Productivity](apps-catalog/productivity.md) — 14 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links, package desk
 - [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)
 - [Themes](apps-catalog/themes.md) — 4 apps: modern ERPNext v16 Desk themes
 
