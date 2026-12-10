@@ -3225,6 +3225,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-api-contract-aapki-frappe-apis-se-openapi-specs-typescript-declarations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe API Contract — aapki Frappe APIs se OpenAPI specs + TypeScript declarations
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3647,6 +3658,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-api-contract-aapki-frappe-apis-se-openapi-specs-typescript-declarations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe API Contract — aapki Frappe APIs se OpenAPI specs + TypeScript declarations
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3682,7 +3704,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 13 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 14 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3761,6 +3783,12 @@
 <li><strong>What/why:</strong> <code>bench sanitize</code> outbound integrations band kar deta hai, outgoing mail lock kar deta hai, stored secrets hata deta hai, passwords reset kar deta hai aur personal data mask kar deta hai (users, contacts, addresses, employees, party aur transaction doctypes) — pehle <code>--dry-run</code>, aur production ke liye <code>sanitize-protect</code> guard. Frappe v15/v16, sirf MariaDB.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> NexTash bench par install karein aur agle client restore par chalayein — "aap ki staging site kabhi asal customer ko email nahi kar sakti" har proposal mein trust point hai; hamesha pehle <code>--dry-run</code>, kyun ke bari sites par untested hai.</li>
 <li><strong>GitHub:</strong> https://github.com/s1dharthpv/stagesafe — <code>bench get-app https://github.com/s1dharthpv/stagesafe</code> (MIT; 9 Dec 2026 ko Forum par announce hua; Frappe Cloud Marketplace par bhi hai; <code>User.name</code> aur document names mask nahi hote)</li>
+</ul>
+<h3 id="frappe-api-contract-aapki-frappe-apis-se-openapi-specs-typescript-declarations">Frappe API Contract — aapki Frappe APIs se OpenAPI specs + TypeScript declarations<a class="headerlink" href="#frappe-api-contract-aapki-frappe-apis-se-openapi-specs-typescript-declarations" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> aap ke whitelisted Frappe methods se OpenAPI 3 spec generate karta hai, aur frontend ke liye optional TypeScript declarations bhi — do bench commands aur read-only <code>/swagger</code> page ke saath, koi DocTypes nahi, koi tables nahi, koi hooks nahi; install par kuch generate nahi hota, sirf demand par ya CI mein.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> agle mobile/PWA/integration team ko code se generate hua OpenAPI spec aur TypeScript types dein, aur client ko browsable <code>/swagger</code> API page dikhayein — haath se likhi API docs ab code se peeche nahi rahein gi.</li>
+<li><strong>GitHub:</strong> https://github.com/dgitau-icrc/frappe_api_contract — <code>bench get-app https://github.com/dgitau-icrc/frappe_api_contract --branch develop</code> phir <code>bench --site your-site install-app frappe_api_contract</code> (GPL-3.0; bilkul naya hai — pehle dev bench par test karein; sirf developer tool hai, <code>develop</code> branch se install hoti hai)</li>
 </ul>
 <hr />
 

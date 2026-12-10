@@ -3225,6 +3225,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-api-contract-openapi-specs-typescript-declarations-from-your-frappe-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe API Contract — OpenAPI specs + TypeScript declarations from your Frappe APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3647,6 +3658,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-api-contract-openapi-specs-typescript-declarations-from-your-frappe-apis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe API Contract — OpenAPI specs + TypeScript declarations from your Frappe APIs
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3682,7 +3704,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 13 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 14 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3761,6 +3783,12 @@
 <li><strong>What/why:</strong> <code>bench sanitize</code> disables outbound integrations, locks outgoing mail, removes stored secrets, resets passwords and masks personal data (users, contacts, addresses, employees, party and transaction doctypes) — with <code>--dry-run</code> first and a <code>sanitize-protect</code> guard for production. Frappe v15/v16, MariaDB only.</li>
 <li><strong>How we can use it:</strong> install it on the NexTash bench and run it on the next client restore — "your staging site can never email a real customer" is a trust point in every proposal; always <code>--dry-run</code> first, since large sites are untested.</li>
 <li><strong>GitHub:</strong> https://github.com/s1dharthpv/stagesafe — <code>bench get-app https://github.com/s1dharthpv/stagesafe</code> (MIT; announced on the Forum 9 Dec 2026; also on the Frappe Cloud Marketplace; <code>User.name</code> and document names are not masked)</li>
+</ul>
+<h3 id="frappe-api-contract-openapi-specs-typescript-declarations-from-your-frappe-apis">Frappe API Contract — OpenAPI specs + TypeScript declarations from your Frappe APIs<a class="headerlink" href="#frappe-api-contract-openapi-specs-typescript-declarations-from-your-frappe-apis" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> generates an OpenAPI 3 spec from the whitelisted Frappe methods you select, plus optional TypeScript declarations for the frontend — with two bench commands and a read-only <code>/swagger</code> page, no DocTypes, no tables, no hooks; nothing is generated at install time, only on demand or in CI.</li>
+<li><strong>How we can use it:</strong> hand the next mobile/PWA/integration team an OpenAPI spec plus TypeScript types generated from the code itself, and give the client a browsable <code>/swagger</code> API page — no more hand-written API docs drifting from the code.</li>
+<li><strong>GitHub:</strong> https://github.com/dgitau-icrc/frappe_api_contract — <code>bench get-app https://github.com/dgitau-icrc/frappe_api_contract --branch develop</code> then <code>bench --site your-site install-app frappe_api_contract</code> (GPL-3.0; brand-new — test on a dev bench first; developer tool, installs from the <code>develop</code> branch)</li>
 </ul>
 <hr />
 

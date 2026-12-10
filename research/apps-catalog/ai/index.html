@@ -2955,6 +2955,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#q-agent-permission-aware-ai-chat-agent-in-desk-bring-your-own-llm-key" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q Agent — permission-aware AI chat agent in Desk (bring your own LLM key)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#nodecode-ai-zero-data-retention-ai-workbench-security-screening" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Nodecode AI — zero-data-retention AI workbench + security screening
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3779,6 +3801,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#q-agent-permission-aware-ai-chat-agent-in-desk-bring-your-own-llm-key" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Q Agent — permission-aware AI chat agent in Desk (bring your own LLM key)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#nodecode-ai-zero-data-retention-ai-workbench-security-screening" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Nodecode AI — zero-data-retention AI workbench + security screening
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3814,7 +3858,7 @@
 
 <h1 id="ai-tools-frappe-erpnext-apps">AI tools — Frappe / ERPNext Apps<a class="headerlink" href="#ai-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 19 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 21 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="erpsmith-ai-dev-copilot-for-erpnext-mcp">ERPSmith — AI dev copilot for ERPNext (MCP)<a class="headerlink" href="#erpsmith-ai-dev-copilot-for-erpnext-mcp" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3929,6 +3973,18 @@
 <li><strong>What/why:</strong> an "Ask Pilot" button on every ERPNext desk page answers plain-language questions ("which customers are overdue more than 60 days?") with links to the source lists, records and reports it used, so every number can be checked. Read-only — it never creates, edits or submits documents — and users sign in through ERPNext's own OAuth 2.0, so role permissions apply as normal. Phone alerts for assignments, mentions and approvals come free with it.</li>
 <li><strong>How we can use it:</strong> install it on a demo site and ask it a client question in front of a prospect — the sourced answer sells itself; offer it to existing clients as a "ask your data anything" add-on with no data-risk conversation, since it is read-only.</li>
 <li><strong>Marketplace:</strong> https://frappecloud.com/marketplace/apps/solvronix_pilot_connector — Frappe Cloud Marketplace; a Pilot account is required, free plan to try (v16 only, no public GitHub repo; self-hosted bench steps at pilot.solvronix.com)</li>
+</ul>
+<h3 id="q-agent-permission-aware-ai-chat-agent-in-desk-bring-your-own-llm-key">Q Agent — permission-aware AI chat agent in Desk (bring your own LLM key)<a class="headerlink" href="#q-agent-permission-aware-ai-chat-agent-in-desk-bring-your-own-llm-key" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> an AI chat app for Frappe v16 that works across ERPNext, CRM, HRMS, Education, Healthcare and custom apps — a Q Agent page, side panel and floating bot (Alt+Q), with Anthropic, OpenAI, OpenAI-compatible, Gemini, Mistral and more as providers (your own key). The LLM never touches the database directly; it only calls registered tools, and every result passes the current user's Frappe permissions plus Q agent restrictions. Writes are proposed first and run only after you confirm.</li>
+<li><strong>How we can use it:</strong> demo it to a client who asks "can AI answer from our data?" — a live stock question answered from Item/Bin, then a write proposed and confirmed on screen; the confirmed-write card is the trust story.</li>
+<li><strong>GitHub:</strong> https://github.com/erp-quantumberg/erpnext-qdynamics-ai-assistant — <code>bench get-app https://github.com/erp-quantumberg/erpnext-qdynamics-ai-assistant</code> then <code>bench --site your-site install-app ai_quantumberg</code> (MIT; brand-new, 0 stars — test on a dev bench first; Frappe v16 only; bring your own LLM API key)</li>
+</ul>
+<h3 id="nodecode-ai-zero-data-retention-ai-workbench-security-screening">Nodecode AI — zero-data-retention AI workbench + security screening<a class="headerlink" href="#nodecode-ai-zero-data-retention-ai-workbench-security-screening" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> an AI workbench for Frappe v15/v16 (Nodecode Cyber v1 + Decide v1) with memory-only zero data retention — ERP records, tickets and audits are never logged, stored or trained on. Prompt templates scoped to DocTypes, a Workbench Desk page for analysis, drafting, translation and security review, plus an offline deterministic screener for secrets, XSS and SSRF, and automatic redaction of sensitive fields before data leaves the site.</li>
+<li><strong>How we can use it:</strong> the pitch for clients who refuse to send ERP data to an AI — analyse tickets and contracts in Desk with nothing stored; run the offline screener first, it is a free security check on any site.</li>
+<li><strong>GitHub:</strong> https://github.com/nodecode-ai/frappe_nodecode — <code>bench get-app https://github.com/nodecode-ai/frappe_nodecode</code> then <code>bench --site your-site install-app frappe_nodecode</code> (MIT; brand-new, 0 stars — test on a dev bench first; needs a Nodecode API key, pricing not stated)</li>
 </ul>
 <hr />
 
