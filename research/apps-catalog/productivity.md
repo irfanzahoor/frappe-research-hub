@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 14 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 15 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -72,5 +72,10 @@
 - **What/why:** a Frappe 15 app for the security-guard package desk — receive packages, search for them ("Where is it?"), collect them with a native signature and photo, and notify residents over WhatsApp via WAHA; roles for Security Guard, Package Desk Manager and System Manager, background sends with retries.
 - **How we can use it:** offer it to housing societies, offices and hospitals that still log parcels in a paper register — the guard desk goes digital and residents get a WhatsApp notice the moment their parcel arrives; adapt the phone format from Malaysia (60) to Pakistan (92) first.
 - **GitHub:** https://github.com/hisham733/package_desk — `bench get-app https://github.com/hisham733/package_desk --branch develop` (MIT; brand-new, 0 stars — test on a dev bench first; Frappe 15 only; needs a WAHA WhatsApp gateway running)
+
+### Floating Raven — floating Raven chat drawer on any Desk page
+- **What/why:** a small v16 app that brings back the Frappe Chat launcher — a floating drawer for the Raven account you already use, with direct messages and instant clickable notifications from any Desk page even when the drawer is closed (Alt+R to open).
+- **How we can use it:** bundle it into every Raven rollout — teams answer a coworker mid-form without losing their place; demo the Alt+R drawer in the walkthrough.
+- **GitHub:** https://github.com/Amankumar022001/Floating_Raven — `bench get-app https://github.com/Amankumar022001/Floating_Raven` then `bench --site your-site install-app raven_chat` (MIT; brand-new, 2 stars — test on a dev bench first; needs Raven installed)
 
 ---

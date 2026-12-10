@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 13 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 14 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -67,5 +67,10 @@
 - **What/why:** `bench sanitize` outbound integrations band kar deta hai, outgoing mail lock kar deta hai, stored secrets hata deta hai, passwords reset kar deta hai aur personal data mask kar deta hai (users, contacts, addresses, employees, party aur transaction doctypes) — pehle `--dry-run`, aur production ke liye `sanitize-protect` guard. Frappe v15/v16, sirf MariaDB.
 - **Hum isay kaise istemal kar sakte hain:** NexTash bench par install karein aur agle client restore par chalayein — "aap ki staging site kabhi asal customer ko email nahi kar sakti" har proposal mein trust point hai; hamesha pehle `--dry-run`, kyun ke bari sites par untested hai.
 - **GitHub:** https://github.com/s1dharthpv/stagesafe — `bench get-app https://github.com/s1dharthpv/stagesafe` (MIT; 9 Dec 2026 ko Forum par announce hua; Frappe Cloud Marketplace par bhi hai; `User.name` aur document names mask nahi hote)
+
+### Frappe API Contract — aapki Frappe APIs se OpenAPI specs + TypeScript declarations
+- **What/why:** aap ke whitelisted Frappe methods se OpenAPI 3 spec generate karta hai, aur frontend ke liye optional TypeScript declarations bhi — do bench commands aur read-only `/swagger` page ke saath, koi DocTypes nahi, koi tables nahi, koi hooks nahi; install par kuch generate nahi hota, sirf demand par ya CI mein.
+- **Hum isay kaise istemal kar sakte hain:** agle mobile/PWA/integration team ko code se generate hua OpenAPI spec aur TypeScript types dein, aur client ko browsable `/swagger` API page dikhayein — haath se likhi API docs ab code se peeche nahi rahein gi.
+- **GitHub:** https://github.com/dgitau-icrc/frappe_api_contract — `bench get-app https://github.com/dgitau-icrc/frappe_api_contract --branch develop` phir `bench --site your-site install-app frappe_api_contract` (GPL-3.0; bilkul naya hai — pehle dev bench par test karein; sirf developer tool hai, `develop` branch se install hoti hai)
 
 ---

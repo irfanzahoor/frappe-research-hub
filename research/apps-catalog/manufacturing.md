@@ -1,6 +1,6 @@
 # Manufacturing — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 8 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 9 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 Note: ERPNext core already ships multi-level BOMs, work orders, job cards, Production Plan/MRP, subcontracting and quality inspection — these apps add industry or planning depth.
@@ -44,5 +44,10 @@ Note: ERPNext core already ships multi-level BOMs, work orders, job cards, Produ
 - **What/why:** a mobile companion app (TypeScript/React/Capacitor for iOS, Android and web) that talks to a live ERPNext instance over Frappe's REST API — kitchen and floor staff check stock and low stock (search + native camera barcode scanning), log waste and spoilage in three steps (submits a Stock Entry — Material Issue — with reason Spoilage, Over-prep, Damaged or Expired), run a quick restock/receiving flow (Material Receipt), and work through a daily shift summary and closing checklist. A hidden offline demo mode lets you try it without a live server.
 - **How we can use it:** offer restaurant, catering, bakery and small-manufacturing clients a "floor phone" add-on — waste and receipts land in ERPNext the same day instead of on paper; brand it per client and price it as a fixed setup on the client's own phones; use it as the working example of a Capacitor + REST API companion when a client asks for a mobile app without a full custom build.
 - **GitHub:** https://github.com/Remgr12/mise — mobile companion, not a bench app: clone, `npm install`, `npm run dev` for web, `npm run cap:sync` + `npm run cap:ios` / `npm run cap:android` for native (no licence file visible; v0.1.0, brand-new, 0 stars, 17 commits — use a limited-permission API user for floor staff; test against a dev ERPNext site first)
+
+### Pibigmao — maintenance management (GMAO) for HVAC, with AI and IoT
+- **What/why:** a v15 maintenance-management app (GMAO) for HVAC — work orders, preventive schedules and asset history for building-services and facilities clients, with AI and IoT angles; ships GMAO, GMAO Settings and Mobilytics AIoT modules with fixtures and translations.
+- **How we can use it:** pair it with Package Desk for a facility-management pitch (guard desk + maintenance in one Frappe site) for a housing society, hospital or office tower — but first inspect its DocTypes on a dev bench, the README does not document them yet.
+- **GitHub:** https://github.com/pibico/pibigmao — `bench get-app https://github.com/pibico/pibigmao --branch v15` then `bench --site your-site install-app pibigmao` (MIT; brand-new, 0 stars — test on a dev bench first; README is two lines and much of the repo is in Spanish; installs from the `v15` branch)
 
 ---

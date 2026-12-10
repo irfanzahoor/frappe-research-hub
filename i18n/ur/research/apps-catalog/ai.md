@@ -1,6 +1,6 @@
 # AI Tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 19 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 21 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -97,4 +97,15 @@
 - **What/why:** har ERPNext desk page par aik "Ask Pilot" button plain-language sawalon ka jawab deta hai ("kaun se customers 60 din se zyada overdue hain?") aur un lists, records aur reports ke links dikhata hai jin se jawab aaya, taake har number check ho sake. Read-only hai — kabhi document create, edit ya submit nahi karta — aur users ERPNext ke apne OAuth 2.0 se sign in karte hain, is liye role permissions waise hi lagti hain. Assignments, mentions aur approvals ke phone alerts bhi saath milte hain.
 - **Hum isay kaise istemal kar sakte hain:** demo site par install karke prospect ke saamne client ka sawal poochein — sourced jawab khud bikta hai; maujooda clients ko "apne data se kuch bhi poochein" add-on ke tor par offer karein, kyun ke read-only hone ki wajah se data-risk ki baat hi nahi.
 - **Marketplace:** https://frappecloud.com/marketplace/apps/solvronix_pilot_connector — Frappe Cloud Marketplace; Pilot account zaroori hai, try karne ke liye free plan hai (sirf v16, koi public GitHub repo nahi; self-hosted bench steps pilot.solvronix.com par hain)
+
+### Q Agent — Desk mein permission-aware AI chat agent (apni LLM key ke saath)
+- **What/why:** Frappe v16 ke liye AI chat app jo ERPNext, CRM, HRMS, Education, Healthcare aur custom apps par kaam karta hai — Q Agent page, side panel aur floating bot (Alt+Q), providers mein Anthropic, OpenAI, OpenAI-compatible, Gemini, Mistral aur aur bhi (apni key se). LLM database ko seedha kabhi touch nahi karta; sirf registered tools call kar sakta hai aur har result current user ki Frappe permissions aur Q agent restrictions se guzarta hai. Writes pehle propose hoti hain aur sirf confirm karne par chalti hain.
+- **Hum isay kaise istemal kar sakte hain:** us client ko demo karein jo poochta hai "kya AI hamare data se jawab de sakta hai?" — Item/Bin se live stock sawal ka jawab, phir aik write propose aur confirm hote hue dikhayein; confirmed-write card hi trust ki kahani hai.
+- **GitHub:** https://github.com/erp-quantumberg/erpnext-qdynamics-ai-assistant — `bench get-app https://github.com/erp-quantumberg/erpnext-qdynamics-ai-assistant` phir `bench --site your-site install-app ai_quantumberg` (MIT; bilkul naya hai, 0 stars — pehle dev bench par test karein; sirf Frappe v16; apni LLM API key chahiye)
+
+### Nodecode AI — zero-data-retention AI workbench + security screening
+- **What/why:** Frappe v15/v16 ke liye AI workbench (Nodecode Cyber v1 + Decide v1), memory-only zero data retention ke saath — ERP records, tickets aur audits kabhi log, store ya train nahi hote. DocTypes par scoped prompt templates, analysis, drafting, translation aur security review ke liye Workbench Desk page, plus secrets, XSS aur SSRF ke liye offline deterministic screener, aur site se data nikalne se pehle sensitive fields ki automatic redaction.
+- **Hum isay kaise istemal kar sakte hain:** un clients ke liye pitch jo ERP data AI ko bhejne se inkar karte hain — tickets aur contracts Desk mein analyse karein, kuch bhi store kiye baghair; pehle offline screener chalakar kisi bhi site ka free security check lein.
+- **GitHub:** https://github.com/nodecode-ai/frappe_nodecode — `bench get-app https://github.com/nodecode-ai/frappe_nodecode` phir `bench --site your-site install-app frappe_nodecode` (MIT; bilkul naya hai, 0 stars — pehle dev bench par test karein; Nodecode API key chahiye, pricing nahi batayi gayi)
+
 ---

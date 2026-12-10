@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 13 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 14 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -67,5 +67,10 @@
 - **What/why:** `bench sanitize` disables outbound integrations, locks outgoing mail, removes stored secrets, resets passwords and masks personal data (users, contacts, addresses, employees, party and transaction doctypes) — with `--dry-run` first and a `sanitize-protect` guard for production. Frappe v15/v16, MariaDB only.
 - **How we can use it:** install it on the NexTash bench and run it on the next client restore — "your staging site can never email a real customer" is a trust point in every proposal; always `--dry-run` first, since large sites are untested.
 - **GitHub:** https://github.com/s1dharthpv/stagesafe — `bench get-app https://github.com/s1dharthpv/stagesafe` (MIT; announced on the Forum 9 Dec 2026; also on the Frappe Cloud Marketplace; `User.name` and document names are not masked)
+
+### Frappe API Contract — OpenAPI specs + TypeScript declarations from your Frappe APIs
+- **What/why:** generates an OpenAPI 3 spec from the whitelisted Frappe methods you select, plus optional TypeScript declarations for the frontend — with two bench commands and a read-only `/swagger` page, no DocTypes, no tables, no hooks; nothing is generated at install time, only on demand or in CI.
+- **How we can use it:** hand the next mobile/PWA/integration team an OpenAPI spec plus TypeScript types generated from the code itself, and give the client a browsable `/swagger` API page — no more hand-written API docs drifting from the code.
+- **GitHub:** https://github.com/dgitau-icrc/frappe_api_contract — `bench get-app https://github.com/dgitau-icrc/frappe_api_contract --branch develop` then `bench --site your-site install-app frappe_api_contract` (GPL-3.0; brand-new — test on a dev bench first; developer tool, installs from the `develop` branch)
 
 ---
