@@ -1,6 +1,6 @@
 # HR — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 5 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 6 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 **Baseline:** **Frappe HR / HRMS** (official) — https://github.com/frappe/hrms, `bench get-app hrms` — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. **Hum isay kaise istemal kar sakte hain:** HRMS ko un clients ko standalone add-on ke tor par bechein jo ERPNext bina HR ke chala rahe hain; `/hrms` par ESS PWA shift workers wali factories ke liye mobile attendance pitch hai.
@@ -30,4 +30,8 @@
 - **Hum isay kaise istemal kar sakte hain:** kisi bhi client ke liye quick billable fix jis ki HR attendance abhi bhi spreadsheet hai — export, dry run, flags review, submit; forum ke ZKTeco threads ka jawab is se dein (un logon ke samne free lead generation jin ko yehi problem hai). NexTash toolbox mein rakhein.
 - **GitHub:** https://github.com/TDC-HussainAJ/zk-attendance-erpnext — bench app nahi; `pip install git+https://github.com/TDC-HussainAJ/zk-attendance-erpnext` (MIT; bilkul naya, 0 stars — usi ZKTeco firmware par tested hai jo documented `attlog.dat` layout likhta hai; pehle dev site par dry-run karein)
 
+### HR Requests — HRMS ke liye overtime aur work-from-home requests
+- **What/why:** ERPNext / HRMS v15 ke liye Frappe app — Overtime Requests aur Work From Home Requests. Dono aik hi flow se guzarte hain: Draft → Pending Manager (approver employee ki Reports To se) → Approved/Rejected, configurable dinon ke baad Pending HR ko escalate; koi apni request khud approve nahi kar sakta; bhejne ke baad sirf HR change kar sakta hai ke manager kya approve kar raha hai. Overtime hours From/To times se compute hote hain (overnight handle), Day Type Holiday List se, overtime shift se bahar hona chahiye. Approval par WFH din Attendance mein Work From Home mark ho jate hain (cancel karne se undo). Overtime Summary report, HR Requests Settings aur test suite shamil hai.
+- **Hum isay kaise istemal kar sakte hain:** standard HRMS implementation checklist mein add karein — staging par install karein, aik overtime aur aik WFH request manager-approval flow se guzarein, aur HRMS package ki price mein bundle karein; v16 compatibility pehle dev bench par check karein, ye v15 ke liye likha hai.
+- **GitHub:** https://github.com/AbdulrahmanAloqayli-nss/hr_requests — `bench get-app https://github.com/AbdulrahmanAloqayli-nss/hr_requests` phir `bench --site your-site install-app hr_requests` (MIT; bilkul naya, 0 stars — site par HRMS chahiye; Frappe/ERPNext/HRMS v15 ke liye likha hai; pehle dev bench par test karein)
 ---

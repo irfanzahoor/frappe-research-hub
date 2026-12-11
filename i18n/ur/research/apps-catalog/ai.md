@@ -1,6 +1,6 @@
 # AI Tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 21 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 22 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -108,4 +108,8 @@
 - **Hum isay kaise istemal kar sakte hain:** un clients ke liye pitch jo ERP data AI ko bhejne se inkar karte hain — tickets aur contracts Desk mein analyse karein, kuch bhi store kiye baghair; pehle offline screener chalakar kisi bhi site ka free security check lein.
 - **GitHub:** https://github.com/nodecode-ai/frappe_nodecode — `bench get-app https://github.com/nodecode-ai/frappe_nodecode` phir `bench --site your-site install-app frappe_nodecode` (MIT; bilkul naya hai, 0 stars — pehle dev bench par test karein; Nodecode API key chahiye, pricing nahi batayi gayi)
 
+### ERPilot — ERPNext ke liye free AI copilot: sawal poochhein, anomalies flag karein, docs draft karein
+- **What/why:** ERPNext ke liye free, self-hostable AI copilot — aik standalone Python tool (bench app nahi) jo REST API se connect hota hai. Seedha zaban mein sawal poochhein ("kya overdue hai?", "kaun se SKUs low hain?") aur apne data se computed asal jawab lein; anomalies scan karta hai (overdue receivables, low stock, thin/negative margins, duplicate invoices) severity ke saath; payment-reminder emails aur reorder lists draft karta hai; plain-text order email ko structured Sales Order proposal mein badal deta hai. Default read-only hai — writes ke liye explicit opt-in aur confirmation chahiye, aur v1 mein write path sirf aik stub hai. Mock mode mein zero API keys se chalta hai; optional Claude routing.
+- **Hum isay kaise istemal kar sakte hain:** `python3 -m erpilot demo` chalayein (na keys, na install) aur anomaly-scan output ko agle client call ke demo script ke tor par rakhein — "AI jo aap ke duplicate invoices, below-cost SKUs aur 90-din overdue receivables dhoondta hai, read-only, aap ka data aap ke server se bahar nahi jata"; kisi asal client site se read-only connect karke yehi scan paid diagnostic ban jata hai.
+- **GitHub:** https://github.com/DM-WebSoft-LLP/erpilot — bench app nahi; `git clone https://github.com/DM-WebSoft-LLP/erpilot && cd erpilot && python3 -m erpilot demo` (MIT; bilkul naya, 0 stars — asal site connect karne ke liye ERPNEXT_URL, ERPNEXT_API_KEY, ERPNEXT_API_SECRET set karein; pehle dev site par test karein)
 ---

@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 21 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 22 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -108,4 +108,8 @@
 - **How we can use it:** the pitch for clients who refuse to send ERP data to an AI — analyse tickets and contracts in Desk with nothing stored; run the offline screener first, it is a free security check on any site.
 - **GitHub:** https://github.com/nodecode-ai/frappe_nodecode — `bench get-app https://github.com/nodecode-ai/frappe_nodecode` then `bench --site your-site install-app frappe_nodecode` (MIT; brand-new, 0 stars — test on a dev bench first; needs a Nodecode API key, pricing not stated)
 
+### ERPilot — free AI copilot for ERPNext: ask questions, flag anomalies, draft docs
+- **What/why:** a free, self-hostable AI copilot for ERPNext — a standalone Python tool (not a bench app) that connects over the REST API. Ask plain-language questions ("what's overdue?", "which SKUs are running low?") and get real answers computed from your data; scans for anomalies (overdue receivables, low stock, thin/negative margins, duplicate invoices) with severity; drafts payment-reminder emails and reorder lists; turns a plain-text order email into a structured Sales Order proposal. Read-only by default — writes need explicit opt-in plus confirmation, and the write path is only a stub in v1. Runs with zero API keys in mock mode; optional Claude routing.
+- **How we can use it:** run `python3 -m erpilot demo` (no keys, no install) and keep the anomaly-scan output as the demo script for the next client call — "AI that finds your duplicate invoices, below-cost SKUs and 90-day overdue receivables, read-only, your data never leaves your server"; connect it read-only to a real client site and the scan becomes a paid diagnostic.
+- **GitHub:** https://github.com/DM-WebSoft-LLP/erpilot — not a bench app; `git clone https://github.com/DM-WebSoft-LLP/erpilot && cd erpilot && python3 -m erpilot demo` (MIT; brand-new, 0 stars — set ERPNEXT_URL, ERPNEXT_API_KEY, ERPNEXT_API_SECRET to connect a real site; test on a dev site first)
 ---

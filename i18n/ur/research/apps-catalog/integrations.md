@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 25 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 26 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -128,4 +128,8 @@
 - **Hum isay kaise istemal kar sakte hain:** staging bench par LiveKit server ke saath test karein aur aik asal internal meeting is ke zariye chalayein — agar flow theek chale to clients ko Helpdesk ticket ya training session par "join meeting" link offer karein, meeting record usi customer ya project ke saath.
 - **GitHub:** https://github.com/Virus-0000/meetflow-backend — `bench get-app https://github.com/Virus-0000/meetflow-backend --branch main` phir `bench --site your-site install-app meetflow` (MIT; bilkul naya, 0 stars, 1 commit — LiveKit server chahiye, self-hosted ya LiveKit Cloud; ghanton purana — pehle dev bench par test karein)
 
+### Telegram Approvals & Alerts — Telegram se POs, leave aur expenses approve karein
+- **What/why:** aik Frappe/ERPNext app jo ERPNext (Purchase Orders, Sales Invoices, Payment Entries) aur HRMS (Leave Applications, Expense Claims) ko Telegram Bot API se jorta hai. Approvers ko Telegram message milta hai inline Approve / Reject buttons ke saath — faisla audit comment ke saath ERPNext mein wapas aa jata hai. Scheduled daily business summary (20:00) aur overdue Sales Invoice reminders (09:00) bhi bhejta hai, role/permission checks aur Telegram User Mapping enforce karta hai, duplicate clicks aur replayed callbacks block karta hai, aur secrets masked ke saath full audit trail rakhta hai. Mock Telegram API Mode se real bot token ke baghair sab kuch test kiya ja sakta hai.
+- **Hum isay kaise istemal kar sakte hain:** dev bench par Mock Mode mein install karein, Telegram par aik PO approval aur aik Leave approval chalakar dekhein, aur manager ke phone se approve karte hue 60-second screen video record karein — ye video har us client ke liye pitch hai jin ki approvals inbox mein atki rehti hain; quote karne se pehle author se licence confirm karein.
+- **GitHub:** https://github.com/AJFRISNA1219/telegram_approvals_alerts — `bench get-app https://github.com/AJFRISNA1219/telegram_approvals_alerts` phir `bench --site your-site install-app telegram_approvals_alerts` (koi licence declare nahi hai — client work se pehle author se confirm karein; bilkul naya, 0 stars — README Docker-first hai, ERPNext v15 + HRMS; pehle dev bench par Mock Mode mein test karein)
 ---

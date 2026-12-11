@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 25 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 26 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -128,4 +128,8 @@
 - **How we can use it:** test it on a staging bench with a LiveKit server and run one real internal meeting through it — if the flow holds up, offer clients a "join meeting" link on a Helpdesk ticket or training session, with the meeting record next to the customer or project it belongs to.
 - **GitHub:** https://github.com/Virus-0000/meetflow-backend — `bench get-app https://github.com/Virus-0000/meetflow-backend --branch main` then `bench --site your-site install-app meetflow` (MIT; brand-new, 0 stars, 1 commit — needs a LiveKit server, self-hosted or LiveKit Cloud; hours old — test on a dev bench first)
 
+### Telegram Approvals & Alerts — approve POs, leave and expenses from Telegram
+- **What/why:** a Frappe/ERPNext app bridging ERPNext (Purchase Orders, Sales Invoices, Payment Entries) and HRMS (Leave Applications, Expense Claims) with the Telegram Bot API. Approvers get a Telegram message with inline Approve / Reject buttons — the decision lands back in ERPNext with an audit comment. Also sends a scheduled daily business summary (20:00) and overdue Sales Invoice reminders (09:00), enforces role/permission checks plus Telegram User Mapping, blocks duplicate clicks and replayed callbacks, and keeps a full audit trail with secrets masked. A Mock Telegram API Mode tests everything without a real bot token.
+- **How we can use it:** install on a dev bench in Mock Mode, run one PO approval and one Leave approval over Telegram, and record a 60-second screen video of the manager approving from their phone — that video is the pitch for every client whose approvals stall in inboxes; confirm the licence with the author before quoting it.
+- **GitHub:** https://github.com/AJFRISNA1219/telegram_approvals_alerts — `bench get-app https://github.com/AJFRISNA1219/telegram_approvals_alerts` then `bench --site your-site install-app telegram_approvals_alerts` (no licence declared — confirm with the author before client work; brand-new, 0 stars — README is Docker-first, ERPNext v15 + HRMS; test on a dev bench in Mock Mode first)
 ---

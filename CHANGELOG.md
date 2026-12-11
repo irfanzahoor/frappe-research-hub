@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: erpilot + telegram_approvals_alerts + hr_requests (141 → 144)** — a free AI copilot for ERPNext (MIT; standalone Python tool, not a bench app — read-only by default, mock mode needs zero keys) to AI tools (21 → 22); Telegram approvals and alerts for POs, leave and expense claims with inline Approve/Reject buttons, daily summary and overdue-invoice reminders (no licence declared — confirm with the author before client work; Docker-first README, ERPNext v15 + HRMS; test in Mock Mode first) to Integrations (25 → 26); and overtime + work-from-home requests for HRMS with manager/HR approval, escalation and Attendance marking (MIT; written for v15 — check v16 on a dev bench first) to HR (5 → 6).
+
 - **Apps catalog: procuranest + meetflow (139 → 141), new Procurement category** — a supplier portal with sealed bidding on RFQs for ERPNext v16 (no licence declared — confirm with the author before client work; brand-new, 0 stars — test on a dev bench first) as the new Procurement category; and real-time video conferencing inside Frappe powered by LiveKit (MIT; needs a LiveKit server; brand-new, 0 stars — test on a dev bench first) to Integrations (24 → 25).
 
 - **Apps catalog: package_desk (133 → 134)** — a Frappe 15 app for the security-guard package desk — receive packages, search for them, collect with a native signature and photo, and notify residents over WhatsApp via WAHA (MIT; brand-new, 0 stars — test on a dev bench first; installs from the `develop` branch; phone numbers normalise to the Malaysian form, adapt to Pakistan `92` first; needs a WAHA WhatsApp gateway) to Productivity (13 → 14).
