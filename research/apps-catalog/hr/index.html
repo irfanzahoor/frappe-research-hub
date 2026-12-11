@@ -2913,6 +2913,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#hr-requests-overtime-and-work-from-home-requests-for-hrms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HR Requests — overtime and work-from-home requests for HRMS
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3499,6 +3510,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#hr-requests-overtime-and-work-from-home-requests-for-hrms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HR Requests — overtime and work-from-home requests for HRMS
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3534,7 +3556,7 @@
 
 <h1 id="hr-frappe-erpnext-apps">HR — Frappe / ERPNext Apps<a class="headerlink" href="#hr-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 5 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 6 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <p><strong>Baseline:</strong> <strong>Frappe HR / HRMS</strong> (official) — https://github.com/frappe/hrms, <code>bench get-app hrms</code> — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. <strong>How we can use it:</strong> sell HRMS as a standalone add-on to clients running ERPNext without HR; the ESS PWA at <code>/hrms</code> is a mobile attendance pitch for factories with shift workers.</p>
 <h3 id="discipline-hr-attendance-discipline-automated-payroll-penalties">Discipline HR — attendance discipline &amp; automated payroll penalties<a class="headerlink" href="#discipline-hr-attendance-discipline-automated-payroll-penalties" title="Permanent link">&para;</a></h3>
@@ -3566,6 +3588,12 @@
 <li><strong>What/why:</strong> a small Python CLI tool that imports a ZKTeco fingerprint terminal's USB export (<code>attlog.dat</code>) into ERPNext / Frappe HR Attendance — one Attendance record per person per day with net hours, and a flag explaining each day (double taps merged, break found from the times, missing punches handled). Dry run by default, only writes draft records, never touches submitted ones; re-runnable against rolling exports. No dependencies — pure Python 3.11+ standard library.</li>
 <li><strong>How we can use it:</strong> the quick billable fix for any client whose HR attendance is still a spreadsheet — export, dry run, review the flags, submit; answer the forum's ZKTeco threads with it (free lead generation in front of people with the exact problem). Keep it in the NexTash toolbox.</li>
 <li><strong>GitHub:</strong> https://github.com/TDC-HussainAJ/zk-attendance-erpnext — not a bench app; <code>pip install git+https://github.com/TDC-HussainAJ/zk-attendance-erpnext</code> (MIT; brand-new, 0 stars — tested with ZKTeco firmware that writes the documented <code>attlog.dat</code> layout; dry-run first on a dev site)</li>
+</ul>
+<h3 id="hr-requests-overtime-and-work-from-home-requests-for-hrms">HR Requests — overtime and work-from-home requests for HRMS<a class="headerlink" href="#hr-requests-overtime-and-work-from-home-requests-for-hrms" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> a Frappe app for Overtime Requests and Work From Home Requests in ERPNext / HRMS v15. Both follow the same flow: Draft → Pending Manager (approver from the employee's Reports To) → Approved/Rejected, escalating to Pending HR after a configurable number of days; nobody can approve their own request; after sending, only HR can change what the manager is approving. Overtime hours computed from From/To times (overnight handled), Day Type from the Holiday List, overtime must fall outside the shift. On approval, WFH days are marked Work From Home in Attendance (cancelling undoes it). Ships an Overtime Summary report, HR Requests Settings, and a test suite.</li>
+<li><strong>How we can use it:</strong> add it to the standard HRMS implementation checklist — install on staging, run one overtime and one WFH request through the manager-approval flow, and bundle it into the HRMS package price; check v16 compatibility on a dev bench first, it is written for v15.</li>
+<li><strong>GitHub:</strong> https://github.com/AbdulrahmanAloqayli-nss/hr_requests — <code>bench get-app https://github.com/AbdulrahmanAloqayli-nss/hr_requests</code> then <code>bench --site your-site install-app hr_requests</code> (MIT; brand-new, 0 stars — needs HRMS on the site; written for Frappe/ERPNext/HRMS v15; test on a dev bench first)</li>
 </ul>
 <hr />
 

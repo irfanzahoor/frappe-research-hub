@@ -3329,6 +3329,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#telegram-approvals-alerts-approve-pos-leave-and-expenses-from-telegram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Telegram Approvals &amp; Alerts — approve POs, leave and expenses from Telegram
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3939,6 +3950,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#telegram-approvals-alerts-approve-pos-leave-and-expenses-from-telegram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Telegram Approvals &amp; Alerts — approve POs, leave and expenses from Telegram
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3974,7 +3996,7 @@
 
 <h1 id="integrations-frappe-erpnext-apps">Integrations — Frappe / ERPNext Apps<a class="headerlink" href="#integrations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 25 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 26 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps">Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)<a class="headerlink" href="#frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps" title="Permanent link">&para;</a></h3>
 <ul>
@@ -4125,6 +4147,12 @@
 <li><strong>What/why:</strong> a Frappe app that adds real-time video conferencing to a site, using LiveKit as the media server — Meeting and Admission DocTypes with admission control for who may join, plus an API layer; standard <code>bench get-app</code> install.</li>
 <li><strong>How we can use it:</strong> test it on a staging bench with a LiveKit server and run one real internal meeting through it — if the flow holds up, offer clients a "join meeting" link on a Helpdesk ticket or training session, with the meeting record next to the customer or project it belongs to.</li>
 <li><strong>GitHub:</strong> https://github.com/Virus-0000/meetflow-backend — <code>bench get-app https://github.com/Virus-0000/meetflow-backend --branch main</code> then <code>bench --site your-site install-app meetflow</code> (MIT; brand-new, 0 stars, 1 commit — needs a LiveKit server, self-hosted or LiveKit Cloud; hours old — test on a dev bench first)</li>
+</ul>
+<h3 id="telegram-approvals-alerts-approve-pos-leave-and-expenses-from-telegram">Telegram Approvals &amp; Alerts — approve POs, leave and expenses from Telegram<a class="headerlink" href="#telegram-approvals-alerts-approve-pos-leave-and-expenses-from-telegram" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> a Frappe/ERPNext app bridging ERPNext (Purchase Orders, Sales Invoices, Payment Entries) and HRMS (Leave Applications, Expense Claims) with the Telegram Bot API. Approvers get a Telegram message with inline Approve / Reject buttons — the decision lands back in ERPNext with an audit comment. Also sends a scheduled daily business summary (20:00) and overdue Sales Invoice reminders (09:00), enforces role/permission checks plus Telegram User Mapping, blocks duplicate clicks and replayed callbacks, and keeps a full audit trail with secrets masked. A Mock Telegram API Mode tests everything without a real bot token.</li>
+<li><strong>How we can use it:</strong> install on a dev bench in Mock Mode, run one PO approval and one Leave approval over Telegram, and record a 60-second screen video of the manager approving from their phone — that video is the pitch for every client whose approvals stall in inboxes; confirm the licence with the author before quoting it.</li>
+<li><strong>GitHub:</strong> https://github.com/AJFRISNA1219/telegram_approvals_alerts — <code>bench get-app https://github.com/AJFRISNA1219/telegram_approvals_alerts</code> then <code>bench --site your-site install-app telegram_approvals_alerts</code> (no licence declared — confirm with the author before client work; brand-new, 0 stars — README is Docker-first, ERPNext v15 + HRMS; test on a dev bench in Mock Mode first)</li>
 </ul>
 <hr />
 

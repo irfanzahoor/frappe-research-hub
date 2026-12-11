@@ -2977,6 +2977,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#erpilot-free-ai-copilot-for-erpnext-ask-questions-flag-anomalies-draft-docs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ERPilot — free AI copilot for ERPNext: ask questions, flag anomalies, draft docs
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3851,6 +3862,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#erpilot-free-ai-copilot-for-erpnext-ask-questions-flag-anomalies-draft-docs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ERPilot — free AI copilot for ERPNext: ask questions, flag anomalies, draft docs
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3886,7 +3908,7 @@
 
 <h1 id="ai-tools-frappe-erpnext-apps">AI tools — Frappe / ERPNext Apps<a class="headerlink" href="#ai-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 21 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 22 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="erpsmith-ai-dev-copilot-for-erpnext-mcp">ERPSmith — AI dev copilot for ERPNext (MCP)<a class="headerlink" href="#erpsmith-ai-dev-copilot-for-erpnext-mcp" title="Permanent link">&para;</a></h3>
 <ul>
@@ -4013,6 +4035,12 @@
 <li><strong>What/why:</strong> an AI workbench for Frappe v15/v16 (Nodecode Cyber v1 + Decide v1) with memory-only zero data retention — ERP records, tickets and audits are never logged, stored or trained on. Prompt templates scoped to DocTypes, a Workbench Desk page for analysis, drafting, translation and security review, plus an offline deterministic screener for secrets, XSS and SSRF, and automatic redaction of sensitive fields before data leaves the site.</li>
 <li><strong>How we can use it:</strong> the pitch for clients who refuse to send ERP data to an AI — analyse tickets and contracts in Desk with nothing stored; run the offline screener first, it is a free security check on any site.</li>
 <li><strong>GitHub:</strong> https://github.com/nodecode-ai/frappe_nodecode — <code>bench get-app https://github.com/nodecode-ai/frappe_nodecode</code> then <code>bench --site your-site install-app frappe_nodecode</code> (MIT; brand-new, 0 stars — test on a dev bench first; needs a Nodecode API key, pricing not stated)</li>
+</ul>
+<h3 id="erpilot-free-ai-copilot-for-erpnext-ask-questions-flag-anomalies-draft-docs">ERPilot — free AI copilot for ERPNext: ask questions, flag anomalies, draft docs<a class="headerlink" href="#erpilot-free-ai-copilot-for-erpnext-ask-questions-flag-anomalies-draft-docs" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> a free, self-hostable AI copilot for ERPNext — a standalone Python tool (not a bench app) that connects over the REST API. Ask plain-language questions ("what's overdue?", "which SKUs are running low?") and get real answers computed from your data; scans for anomalies (overdue receivables, low stock, thin/negative margins, duplicate invoices) with severity; drafts payment-reminder emails and reorder lists; turns a plain-text order email into a structured Sales Order proposal. Read-only by default — writes need explicit opt-in plus confirmation, and the write path is only a stub in v1. Runs with zero API keys in mock mode; optional Claude routing.</li>
+<li><strong>How we can use it:</strong> run <code>python3 -m erpilot demo</code> (no keys, no install) and keep the anomaly-scan output as the demo script for the next client call — "AI that finds your duplicate invoices, below-cost SKUs and 90-day overdue receivables, read-only, your data never leaves your server"; connect it read-only to a real client site and the scan becomes a paid diagnostic.</li>
+<li><strong>GitHub:</strong> https://github.com/DM-WebSoft-LLP/erpilot — not a bench app; <code>git clone https://github.com/DM-WebSoft-LLP/erpilot &amp;&amp; cd erpilot &amp;&amp; python3 -m erpilot demo</code> (MIT; brand-new, 0 stars — set ERPNEXT_URL, ERPNEXT_API_KEY, ERPNEXT_API_SECRET to connect a real site; test on a dev site first)</li>
 </ul>
 <hr />
 
