@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: procuranest + meetflow (139 → 141), new Procurement category** — a supplier portal with sealed bidding on RFQs for ERPNext v16 (no licence declared — confirm with the author before client work; brand-new, 0 stars — test on a dev bench first) as the new Procurement category; and real-time video conferencing inside Frappe powered by LiveKit (MIT; needs a LiveKit server; brand-new, 0 stars — test on a dev bench first) to Integrations (24 → 25).
+
 - **Apps catalog: package_desk (133 → 134)** — a Frappe 15 app for the security-guard package desk — receive packages, search for them, collect with a native signature and photo, and notify residents over WhatsApp via WAHA (MIT; brand-new, 0 stars — test on a dev bench first; installs from the `develop` branch; phone numbers normalise to the Malaysian form, adapt to Pakistan `92` first; needs a WAHA WhatsApp gateway) to Productivity (13 → 14).
 
 - **Apps catalog: ai_quantumberg + frappe_nodecode + frappe_api_contract + raven_chat + pibigmao (134 → 139)** — a permission-aware AI chat agent in Desk with your own LLM key (MIT; Frappe v16 only — test on a dev bench first) and a zero-data-retention AI workbench with offline security screening (MIT; needs a Nodecode API key) to AI tools (19 → 21); an OpenAPI 3 + TypeScript generator for Frappe APIs (GPL-3.0; installs from the `develop` branch) to Developer tools (13 → 14); a floating Raven chat drawer for any Desk page (MIT; needs Raven) to Productivity (14 → 15); and a maintenance-management (GMAO) app for HVAC with AI and IoT (MIT; README is two lines, much of the repo in Spanish — inspect doctypes on a dev bench first) to Manufacturing (8 → 9).

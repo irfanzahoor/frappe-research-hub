@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 24 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 25 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -122,5 +122,10 @@
 - **What/why:** aik guided setup page (`/app/bots4me-connect`) jo System Manager ko batata hai ke apni ERPNext site ko BOTS4.me se kaise jorein — BOTS4.me TreeLab OÜ (Estonia) ki external service hai. Teen steps: sahi roles wala integration user banayein (Sales/Purchase Master Manager samet, warna ERPNext API se prices chhupa leta hai), API key aur secret generate karein, aur BOTS4.me mein enter karein. App khud mein koi business logic nahi hai aur koi network call nahi karta; asal services BOTS4.me ke servers par chalti hain: Mail2ERP (email se aane wale customer orders aur RFQs — PDF, Excel, scanned images, kisi bhi language mein — ERPNext mein aa jate hain) aur AutoCASH (overdue invoices dhoond kar payment reminders bhejta hai).
 - **Hum isay kaise istemal kar sakte hain:** trading/distribution clients ko "email se orders, seedha ERPNext mein" offer karein — page install karein, meeting mein teen steps chalayein, aik asal emailed order feed karein aur Sales Order bante hue dikhayein; jin clients ki receivables haath se chase hoti hain, un ke liye AutoCASH ka wohi demo karein. Quote karne se pehle BOTS4.me ki pricing check karein.
 - **GitHub:** https://github.com/support-bots4me/bots4me_connect — `bench get-app https://github.com/support-bots4me/bots4me_connect` (MIT; bilkul naya, 0 stars, 4 commits — app sirf setup page hai; Mail2ERP aur AutoCASH BOTS4.me ke servers par chalte hain aur BOTS4.me account chahiye, pricing nahi batayi gayi; Frappe Cloud Marketplace par bhi hai; ERPNext v15/v16 chahiye; pehle dev bench par test karein)
+
+### MeetFlow — LiveKit se Frappe ke andar real-time video conferencing
+- **What/why:** aik Frappe app jo site mein real-time video conferencing add karti hai, LiveKit ko media server ke tor par istemal kar ke — Meeting aur Admission DocTypes jin mein admission control hai ke kaun join kar sakta hai, plus aik API layer; standard `bench get-app` install.
+- **Hum isay kaise istemal kar sakte hain:** staging bench par LiveKit server ke saath test karein aur aik asal internal meeting is ke zariye chalayein — agar flow theek chale to clients ko Helpdesk ticket ya training session par "join meeting" link offer karein, meeting record usi customer ya project ke saath.
+- **GitHub:** https://github.com/Virus-0000/meetflow-backend — `bench get-app https://github.com/Virus-0000/meetflow-backend --branch main` phir `bench --site your-site install-app meetflow` (MIT; bilkul naya, 0 stars, 1 commit — LiveKit server chahiye, self-hosted ya LiveKit Cloud; ghanton purana — pehle dev bench par test karein)
 
 ---
