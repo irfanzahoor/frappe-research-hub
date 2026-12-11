@@ -2883,6 +2883,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../procurement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Procurement
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../real-estate/" class="md-nav__link">
         
   
@@ -3284,6 +3312,17 @@
     <span class="md-ellipsis">
       
         BOTS4.me Connect — ERPNext ko BOTS4.me se jorne wala guided setup page (email orders + payment reminders)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#meetflow-livekit-se-frappe-ke-andar-real-time-video-conferencing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MeetFlow — LiveKit se Frappe ke andar real-time video conferencing
       
     </span>
   </a>
@@ -3889,6 +3928,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#meetflow-livekit-se-frappe-ke-andar-real-time-video-conferencing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MeetFlow — LiveKit se Frappe ke andar real-time video conferencing
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3924,7 +3974,7 @@
 
 <h1 id="integrations-frappe-erpnext-apps">Integrations — Frappe / ERPNext Apps<a class="headerlink" href="#integrations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 24 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 25 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps">Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)<a class="headerlink" href="#frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps" title="Permanent link">&para;</a></h3>
 <ul>
@@ -4069,6 +4119,12 @@
 <li><strong>What/why:</strong> aik guided setup page (<code>/app/bots4me-connect</code>) jo System Manager ko batata hai ke apni ERPNext site ko BOTS4.me se kaise jorein — BOTS4.me TreeLab OÜ (Estonia) ki external service hai. Teen steps: sahi roles wala integration user banayein (Sales/Purchase Master Manager samet, warna ERPNext API se prices chhupa leta hai), API key aur secret generate karein, aur BOTS4.me mein enter karein. App khud mein koi business logic nahi hai aur koi network call nahi karta; asal services BOTS4.me ke servers par chalti hain: Mail2ERP (email se aane wale customer orders aur RFQs — PDF, Excel, scanned images, kisi bhi language mein — ERPNext mein aa jate hain) aur AutoCASH (overdue invoices dhoond kar payment reminders bhejta hai).</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> trading/distribution clients ko "email se orders, seedha ERPNext mein" offer karein — page install karein, meeting mein teen steps chalayein, aik asal emailed order feed karein aur Sales Order bante hue dikhayein; jin clients ki receivables haath se chase hoti hain, un ke liye AutoCASH ka wohi demo karein. Quote karne se pehle BOTS4.me ki pricing check karein.</li>
 <li><strong>GitHub:</strong> https://github.com/support-bots4me/bots4me_connect — <code>bench get-app https://github.com/support-bots4me/bots4me_connect</code> (MIT; bilkul naya, 0 stars, 4 commits — app sirf setup page hai; Mail2ERP aur AutoCASH BOTS4.me ke servers par chalte hain aur BOTS4.me account chahiye, pricing nahi batayi gayi; Frappe Cloud Marketplace par bhi hai; ERPNext v15/v16 chahiye; pehle dev bench par test karein)</li>
+</ul>
+<h3 id="meetflow-livekit-se-frappe-ke-andar-real-time-video-conferencing">MeetFlow — LiveKit se Frappe ke andar real-time video conferencing<a class="headerlink" href="#meetflow-livekit-se-frappe-ke-andar-real-time-video-conferencing" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> aik Frappe app jo site mein real-time video conferencing add karti hai, LiveKit ko media server ke tor par istemal kar ke — Meeting aur Admission DocTypes jin mein admission control hai ke kaun join kar sakta hai, plus aik API layer; standard <code>bench get-app</code> install.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> staging bench par LiveKit server ke saath test karein aur aik asal internal meeting is ke zariye chalayein — agar flow theek chale to clients ko Helpdesk ticket ya training session par "join meeting" link offer karein, meeting record usi customer ya project ke saath.</li>
+<li><strong>GitHub:</strong> https://github.com/Virus-0000/meetflow-backend — <code>bench get-app https://github.com/Virus-0000/meetflow-backend --branch main</code> phir <code>bench --site your-site install-app meetflow</code> (MIT; bilkul naya, 0 stars, 1 commit — LiveKit server chahiye, self-hosted ya LiveKit Cloud; ghanton purana — pehle dev bench par test karein)</li>
 </ul>
 <hr />
 

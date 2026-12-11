@@ -2883,6 +2883,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../procurement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Procurement
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../real-estate/" class="md-nav__link">
         
   
@@ -3284,6 +3312,17 @@
     <span class="md-ellipsis">
       
         BOTS4.me Connect — guided setup page connecting ERPNext to BOTS4.me (email orders + payment reminders)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#meetflow-real-time-video-conferencing-inside-frappe-powered-by-livekit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MeetFlow — real-time video conferencing inside Frappe, powered by LiveKit
       
     </span>
   </a>
@@ -3889,6 +3928,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#meetflow-real-time-video-conferencing-inside-frappe-powered-by-livekit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MeetFlow — real-time video conferencing inside Frappe, powered by LiveKit
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3924,7 +3974,7 @@
 
 <h1 id="integrations-frappe-erpnext-apps">Integrations — Frappe / ERPNext Apps<a class="headerlink" href="#integrations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 24 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 25 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps">Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)<a class="headerlink" href="#frappe-whatsapp-suite-whatsapp-business-api-chat-ui-chatbot-3-apps" title="Permanent link">&para;</a></h3>
 <ul>
@@ -4069,6 +4119,12 @@
 <li><strong>What/why:</strong> a guided setup page (<code>/app/bots4me-connect</code>) that walks a System Manager through connecting their ERPNext site to BOTS4.me, an external service by TreeLab OÜ (Estonia) — create the integration user with the right roles (including Sales/Purchase Master Manager, or ERPNext hides prices from the API), generate the API key and secret, enter them in BOTS4.me. The app itself has no business logic and makes no network calls; the real services run on BOTS4.me's servers: Mail2ERP (customer orders and RFQs arriving by email — PDF, Excel, scanned images, any language — go into ERPNext) and AutoCASH (finds overdue invoices and sends payment reminders).</li>
 <li><strong>How we can use it:</strong> offer trading/distribution clients "orders from email, straight into ERPNext" — install the page, walk the three steps in the meeting, feed it a real emailed order and show the Sales Order appearing; do the same for AutoCASH with any client whose receivables are chased by hand. Check BOTS4.me pricing before quoting.</li>
 <li><strong>GitHub:</strong> https://github.com/support-bots4me/bots4me_connect — <code>bench get-app https://github.com/support-bots4me/bots4me_connect</code> (MIT; brand-new, 0 stars, 4 commits — the app is only a setup page; Mail2ERP and AutoCASH run on BOTS4.me's servers and need a BOTS4.me account, pricing not stated; also on the Frappe Cloud Marketplace; requires ERPNext v15/v16; test on a dev bench first)</li>
+</ul>
+<h3 id="meetflow-real-time-video-conferencing-inside-frappe-powered-by-livekit">MeetFlow — real-time video conferencing inside Frappe, powered by LiveKit<a class="headerlink" href="#meetflow-real-time-video-conferencing-inside-frappe-powered-by-livekit" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> a Frappe app that adds real-time video conferencing to a site, using LiveKit as the media server — Meeting and Admission DocTypes with admission control for who may join, plus an API layer; standard <code>bench get-app</code> install.</li>
+<li><strong>How we can use it:</strong> test it on a staging bench with a LiveKit server and run one real internal meeting through it — if the flow holds up, offer clients a "join meeting" link on a Helpdesk ticket or training session, with the meeting record next to the customer or project it belongs to.</li>
+<li><strong>GitHub:</strong> https://github.com/Virus-0000/meetflow-backend — <code>bench get-app https://github.com/Virus-0000/meetflow-backend --branch main</code> then <code>bench --site your-site install-app meetflow</code> (MIT; brand-new, 0 stars, 1 commit — needs a LiveKit server, self-hosted or LiveKit Cloud; hours old — test on a dev bench first)</li>
 </ul>
 <hr />
 
