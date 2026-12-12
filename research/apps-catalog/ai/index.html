@@ -2988,6 +2988,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-agent-guard-scope-log-and-approve-what-ai-agents-do-in-erpnext" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Agent Guard — scope, log and approve what AI agents do in ERPNext
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3873,6 +3884,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-agent-guard-scope-log-and-approve-what-ai-agents-do-in-erpnext" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Agent Guard — scope, log and approve what AI agents do in ERPNext
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3908,7 +3930,7 @@
 
 <h1 id="ai-tools-frappe-erpnext-apps">AI tools — Frappe / ERPNext Apps<a class="headerlink" href="#ai-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 22 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 23 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="erpsmith-ai-dev-copilot-for-erpnext-mcp">ERPSmith — AI dev copilot for ERPNext (MCP)<a class="headerlink" href="#erpsmith-ai-dev-copilot-for-erpnext-mcp" title="Permanent link">&para;</a></h3>
 <ul>
@@ -4043,6 +4065,12 @@
 <li><strong>GitHub:</strong> https://github.com/DM-WebSoft-LLP/erpilot — not a bench app; <code>git clone https://github.com/DM-WebSoft-LLP/erpilot &amp;&amp; cd erpilot &amp;&amp; python3 -m erpilot demo</code> (MIT; brand-new, 0 stars — set ERPNEXT_URL, ERPNEXT_API_KEY, ERPNEXT_API_SECRET to connect a real site; test on a dev site first)</li>
 </ul>
 <hr />
+<h3 id="frappe-agent-guard-scope-log-and-approve-what-ai-agents-do-in-erpnext">Frappe Agent Guard — scope, log and approve what AI agents do in ERPNext<a class="headerlink" href="#frappe-agent-guard-scope-log-and-approve-what-ai-agents-do-in-erpnext" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> a governance layer over Frappe v16's built-in MCP server — register an Agent Profile for the user an AI agent signs in as, set per-DocType policy (read/create/write/submit/cancel/delete = Allow / Require Approval / Deny), run Monitor mode first (log everything, block nothing) then Enforce; immutable Agent Action Log with field diffs, Require-Approval actions stopped for a Desk reviewer. No MCP patching, provider-agnostic, no AI key needed.</li>
+<li><strong>How we can use it:</strong> the guardrail that makes AI-agent demos sellable — approvals on Payment Entry / Sales Invoice submit answer the client's "what stops it submitting a wrong payment?" objection; bundle with Q Agent / ERPilot-style demos as a controlled, auditable package.</li>
+<li><strong>GitHub:</strong> https://github.com/0xsarfo/frappe-agent-guard — <code>bench get-app https://github.com/0xsarfo/frappe-agent-guard</code> (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first)</li>
+</ul>
 
 
 
