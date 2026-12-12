@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: frappe_agent_guard (144 → 145)** — a governance layer over Frappe v16's built-in MCP server: Agent Profile per agent user, per-DocType Allow / Require Approval / Deny policy, Monitor then Enforce modes, immutable Agent Action Log (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first) to AI tools (22 → 23).
+
 - **Apps catalog: erpilot + telegram_approvals_alerts + hr_requests (141 → 144)** — a free AI copilot for ERPNext (MIT; standalone Python tool, not a bench app — read-only by default, mock mode needs zero keys) to AI tools (21 → 22); Telegram approvals and alerts for POs, leave and expense claims with inline Approve/Reject buttons, daily summary and overdue-invoice reminders (no licence declared — confirm with the author before client work; Docker-first README, ERPNext v15 + HRMS; test in Mock Mode first) to Integrations (25 → 26); and overtime + work-from-home requests for HRMS with manager/HR approval, escalation and Attendance marking (MIT; written for v15 — check v16 on a dev bench first) to HR (5 → 6).
 
 - **Apps catalog: procuranest + meetflow (139 → 141), new Procurement category** — a supplier portal with sealed bidding on RFQs for ERPNext v16 (no licence declared — confirm with the author before client work; brand-new, 0 stars — test on a dev bench first) as the new Procurement category; and real-time video conferencing inside Frappe powered by LiveKit (MIT; needs a LiveKit server; brand-new, 0 stars — test on a dev bench first) to Integrations (24 → 25).
@@ -77,6 +79,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
   shows the new colours.
 
 ### Added
+
+- **Apps catalog: frappe_agent_guard (144 → 145)** — a governance layer over Frappe v16's built-in MCP server: Agent Profile per agent user, per-DocType Allow / Require Approval / Deny policy, Monitor then Enforce modes, immutable Agent Action Log (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first) to AI tools (22 → 23).
 
 - **Page feedback + analytics wiring** — every content page has a
   "Was this page helpful?" widget (Material's built-in feedback,
@@ -281,6 +285,8 @@ ERPNext implementation using only this hub plus the linked skills repo.
 
 ### Added
 
+- **Apps catalog: frappe_agent_guard (144 → 145)** — a governance layer over Frappe v16's built-in MCP server: Agent Profile per agent user, per-DocType Allow / Require Approval / Deny policy, Monitor then Enforce modes, immutable Agent Action Log (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first) to AI tools (22 → 23).
+
 - **Learn: Frappe Framework — Level 4 (5 lessons)**
   - `learn/framework/level-4/17-studio-flow.md` — Studio mini-app
     (hands-on) and Flow (beta, permission-aware AI in Desk).
@@ -311,6 +317,8 @@ ERPNext implementation using only this hub plus the linked skills repo.
 ## v0.2.0-beta — 2026-11-26
 
 ### Added
+
+- **Apps catalog: frappe_agent_guard (144 → 145)** — a governance layer over Frappe v16's built-in MCP server: Agent Profile per agent user, per-DocType Allow / Require Approval / Deny policy, Monitor then Enforce modes, immutable Agent Action Log (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first) to AI tools (22 → 23).
 
 - **Learn: Frappe Framework — Level 2 (6 lessons)**
   - `learn/framework/level-2/05-server-scripts-events.md` — controller
@@ -380,6 +388,8 @@ First real content. The beginner path is no longer an outline — it has
 lessons you can actually follow.
 
 ### Added
+
+- **Apps catalog: frappe_agent_guard (144 → 145)** — a governance layer over Frappe v16's built-in MCP server: Agent Profile per agent user, per-DocType Allow / Require Approval / Deny policy, Monitor then Enforce modes, immutable Agent Action Log (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first) to AI tools (22 → 23).
 
 - **Learn: Frappe Framework — Level 1 (4 lessons)**
   - `learn/framework/level-1/01-what-is-frappe.md` — Framework vs ERPNext

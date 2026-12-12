@@ -1,6 +1,6 @@
 # AI Tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 22 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 23 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -113,3 +113,8 @@
 - **Hum isay kaise istemal kar sakte hain:** `python3 -m erpilot demo` chalayein (na keys, na install) aur anomaly-scan output ko agle client call ke demo script ke tor par rakhein — "AI jo aap ke duplicate invoices, below-cost SKUs aur 90-din overdue receivables dhoondta hai, read-only, aap ka data aap ke server se bahar nahi jata"; kisi asal client site se read-only connect karke yehi scan paid diagnostic ban jata hai.
 - **GitHub:** https://github.com/DM-WebSoft-LLP/erpilot — bench app nahi; `git clone https://github.com/DM-WebSoft-LLP/erpilot && cd erpilot && python3 -m erpilot demo` (MIT; bilkul naya, 0 stars — asal site connect karne ke liye ERPNEXT_URL, ERPNEXT_API_KEY, ERPNEXT_API_SECRET set karein; pehle dev site par test karein)
 ---
+
+### Frappe Agent Guard — AI agents ERPNext mein kya karein, scope, log aur approve karein
+- **What/why:** Frappe v16 ke built-in MCP server ke upar ek governance layer — jis user se AI agent sign in karta hai us ke liye Agent Profile register karein, har DocType ke liye policy set karein (read/create/write/submit/cancel/delete = Allow / Require Approval / Deny), pehle Monitor mode chalain (sab log karein, kuch block na karein) phir Enforce; field diffs ke saath immutable Agent Action Log, Require-Approval actions Desk reviewer ke liye ruk jati hain. MCP patch nahi hota, provider-agnostic hai, AI key ki zaroorat nahi.
+- **Hum isay kaise istemal kar sakte hain:** woh guardrail jo AI-agent demos ko bechne ke qabil banata hai — Payment Entry / Sales Invoice submit par approvals client ke "ghalat payment submit hone se kya rokega?" sawal ka jawab hain; Q Agent / ERPilot jaisay demos ke saath ek controlled, auditable package ke tor par bundle karein.
+- **GitHub:** https://github.com/0xsarfo/frappe-agent-guard — `bench get-app https://github.com/0xsarfo/frappe-agent-guard` (MIT; bilkul naya 12 Dec 2026, 0 stars — pehle dev bench par Monitor mode mein test karein)

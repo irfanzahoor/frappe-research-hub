@@ -23,7 +23,7 @@ Yeh aik personal mastery path hai: developers is se hands-on guzarte hain, jab t
 | [Learn: Frappe Framework](learn/framework/README.md) | Developers — beginner se advanced tak | Bench, DocTypes, Server & Client Scripts, APIs, Reports, Permissions, Workflows |
 | [Learn: ERPNext Modules](learn/erpnext/README.md) | Implementers, consultants, business users | Accounting, Stock, Manufacturing, Selling, Buying, HR, CRM, Projects, Assets, Helpdesk |
 | [Research: 2024–2026 mein kya badla](research/history-2024-2026.md) | Sab jo catch up kar rahe hain | 18 bari tabdeeliyan, Nov 2024–Nov 2026, har aik ke saath "Hum is ko kaise use kar sakte hain" line |
-| [Research: Apps Catalog — 144 apps](research/apps-catalog.md) | Developers & implementers | 17 categories mein 144 useful apps, GitHub links, install commands & benefit lines ke saath |
+| [Research: Apps Catalog — 145 apps](research/apps-catalog.md) | Developers & implementers | 17 categories mein 145 useful apps, GitHub links, install commands & benefit lines ke saath |
 | [Guides](guides/README.md) | Teams jo asal projects kar rahi hain | Upgrade paths, go-live checklists, common mistakes |
 
 ## Yeh hub kaise organised hai
@@ -58,5 +58,5 @@ Upgrade v14 → v15 → v16, Go-live checklist, Choosing apps, Practice
 project, Troubleshooting, Case studies, Cheat sheets, Interview prep,
 Glossary).
 Research (history +
-144-app catalog) 11 Dec 2026 tak current hai aur rozana Frappe/ERPNext updates se update hota hai. 
+145-app catalog) 12 Dec 2026 tak current hai aur rozana Frappe/ERPNext updates se update hota hai. 
 [CHANGELOG.md](CHANGELOG.md) aur [ROADMAP.md](ROADMAP.md) dekhein.

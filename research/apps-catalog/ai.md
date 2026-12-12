@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 22 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 23 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -113,3 +113,8 @@
 - **How we can use it:** run `python3 -m erpilot demo` (no keys, no install) and keep the anomaly-scan output as the demo script for the next client call — "AI that finds your duplicate invoices, below-cost SKUs and 90-day overdue receivables, read-only, your data never leaves your server"; connect it read-only to a real client site and the scan becomes a paid diagnostic.
 - **GitHub:** https://github.com/DM-WebSoft-LLP/erpilot — not a bench app; `git clone https://github.com/DM-WebSoft-LLP/erpilot && cd erpilot && python3 -m erpilot demo` (MIT; brand-new, 0 stars — set ERPNEXT_URL, ERPNEXT_API_KEY, ERPNEXT_API_SECRET to connect a real site; test on a dev site first)
 ---
+
+### Frappe Agent Guard — scope, log and approve what AI agents do in ERPNext
+- **What/why:** a governance layer over Frappe v16's built-in MCP server — register an Agent Profile for the user an AI agent signs in as, set per-DocType policy (read/create/write/submit/cancel/delete = Allow / Require Approval / Deny), run Monitor mode first (log everything, block nothing) then Enforce; immutable Agent Action Log with field diffs, Require-Approval actions stopped for a Desk reviewer. No MCP patching, provider-agnostic, no AI key needed.
+- **How we can use it:** the guardrail that makes AI-agent demos sellable — approvals on Payment Entry / Sales Invoice submit answer the client's "what stops it submitting a wrong payment?" objection; bundle with Q Agent / ERPilot-style demos as a controlled, auditable package.
+- **GitHub:** https://github.com/0xsarfo/frappe-agent-guard — `bench get-app https://github.com/0xsarfo/frappe-agent-guard` (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first)

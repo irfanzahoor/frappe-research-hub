@@ -1,10 +1,10 @@
 ---
-description: "17 categories mein 144 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
+description: "17 categories mein 145 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
 ---
 
 # Frappe / ERPNext Apps Catalog
 
-> Global research se mile har waqai useful Frappe/ERPNext app, 11 December 2026 tak — rozana Frappe/ERPNext updates se current rakha jata hai, is liye nayi verified apps yahan add hoti rehti hain. Har app chhoti hai: yeh kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise use kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein; woh version kabhi promise na karein jo test nahi kiya — "not stated" wali entries propose karne se pehle README check karna zaroori hai.
+> Global research se mile har waqai useful Frappe/ERPNext app, 12 December 2026 tak — rozana Frappe/ERPNext updates se current rakha jata hai, is liye nayi verified apps yahan add hoti rehti hain. Har app chhoti hai: yeh kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise use kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein; woh version kabhi promise na karein jo test nahi kiya — "not stated" wali entries propose karne se pehle README check karna zaroori hai.
 >
 > **Pehle se [new-apps.md](https://github.com/irfanzahoor/frappe-updates/blob/main/new-apps.md) mein hain (yahan repeat nahi kiye):** frappex-client, Vendalto, RedLine, Itemflow Community, Frappe Flow, Frappe Studio, Frappe Assistant Core, Raven v3, Orchestra AI, ChangAI, Zikpro AI Invoice OCR, Invoice OCR (free, Tesseract), Frappe Email Flow, DocStudio, VunaPOS, Lumen Restaurants, Auri PMS, Jarvis, mForm, Sales AI, Zikpro UK VAT, Tabadul, Compendium, ERPNext Sri Lankan Localisation, OHADA ERPNext Localisation.
 
@@ -12,7 +12,7 @@ description: "17 categories mein 144 waqai useful Frappe aur ERPNext apps — ha
 
 ## Categories
 
-- [AI Tools](apps-catalog/ai.md) — 22 apps: AI copilots, in-Desk assistants, MCP servers, AI agents, ChatGPT file exchange, voice co-worker, AI bookkeeping, read-only AI assistant, permission-aware AI chat, zero-retention AI workbench, ERPNext ke liye free AI copilot
+- [AI Tools](apps-catalog/ai.md) — 23 apps: AI copilots, in-Desk assistants, MCP servers, AI agents, ChatGPT file exchange, voice co-worker, AI bookkeeping, read-only AI assistant, permission-aware AI chat, zero-retention AI workbench, ERPNext ke liye free AI copilot, AI agent governance
 - [POS aur Retail](apps-catalog/pos-retail.md) — 12 apps: modern aur offline-first POS, restaurant POS, card terminals, van sales, pharmacy deliveries
 - [Invoicing aur OCR](apps-catalog/invoicing-ocr.md) — 4 apps: OCR, AI invoice import aur invoice archiving
 - [Finance](apps-catalog/finance.md) — 2 apps: customer payment recovery, receivables follow-up, asset depreciation report
