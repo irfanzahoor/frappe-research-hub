@@ -3258,6 +3258,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#japan-banking-japan_banking-zengin-bank-transfers-and-deposit-reconciliation-for-erpnext" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Japan Banking (japan_banking) — Zengin bank transfers and deposit reconciliation for ERPNext
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3741,6 +3752,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#japan-banking-japan_banking-zengin-bank-transfers-and-deposit-reconciliation-for-erpnext" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Japan Banking (japan_banking) — Zengin bank transfers and deposit reconciliation for ERPNext
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3776,7 +3798,7 @@
 
 <h1 id="localisations-frappe-erpnext-apps">Localisations — Frappe / ERPNext Apps<a class="headerlink" href="#localisations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 16 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 17 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="pakistan-localisation-official-erpnext-15">Pakistan Localisation (official, ERPNext 15+)<a class="headerlink" href="#pakistan-localisation-official-erpnext-15" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3873,6 +3895,12 @@
 <li><strong>What/why:</strong> Frappe v15/v16 aur ERPNext ke liye drop-in app — 8 MENA VAT jurisdictions mein e-invoicing compliance: Saudi ZATCA Phase 1 aur 2 (TLV Base64 QR + PIH hash chain), Egypt ETA v1.0 (canonical serializer + SHA-256 hash), 2- aur 3-decimal MENA VAT (SA 15%, EG 14%, AE 5%, BH 10%, OM 5%, JO 16%, MA 20%, TN 19%), aur Arabic Tafqeet, ZATCA QR, ETA hash, exact VAT aur IBAN validation ke liye Jinja2 print-format filters. Sales Invoice aur POS Invoice submit par validate hote hain.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> Saudi clients ko fixed-price "ZATCA-ready" service offer karein — valid QR + hash chain qanooni zaroorat hai, nice-to-have nahi — aur wahi app Egypt, UAE, Bahrain, Oman, Jordan, Morocco aur Tunisia ke liye reuse karein; quote karne se pehle QR aur PIH chain ko ZATCA ke apne validator se verify karein.</li>
 <li><strong>GitHub:</strong> https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance — <code>bench get-app https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance</code> (MIT; bilkul naya, 0 stars — validation hooks + print-format helpers, koi naya DocType nahi; pehle dev bench par test karein)</li>
+</ul>
+<h3 id="japan-banking-japan_banking-zengin-bank-transfers-and-deposit-reconciliation-for-erpnext">Japan Banking (japan_banking) — Zengin bank transfers and deposit reconciliation for ERPNext<a class="headerlink" href="#japan-banking-japan_banking-zengin-bank-transfers-and-deposit-reconciliation-for-erpnext" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> ERPNext v16 ke liye Japanese banking — Zengin-format transfer files (general/salary/bonus, 120-byte Shift_JIS), payment runs jo unpaid Purchase Invoices ko supplier ke hisaab se group karke transfer data + draft Payment Entries banate hain, aur Bank Statement Import se deposit reconciliation jo payer ke kana naam + amount ko open Sales Invoices se match karti hai, sender ke kaate hue transfer fee ke saath bhi. Author ki japan_compliance app se alag hai, akeli bhi install ho sakti hai.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> sirf Japan-facing leads ke liye rakhein — agar koi Japanese company ya partner ERPNext ka poochay to implementation aur pehli transfer file ki verification paid kaam ke tor par offer karein; Pakistan/Gulf clients ke liye is ka koi use nahi.</li>
+<li><strong>GitHub:</strong> https://github.com/lifegence/japan_banking — <code>bench get-app https://github.com/lifegence/japan_banking</code> (GPL-3.0; 12 Dec 2026 ko bilkul naya, 0 stars, README Japanese mein, sirf Japan ke liye; tests ko japan_compliance masters chahiye — bank ko bhejne se pehle transfer files verify karein)</li>
 </ul>
 <hr />
 
