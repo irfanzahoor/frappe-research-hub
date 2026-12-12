@@ -1,6 +1,6 @@
 # Rental — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 1 app hai. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 2 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 Note: ERPNext core mein apna koi rental workflow nahi hai — ye apps hire/rental depth add karte hain (deposits, serial-tracked stock out aur back, damage/loss handling, rental billing).
@@ -9,5 +9,10 @@ Note: ERPNext core mein apna koi rental workflow nahi hai — ye apps hire/renta
 - **What/why:** ERPNext v16 par power tools, generators aur scaffolding ki rental — deposit ke saath Rental Order, yard se "On Rent" tak serial-tracked issue, extensions, returns good/damaged/lost ke tor par count, Sales Invoice tak billing (daily/weekly rates) aur deposit settlement. Setup warehouses, accounts, service items aur price lists bana deta hai.
 - **Hum isay kaise istemal kar sakte hain:** Lahore ki construction market ke aas-paas tool-hire, generator-rental aur scaffolding businesses ko pitch karein — ye aam tor par spreadsheets par chalte hain, aur bench par aik working rental demo khali "hum bana dein ge" promise se behtar hai.
 - **GitHub:** https://github.com/satyambitm/rao_rental — `bench get-app https://github.com/satyambitm/rao_rental` (MIT; 5 Dec 2026 ko publish hua, 0 stars — pehle dev bench par test karein; aik hire business ke liye banaya gaya)
+
+### Vormela Fleet — car rental and fleet management for ERPNext v16
+- **What/why:** ERPNext v16 (16.61+, MariaDB) ke andar car rental business ya company ki apni gaariyan chalata hai — day/week/month price lists wali reservations rental contracts ban jati hain, handover/return inspections (odometer, fuel, damage), rental invoices standard Sales Invoices ke tor par, security deposits standard Payment Entries ke tor par, aur aik allocation ledger locks ke saath taake aik hi gaari double-book na ho; saath workshop/maintenance, fuel aur operating costs, corporate vehicle assignment, document-expiry tracking, utilization/revenue/profitability reports, print formats aur removable demo data. GPS, booking website ya customer portal nahi hai.
+- **Hum isay kaise istemal kar sakte hain:** Pakistan/Gulf ke rent-a-car aur corporate-fleet clients ko fixed-price "ERPNext + Vormela Fleet" package (setup, price lists, print formats, training) offer karein, rental vertical scratch se banane ki bajaye — pehle built-in Bluewater Car Hire demo data se demo dein.
+- **GitHub:** https://github.com/VORMELA-CORE/vormela_fleet — `bench get-app https://github.com/VORMELA-CORE/vormela_fleet --branch version-16` (MIT; 12 Dec 2026 ko bilkul naya, 0 stars — pehle dev bench par test karein; README Python 3.14 maangta hai)
 
 ---

@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 16 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 17 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -82,5 +82,10 @@
 - **What/why:** drop-in Frappe v15/v16 & ERPNext app for e-invoicing compliance across 8 MENA VAT jurisdictions — Saudi ZATCA Phase 1 & 2 (TLV Base64 QR + PIH hash chain), Egypt ETA v1.0 (canonical serializer + SHA-256 hash), 2- and 3-decimal MENA VAT (SA 15%, EG 14%, AE 5%, BH 10%, OM 5%, JO 16%, MA 20%, TN 19%), plus Jinja2 print-format filters for Arabic Tafqeet, ZATCA QR, ETA hash, exact VAT and IBAN validation. Hooks validate Sales Invoice and POS Invoice at submit.
 - **How we can use it:** package it as a fixed-price "ZATCA-ready" service for Saudi clients — valid QR + hash chain is a legal requirement, not a nice-to-have — and reuse the same app for Egypt, UAE, Bahrain, Oman, Jordan, Morocco and Tunisia; verify the QR and PIH chain against ZATCA's own validator before quoting.
 - **GitHub:** https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance — `bench get-app https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance` (MIT; brand-new, 0 stars — validation hooks + print-format helpers, no new DocTypes; test on a dev bench first)
+
+### Japan Banking (japan_banking) — Zengin bank transfers and deposit reconciliation for ERPNext
+- **What/why:** Japanese banking for ERPNext v16 — Zengin-format transfer files (general/salary/bonus, 120-byte Shift_JIS), payment runs grouping unpaid Purchase Invoices by supplier into transfer data + draft Payment Entries, and deposit reconciliation from Bank Statement Import matching payer kana name + amount to open Sales Invoices, including sender-deducted transfer fees. Separate from the author's japan_compliance app, installable on its own.
+- **How we can use it:** keep it for Japan-facing leads — if a Japanese company or partner asks about ERPNext, offer implementation plus verification of the first transfer file as the paid work; no use for Pakistan/Gulf clients.
+- **GitHub:** https://github.com/lifegence/japan_banking — `bench get-app https://github.com/lifegence/japan_banking` (GPL-3.0; brand-new 12 Dec 2026, 0 stars, README in Japanese, Japan-only; tests need japan_compliance masters — verify transfer files before sending to a bank)
 
 ---

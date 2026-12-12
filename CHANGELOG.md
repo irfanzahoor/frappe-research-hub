@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: vormela_fleet + japan_banking (145 → 147)** — car rental and fleet management for ERPNext v16 (reservations → contracts → inspections → Sales Invoice + deposit settlement, double-booking-proof allocation ledger; MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench first, README asks for Python 3.14) to Rental (1 → 2); and Japanese Zengin bank transfer files + deposit reconciliation for ERPNext v16 (GPL-3.0; brand-new, 0 stars, README in Japanese, Japan-only) to Localisations (16 → 17).
+
 - **Apps catalog: frappe_agent_guard (144 → 145)** — a governance layer over Frappe v16's built-in MCP server: Agent Profile per agent user, per-DocType Allow / Require Approval / Deny policy, Monitor then Enforce modes, immutable Agent Action Log (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first) to AI tools (22 → 23).
 
 - **Apps catalog: erpilot + telegram_approvals_alerts + hr_requests (141 → 144)** — a free AI copilot for ERPNext (MIT; standalone Python tool, not a bench app — read-only by default, mock mode needs zero keys) to AI tools (21 → 22); Telegram approvals and alerts for POs, leave and expense claims with inline Approve/Reject buttons, daily summary and overdue-invoice reminders (no licence declared — confirm with the author before client work; Docker-first README, ERPNext v15 + HRMS; test in Mock Mode first) to Integrations (25 → 26); and overtime + work-from-home requests for HRMS with manager/HR approval, escalation and Attendance marking (MIT; written for v15 — check v16 on a dev bench first) to HR (5 → 6).

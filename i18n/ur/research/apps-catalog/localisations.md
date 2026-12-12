@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 16 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 17 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -82,5 +82,10 @@
 - **What/why:** Frappe v15/v16 aur ERPNext ke liye drop-in app — 8 MENA VAT jurisdictions mein e-invoicing compliance: Saudi ZATCA Phase 1 aur 2 (TLV Base64 QR + PIH hash chain), Egypt ETA v1.0 (canonical serializer + SHA-256 hash), 2- aur 3-decimal MENA VAT (SA 15%, EG 14%, AE 5%, BH 10%, OM 5%, JO 16%, MA 20%, TN 19%), aur Arabic Tafqeet, ZATCA QR, ETA hash, exact VAT aur IBAN validation ke liye Jinja2 print-format filters. Sales Invoice aur POS Invoice submit par validate hote hain.
 - **Hum isay kaise istemal kar sakte hain:** Saudi clients ko fixed-price "ZATCA-ready" service offer karein — valid QR + hash chain qanooni zaroorat hai, nice-to-have nahi — aur wahi app Egypt, UAE, Bahrain, Oman, Jordan, Morocco aur Tunisia ke liye reuse karein; quote karne se pehle QR aur PIH chain ko ZATCA ke apne validator se verify karein.
 - **GitHub:** https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance — `bench get-app https://github.com/NBrain-Studio/frappe-nbrain-mena-compliance` (MIT; bilkul naya, 0 stars — validation hooks + print-format helpers, koi naya DocType nahi; pehle dev bench par test karein)
+
+### Japan Banking (japan_banking) — Zengin bank transfers and deposit reconciliation for ERPNext
+- **What/why:** ERPNext v16 ke liye Japanese banking — Zengin-format transfer files (general/salary/bonus, 120-byte Shift_JIS), payment runs jo unpaid Purchase Invoices ko supplier ke hisaab se group karke transfer data + draft Payment Entries banate hain, aur Bank Statement Import se deposit reconciliation jo payer ke kana naam + amount ko open Sales Invoices se match karti hai, sender ke kaate hue transfer fee ke saath bhi. Author ki japan_compliance app se alag hai, akeli bhi install ho sakti hai.
+- **Hum isay kaise istemal kar sakte hain:** sirf Japan-facing leads ke liye rakhein — agar koi Japanese company ya partner ERPNext ka poochay to implementation aur pehli transfer file ki verification paid kaam ke tor par offer karein; Pakistan/Gulf clients ke liye is ka koi use nahi.
+- **GitHub:** https://github.com/lifegence/japan_banking — `bench get-app https://github.com/lifegence/japan_banking` (GPL-3.0; 12 Dec 2026 ko bilkul naya, 0 stars, README Japanese mein, sirf Japan ke liye; tests ko japan_compliance masters chahiye — bank ko bhejne se pehle transfer files verify karein)
 
 ---

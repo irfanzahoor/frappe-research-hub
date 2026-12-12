@@ -1,5 +1,5 @@
 ---
-description: "17 categories mein 145 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
+description: "17 categories mein 147 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -21,10 +21,10 @@ description: "17 categories mein 145 waqai useful Frappe aur ERPNext apps — ha
 - [Manufacturing](apps-catalog/manufacturing.md) — 9 apps: garments, gold, planning, agriculture, rebuilds, warehouse labels, phone stock companion, maintenance management (GMAO)
 - [Procurement](apps-catalog/procurement.md) — 1 app: supplier portal, RFQs par sealed bidding
 - [Real Estate](apps-catalog/real-estate.md) — 1 app: property management, leasing, billing, maintenance, tenant portal
-- [Rental](apps-catalog/rental.md) — 1 app: equipment rental, deposits, serial-tracked hire, rental billing
+- [Rental](apps-catalog/rental.md) — 2 apps: equipment rental, car rental & fleet, deposits, serial-tracked hire, rental billing
 - [E-commerce](apps-catalog/ecommerce.md) — 4 apps: Shopify, WooCommerce sync, Shopify extensions
 - [Integrations](apps-catalog/integrations.md) — 26 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds, email orders, payment reminders, video conferencing, Telegram approvals aur alerts
-- [Localisations](apps-catalog/localisations.md) — 16 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing
+- [Localisations](apps-catalog/localisations.md) — 17 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing, Japan banking
 - [Developer Tools](apps-catalog/developer-tools.md) — 14 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator
 - [Productivity](apps-catalog/productivity.md) — 15 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links, package desk, floating Raven chat
 - [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)
