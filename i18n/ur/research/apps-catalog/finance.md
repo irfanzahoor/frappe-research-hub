@@ -1,6 +1,6 @@
 # Finance — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 2 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 3 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### payment_recovery — customer payment recovery management for ERPNext v16
@@ -14,3 +14,8 @@
 - **GitHub:** https://github.com/wazen1/assets_addon — `bench get-app https://github.com/wazen1/assets_addon.git --branch N` (README Arabic mein hai; default branch ka naam literally `N` hai)
 
 ---
+
+### Green Expense — ERPNext ke liye native-style expense management
+- **What/why:** rent, utilities, fuel aur bank charges seedha ERPNext v15/v16 mein — alag Expense Vendor list (Supplier nahi), Expense Heads Chart of Accounts se auto-linked/created, har head ka monthly budget, native templates se kisi bhi mulk ka tax, duplicate bill warning, auto Journal Entry, approval limit, bill photo, Expense Voucher print aur live workspace; HRMS claims ke saath chalta hai.
+- **Hum isay kaise istemal kar sakte hain:** chhoti companies ke rollout mein bundle karein taake month-end expense spreadsheet khatam ho — owner ko live workspace, accounts ko native postings.
+- **GitHub:** https://github.com/greendigitize/green_expense — `bench get-app https://github.com/greendigitize/green_expense` (MIT; bilkul naya 13 Dec 2026, 0 stars — pehle dev bench par posting/tax/approval test karein)

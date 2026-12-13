@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 18 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 19 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -94,3 +94,8 @@
 - **What/why:** Frappe & ERPNext v15/v16 ke liye scoped Urdu (ur) & Arabic (ar) RTL utility — Desk grid alignment, LTR technical-field inversion (phone, email, invoice codes, IBAN, currency), breadcrumb/sidebar mirroring, print-format alignment aur label clipping ko paanch toggleable layers mein theek karta hai, English/LTR sessions aur core templates ko chhuye baghair.
 - **Hum isay kaise istemal kar sakte hain:** har Urdu/Arabic client rollout (Pakistan + Gulf) mein bundle karein taake phone/IBAN/invoice numbers ulta render na hon — ye visible polish NexTash install ko alag dikhati hai.
 - **GitHub:** https://github.com/maxfuzion/frappe-rtl-shield — `bench get-app https://github.com/maxfuzion/frappe-rtl-shield` (MIT; brand-new 12 Dec 2026, 0 stars — pehle dev bench par Urdu user ke saath test karein)
+
+### Green E-Invoicing FBR — Pakistan FBR / PRAL digital invoicing
+- **What/why:** ERPNext v15/v16 Sales + POS Invoices ke liye FBR/PRAL Digital Invoicing (DI API v1.12) — Valid/Invalid/Failed status, FBR number + QR, Sandbox/Production/Offline Test simulator, auto-send ya bulk manual send, 10-minute auto-retry, returns Debit Note ke tor par, mukammal Pakistan tax structure (18%/17%, Further/Extra Tax, FED, withholding, provincial PRA/SRB/KPRA/BRA/ICT, 236G/236H) FBR reports aur print formats ke saath.
+- **Hum isay kaise istemal kar sakte hain:** is hafte Offline Test mode mein test karein, phir har Pakistan proposal mein "FBR digital invoicing setup" fixed-price line ke tor par add karein, custom development quote karne ke bajaye.
+- **GitHub:** https://github.com/greendigitize/green_einvoicing_fbr — `bench get-app https://github.com/greendigitize/green_einvoicing_fbr` (MIT; bilkul naya 13 Dec 2026, 0 stars — pehle dev bench par Offline/Sandbox test karein, Production FBR par untested kabhi nahi)

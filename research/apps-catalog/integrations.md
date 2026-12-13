@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 26 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 27 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -133,3 +133,8 @@
 - **How we can use it:** install on a dev bench in Mock Mode, run one PO approval and one Leave approval over Telegram, and record a 60-second screen video of the manager approving from their phone — that video is the pitch for every client whose approvals stall in inboxes; confirm the licence with the author before quoting it.
 - **GitHub:** https://github.com/AJFRISNA1219/telegram_approvals_alerts — `bench get-app https://github.com/AJFRISNA1219/telegram_approvals_alerts` then `bench --site your-site install-app telegram_approvals_alerts` (no licence declared — confirm with the author before client work; brand-new, 0 stars — README is Docker-first, ERPNext v15 + HRMS; test on a dev bench in Mock Mode first)
 ---
+
+### Next FCM — Firebase push notifications from ERPNext
+- **What/why:** FCM HTTP v1 push for Frappe/ERPNext v14/v15/v16 — multiple Firebase projects (service-account JSON stored encrypted), device registry linked to any DocType (Customer, Driver, Employee), targeting by user/role/group/device/topic with deduplication, bilingual EN/AR, deep links, scheduled/recurring sends, DocType event rules, dry-run mode and invalid-token cleanup.
+- **How we can use it:** standard push layer for every customer/driver/staff mobile app NexTash builds on ERPNext, instead of rebuilding token/targeting plumbing per project.
+- **GitHub:** https://github.com/Abdulrhman-Khaled/next_fcm — `bench get-app https://github.com/Abdulrhman-Khaled/next_fcm` (MIT; brand-new 13 Dec 2026, 0 stars, default branch `master` — test with a Firebase test project in dry-run first)

@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 24 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 25 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -123,3 +123,8 @@
 - **What/why:** links a Frappe / ERPNext site to Caffyne (app.caffyne.ai) so staff can ask questions about their data, prepare/change records, send emails and set up routines through an AI assistant — always as the signed-in person, with that person's own site permissions; System Manager connects it from Desk, no command line, Frappe Cloud or self-hosted.
 - **How we can use it:** the staff Q&A/routines option in an AI pitch, contrasted with Agent Guard's approval flow for controlled writes — pick one safety story per client.
 - **GitHub:** https://github.com/caffyne-ai/caffyne-connect — `bench get-app https://github.com/caffyne-ai/caffyne-connect` (AGPL-3.0; brand-new 12 Dec 2026, 0 stars — depends on the external Caffyne service, check data handling/pricing first)
+
+### Frappe AI — AI Chat button inside Desk (Frappe v16)
+- **What/why:** in-Desk AI chat that uses the signed-in account to query standard/custom DocTypes, inspect records and child tables, aggregate data and run named Query/Script Reports; ERPNext/HRMS schemas discovered when installed; runs inside Bench with your own provider key (Gemini default).
+- **How we can use it:** the self-hosted AI demo for clients who will not send data to a SaaS connector — compare against Caffyne Connect and Agent Guard per client.
+- **GitHub:** https://github.com/abu-ferdous-shawon/Frappe_ai — `bench get-app https://github.com/abu-ferdous-shawon/Frappe_ai` (MIT; brand-new 13 Dec 2026, 0 stars — README mentions a `version-16` branch but only `main` exists; check what data goes to the AI provider before client use)

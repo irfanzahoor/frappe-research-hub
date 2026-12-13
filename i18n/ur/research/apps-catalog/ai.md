@@ -1,6 +1,6 @@
 # AI Tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 24 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 25 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -123,3 +123,8 @@
 - **What/why:** Frappe / ERPNext site ko Caffyne (app.caffyne.ai) se link karta hai taake staff AI assistant se apne data par sawal pooch sakein, records tayyar/change kar sakein, emails bhej sakein aur routines set kar sakein — hamesha signed-in shakhs ke tor par, usi ki site permissions ke saath; System Manager Desk se connect karta hai, command line nahi chahiye, Frappe Cloud ya self-hosted.
 - **Hum isay kaise istemal kar sakte hain:** AI pitch mein staff Q&A/routines wala option, Agent Guard ke approval flow (controlled writes) ke muqable mein — har client ke liye ek safety story chunein.
 - **GitHub:** https://github.com/caffyne-ai/caffyne-connect — `bench get-app https://github.com/caffyne-ai/caffyne-connect` (AGPL-3.0; brand-new 12 Dec 2026, 0 stars — external Caffyne service par depend karta hai, pehle data handling/pricing check karein)
+
+### Frappe AI — Desk ke andar AI Chat button (Frappe v16)
+- **What/why:** in-Desk AI chat jo signed-in account se standard/custom DocTypes query karta hai, records aur child tables dekhta hai, data aggregate karta hai aur named Query/Script Reports chalata hai; ERPNext/HRMS schemas installed hon to khud discover ho jate hain; Bench ke andar apni provider key se chalta hai (Gemini default).
+- **Hum isay kaise istemal kar sakte hain:** un clients ke liye self-hosted AI demo jo data SaaS connector ko nahi bhejna chahte — har client ke hisaab se Caffyne Connect aur Agent Guard se compare karein.
+- **GitHub:** https://github.com/abu-ferdous-shawon/Frappe_ai — `bench get-app https://github.com/abu-ferdous-shawon/Frappe_ai` (MIT; bilkul naya 13 Dec 2026, 0 stars — README mein `version-16` branch hai lekin sirf `main` maujood hai; client use se pehle check karein ke AI provider ko kya data jata hai)

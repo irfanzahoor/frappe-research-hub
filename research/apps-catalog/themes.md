@@ -1,6 +1,6 @@
 # Themes — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 4 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 5 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### fizmoh-theme — modern ERPNext v16 theme for Frappe Desk
@@ -24,3 +24,8 @@
 - **GitHub:** https://github.com/Kunalgadgi/erpnext_ui_theme — `bench get-app https://github.com/Kunalgadgi/erpnext_ui_theme` (brand-new, 0 stars; default branch `master` — test on staging first)
 
 ---
+
+### ERPNext UI (erpnext_ui) — SKYDOTERP design-token theme engine for Desk v16
+- **What/why:** design system + theme engine for Frappe/ERPNext v16 Desk — `--ui-*` token registry, six presets (four light, two dark), Light/Dark/Automatic, per-user preferences with admin defaults, live preview, and a layout layer (cards, sidebar filter, cleaner forms/lists/reports) that changes presentation only.
+- **How we can use it:** make NexTash demos and client Desk look deliberately premium without fragile per-project CSS overrides; test phone + desktop widths on staging first.
+- **GitHub:** https://github.com/Anshum25/ERPNEXT-THEME — `bench get-app https://github.com/Anshum25/ERPNEXT-THEME` then `bench build --app erpnext_ui` (MIT; brand-new 13 Dec 2026, 0 stars — README mentions a `version-16` branch but only `main` exists)
