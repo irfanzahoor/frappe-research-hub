@@ -1,6 +1,6 @@
 # POS & Retail — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 12 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 13 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### POSNext — modern offline POS for ERPNext (Vue 3)
@@ -64,3 +64,8 @@
 - **GitHub:** https://github.com/AlexanderApps/rx_delivery — `bench get-app https://github.com/AlexanderApps/rx_delivery.git` (no licence file visible; Ghana-specific as written — MoMo, GhanaPost GPS, Bolt/Yango; the `rx_setup` companion mentioned in the README is not public, so its Guide features are unavailable; test on a dev bench first)
 
 ---
+
+### Helcim Integration — card-present POS payments for ERPNext v16
+- **What/why:** tap/chip/PIN payments in standard ERPNext v16 Desk POS via Helcim's Payment Hardware API (Smart Terminal / Card Reader Gen 3); each till is a Helcim Terminal row linked to a POS Profile, only the card portion goes to the reader, approval fills amount + Helcim transactionId as reference_no, decline/cancel leaves the invoice as a draft. v0.1.0, first store CAD.
+- **How we can use it:** for Canada/US retail clients who want tap-to-pay inside ERPNext POS instead of a separate card machine; also a reference pattern for quoting a local payment-terminal integration.
+- **GitHub:** https://github.com/LeoKogan/helcim_integration — `bench get-app https://github.com/LeoKogan/helcim_integration` (MIT; brand-new 12 Dec 2026, 0 stars, v0.1.0 — needs Helcim hardware/account, Canada/US only)

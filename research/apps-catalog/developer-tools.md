@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 14 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 15 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -74,3 +74,8 @@
 - **GitHub:** https://github.com/dgitau-icrc/frappe_api_contract — `bench get-app https://github.com/dgitau-icrc/frappe_api_contract --branch develop` then `bench --site your-site install-app frappe_api_contract` (GPL-3.0; brand-new — test on a dev bench first; developer tool, installs from the `develop` branch)
 
 ---
+
+### frappe-sec-audit — read-only security, RBAC and database-health auditor
+- **What/why:** read-only auditor for ERPNext & Frappe v15/v16 — 24 controls across 6 domains (site_config permissions, developer_mode, leaked .sql/.env files, MariaDB/Redis binding, wildcard CORS, Administrator API-key misuse), with an in-Desk HTML security scorecard, printable board PDF and optional bench CLI runner.
+- **How we can use it:** run it on every self-hosted NexTash client site after the Dec 2026 attack campaign and hand over the scorecard PDF as a paid security-review deliverable; read-only means safe on production.
+- **GitHub:** https://github.com/maxfuzion/frappe-sec-audit — `bench get-app https://github.com/maxfuzion/frappe-sec-audit` (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench first)

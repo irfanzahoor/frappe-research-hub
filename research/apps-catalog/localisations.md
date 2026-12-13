@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 17 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 18 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -89,3 +89,8 @@
 - **GitHub:** https://github.com/lifegence/japan_banking — `bench get-app https://github.com/lifegence/japan_banking` (GPL-3.0; brand-new 12 Dec 2026, 0 stars, README in Japanese, Japan-only; tests need japan_compliance masters — verify transfer files before sending to a bank)
 
 ---
+
+### frappe-rtl-shield — Urdu/Arabic RTL hygiene for Desk
+- **What/why:** scoped Urdu (ur) & Arabic (ar) RTL utility for Frappe & ERPNext v15/v16 — fixes Desk grid alignment, LTR technical-field inversion (phones, emails, invoice codes, IBANs, currency), breadcrumb/sidebar mirroring, print-format alignment and label clipping in five toggleable layers, without touching English/LTR sessions or core templates.
+- **How we can use it:** bundle into every Urdu/Arabic client rollout (Pakistan + Gulf) so phone/IBAN/invoice numbers stop rendering backwards — visible polish that differentiates a NexTash install.
+- **GitHub:** https://github.com/maxfuzion/frappe-rtl-shield — `bench get-app https://github.com/maxfuzion/frappe-rtl-shield` (MIT; brand-new 12 Dec 2026, 0 stars — test with an Urdu user on a dev bench first)

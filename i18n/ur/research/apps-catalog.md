@@ -1,10 +1,10 @@
 ---
-description: "17 categories mein 147 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
+description: "17 categories mein 151 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
 ---
 
 # Frappe / ERPNext Apps Catalog
 
-> Global research se mile har waqai useful Frappe/ERPNext app, 12 December 2026 tak — rozana Frappe/ERPNext updates se current rakha jata hai, is liye nayi verified apps yahan add hoti rehti hain. Har app chhoti hai: yeh kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise use kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein; woh version kabhi promise na karein jo test nahi kiya — "not stated" wali entries propose karne se pehle README check karna zaroori hai.
+> Global research se mile har waqai useful Frappe/ERPNext app, 13 December 2026 tak — rozana Frappe/ERPNext updates se current rakha jata hai, is liye nayi verified apps yahan add hoti rehti hain. Har app chhoti hai: yeh kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise use kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein; woh version kabhi promise na karein jo test nahi kiya — "not stated" wali entries propose karne se pehle README check karna zaroori hai.
 >
 > **Pehle se [new-apps.md](https://github.com/irfanzahoor/frappe-updates/blob/main/new-apps.md) mein hain (yahan repeat nahi kiye):** frappex-client, Vendalto, RedLine, Itemflow Community, Frappe Flow, Frappe Studio, Frappe Assistant Core, Raven v3, Orchestra AI, ChangAI, Zikpro AI Invoice OCR, Invoice OCR (free, Tesseract), Frappe Email Flow, DocStudio, VunaPOS, Lumen Restaurants, Auri PMS, Jarvis, mForm, Sales AI, Zikpro UK VAT, Tabadul, Compendium, ERPNext Sri Lankan Localisation, OHADA ERPNext Localisation.
 
@@ -12,8 +12,8 @@ description: "17 categories mein 147 waqai useful Frappe aur ERPNext apps — ha
 
 ## Categories
 
-- [AI Tools](apps-catalog/ai.md) — 23 apps: AI copilots, in-Desk assistants, MCP servers, AI agents, ChatGPT file exchange, voice co-worker, AI bookkeeping, read-only AI assistant, permission-aware AI chat, zero-retention AI workbench, ERPNext ke liye free AI copilot, AI agent governance
-- [POS aur Retail](apps-catalog/pos-retail.md) — 12 apps: modern aur offline-first POS, restaurant POS, card terminals, van sales, pharmacy deliveries
+- [AI Tools](apps-catalog/ai.md) — 24 apps: AI copilots, in-Desk assistants, MCP servers, AI agents, ChatGPT file exchange, voice co-worker, AI bookkeeping, read-only AI assistant, permission-aware AI chat, zero-retention AI workbench, ERPNext ke liye free AI copilot, AI agent governance
+- [POS aur Retail](apps-catalog/pos-retail.md) — 13 apps: modern aur offline-first POS, restaurant POS, card terminals, van sales, pharmacy deliveries
 - [Invoicing aur OCR](apps-catalog/invoicing-ocr.md) — 4 apps: OCR, AI invoice import aur invoice archiving
 - [Finance](apps-catalog/finance.md) — 2 apps: customer payment recovery, receivables follow-up, asset depreciation report
 - [HR](apps-catalog/hr.md) — 6 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals, USB attendance import, overtime aur WFH requests (+ official HRMS)
@@ -24,8 +24,8 @@ description: "17 categories mein 147 waqai useful Frappe aur ERPNext apps — ha
 - [Rental](apps-catalog/rental.md) — 2 apps: equipment rental, car rental & fleet, deposits, serial-tracked hire, rental billing
 - [E-commerce](apps-catalog/ecommerce.md) — 4 apps: Shopify, WooCommerce sync, Shopify extensions
 - [Integrations](apps-catalog/integrations.md) — 26 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds, email orders, payment reminders, video conferencing, Telegram approvals aur alerts
-- [Localisations](apps-catalog/localisations.md) — 17 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing, Japan banking
-- [Developer Tools](apps-catalog/developer-tools.md) — 14 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator
+- [Localisations](apps-catalog/localisations.md) — 18 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing, Japan banking
+- [Developer Tools](apps-catalog/developer-tools.md) — 15 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator
 - [Productivity](apps-catalog/productivity.md) — 15 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links, package desk, floating Raven chat
 - [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)
 - [Themes](apps-catalog/themes.md) — 4 apps: modern ERPNext v16 Desk themes

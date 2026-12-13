@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 23 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 24 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -118,3 +118,8 @@
 - **What/why:** a governance layer over Frappe v16's built-in MCP server — register an Agent Profile for the user an AI agent signs in as, set per-DocType policy (read/create/write/submit/cancel/delete = Allow / Require Approval / Deny), run Monitor mode first (log everything, block nothing) then Enforce; immutable Agent Action Log with field diffs, Require-Approval actions stopped for a Desk reviewer. No MCP patching, provider-agnostic, no AI key needed.
 - **How we can use it:** the guardrail that makes AI-agent demos sellable — approvals on Payment Entry / Sales Invoice submit answer the client's "what stops it submitting a wrong payment?" objection; bundle with Q Agent / ERPilot-style demos as a controlled, auditable package.
 - **GitHub:** https://github.com/0xsarfo/frappe-agent-guard — `bench get-app https://github.com/0xsarfo/frappe-agent-guard` (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first)
+
+### Caffyne Connect — AI assistant that acts with your own ERPNext permissions
+- **What/why:** links a Frappe / ERPNext site to Caffyne (app.caffyne.ai) so staff can ask questions about their data, prepare/change records, send emails and set up routines through an AI assistant — always as the signed-in person, with that person's own site permissions; System Manager connects it from Desk, no command line, Frappe Cloud or self-hosted.
+- **How we can use it:** the staff Q&A/routines option in an AI pitch, contrasted with Agent Guard's approval flow for controlled writes — pick one safety story per client.
+- **GitHub:** https://github.com/caffyne-ai/caffyne-connect — `bench get-app https://github.com/caffyne-ai/caffyne-connect` (AGPL-3.0; brand-new 12 Dec 2026, 0 stars — depends on the external Caffyne service, check data handling/pricing first)

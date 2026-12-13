@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: frappe-sec-audit + frappe-rtl-shield + Caffyne Connect + Helcim Integration (147 → 151)** — read-only security/RBAC auditor with scorecard PDF (MIT; brand-new 12 Dec 2026, 0 stars) to Developer tools (14 → 15); Urdu/Arabic RTL Desk fixes (MIT; brand-new, 0 stars) to Localisations (17 → 18); AI assistant acting with the user's own permissions via the external Caffyne service (AGPL-3.0; brand-new, 0 stars) to AI tools (23 → 24); card-present Helcim POS payments for ERPNext v16 (MIT, v0.1.0; Canada/US hardware) to POS & Retail (12 → 13).
+
 - **Apps catalog: vormela_fleet + japan_banking (145 → 147)** — car rental and fleet management for ERPNext v16 (reservations → contracts → inspections → Sales Invoice + deposit settlement, double-booking-proof allocation ledger; MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench first, README asks for Python 3.14) to Rental (1 → 2); and Japanese Zengin bank transfer files + deposit reconciliation for ERPNext v16 (GPL-3.0; brand-new, 0 stars, README in Japanese, Japan-only) to Localisations (16 → 17).
 
 - **Apps catalog: frappe_agent_guard (144 → 145)** — a governance layer over Frappe v16's built-in MCP server: Agent Profile per agent user, per-DocType Allow / Require Approval / Deny policy, Monitor then Enforce modes, immutable Agent Action Log (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first) to AI tools (22 → 23).

@@ -1,6 +1,6 @@
 # AI Tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 23 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 24 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -118,3 +118,8 @@
 - **What/why:** Frappe v16 ke built-in MCP server ke upar ek governance layer — jis user se AI agent sign in karta hai us ke liye Agent Profile register karein, har DocType ke liye policy set karein (read/create/write/submit/cancel/delete = Allow / Require Approval / Deny), pehle Monitor mode chalain (sab log karein, kuch block na karein) phir Enforce; field diffs ke saath immutable Agent Action Log, Require-Approval actions Desk reviewer ke liye ruk jati hain. MCP patch nahi hota, provider-agnostic hai, AI key ki zaroorat nahi.
 - **Hum isay kaise istemal kar sakte hain:** woh guardrail jo AI-agent demos ko bechne ke qabil banata hai — Payment Entry / Sales Invoice submit par approvals client ke "ghalat payment submit hone se kya rokega?" sawal ka jawab hain; Q Agent / ERPilot jaisay demos ke saath ek controlled, auditable package ke tor par bundle karein.
 - **GitHub:** https://github.com/0xsarfo/frappe-agent-guard — `bench get-app https://github.com/0xsarfo/frappe-agent-guard` (MIT; bilkul naya 12 Dec 2026, 0 stars — pehle dev bench par Monitor mode mein test karein)
+
+### Caffyne Connect — AI assistant jo aap ki apni ERPNext permissions se kaam karta hai
+- **What/why:** Frappe / ERPNext site ko Caffyne (app.caffyne.ai) se link karta hai taake staff AI assistant se apne data par sawal pooch sakein, records tayyar/change kar sakein, emails bhej sakein aur routines set kar sakein — hamesha signed-in shakhs ke tor par, usi ki site permissions ke saath; System Manager Desk se connect karta hai, command line nahi chahiye, Frappe Cloud ya self-hosted.
+- **Hum isay kaise istemal kar sakte hain:** AI pitch mein staff Q&A/routines wala option, Agent Guard ke approval flow (controlled writes) ke muqable mein — har client ke liye ek safety story chunein.
+- **GitHub:** https://github.com/caffyne-ai/caffyne-connect — `bench get-app https://github.com/caffyne-ai/caffyne-connect` (AGPL-3.0; brand-new 12 Dec 2026, 0 stars — external Caffyne service par depend karta hai, pehle data handling/pricing check karein)
