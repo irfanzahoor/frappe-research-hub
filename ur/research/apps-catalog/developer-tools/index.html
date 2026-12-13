@@ -3264,6 +3264,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-sec-audit-read-only-security-rbac-aur-database-health-auditor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe-sec-audit — read-only security, RBAC aur database-health auditor
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3697,6 +3708,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-sec-audit-read-only-security-rbac-aur-database-health-auditor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        frappe-sec-audit — read-only security, RBAC aur database-health auditor
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3732,7 +3754,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 14 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 15 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3819,6 +3841,12 @@
 <li><strong>GitHub:</strong> https://github.com/dgitau-icrc/frappe_api_contract — <code>bench get-app https://github.com/dgitau-icrc/frappe_api_contract --branch develop</code> phir <code>bench --site your-site install-app frappe_api_contract</code> (GPL-3.0; bilkul naya hai — pehle dev bench par test karein; sirf developer tool hai, <code>develop</code> branch se install hoti hai)</li>
 </ul>
 <hr />
+<h3 id="frappe-sec-audit-read-only-security-rbac-aur-database-health-auditor">frappe-sec-audit — read-only security, RBAC aur database-health auditor<a class="headerlink" href="#frappe-sec-audit-read-only-security-rbac-aur-database-health-auditor" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> ERPNext &amp; Frappe v15/v16 ke liye read-only auditor — 6 domains mein 24 controls (site_config permissions, developer_mode, leaked .sql/.env files, MariaDB/Redis binding, wildcard CORS, Administrator API-key misuse), Desk mein HTML security scorecard, printable board PDF aur optional bench CLI runner ke saath.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> Dec 2026 attack campaign ke baad har self-hosted NexTash client site par chalain aur scorecard PDF ko paid security-review deliverable ke tor par dein; read-only hai is liye production par safe hai.</li>
+<li><strong>GitHub:</strong> https://github.com/maxfuzion/frappe-sec-audit — <code>bench get-app https://github.com/maxfuzion/frappe-sec-audit</code> (MIT; brand-new 12 Dec 2026, 0 stars — pehle dev bench par test karein)</li>
+</ul>
 
 
 

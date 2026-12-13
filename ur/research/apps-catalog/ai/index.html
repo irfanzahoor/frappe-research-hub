@@ -2999,6 +2999,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#caffyne-connect-ai-assistant-jo-aap-ki-apni-erpnext-permissions-se-kaam-karta-hai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Caffyne Connect — AI assistant jo aap ki apni ERPNext permissions se kaam karta hai
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3895,6 +3906,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#caffyne-connect-ai-assistant-jo-aap-ki-apni-erpnext-permissions-se-kaam-karta-hai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Caffyne Connect — AI assistant jo aap ki apni ERPNext permissions se kaam karta hai
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3930,7 +3952,7 @@
 
 <h1 id="ai-tools-frappe-erpnext-apps">AI Tools — Frappe / ERPNext Apps<a class="headerlink" href="#ai-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 23 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 24 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="erpsmith-ai-dev-copilot-for-erpnext-mcp">ERPSmith — AI dev copilot for ERPNext (MCP)<a class="headerlink" href="#erpsmith-ai-dev-copilot-for-erpnext-mcp" title="Permanent link">&para;</a></h3>
 <ul>
@@ -4070,6 +4092,12 @@
 <li><strong>What/why:</strong> Frappe v16 ke built-in MCP server ke upar ek governance layer — jis user se AI agent sign in karta hai us ke liye Agent Profile register karein, har DocType ke liye policy set karein (read/create/write/submit/cancel/delete = Allow / Require Approval / Deny), pehle Monitor mode chalain (sab log karein, kuch block na karein) phir Enforce; field diffs ke saath immutable Agent Action Log, Require-Approval actions Desk reviewer ke liye ruk jati hain. MCP patch nahi hota, provider-agnostic hai, AI key ki zaroorat nahi.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> woh guardrail jo AI-agent demos ko bechne ke qabil banata hai — Payment Entry / Sales Invoice submit par approvals client ke "ghalat payment submit hone se kya rokega?" sawal ka jawab hain; Q Agent / ERPilot jaisay demos ke saath ek controlled, auditable package ke tor par bundle karein.</li>
 <li><strong>GitHub:</strong> https://github.com/0xsarfo/frappe-agent-guard — <code>bench get-app https://github.com/0xsarfo/frappe-agent-guard</code> (MIT; bilkul naya 12 Dec 2026, 0 stars — pehle dev bench par Monitor mode mein test karein)</li>
+</ul>
+<h3 id="caffyne-connect-ai-assistant-jo-aap-ki-apni-erpnext-permissions-se-kaam-karta-hai">Caffyne Connect — AI assistant jo aap ki apni ERPNext permissions se kaam karta hai<a class="headerlink" href="#caffyne-connect-ai-assistant-jo-aap-ki-apni-erpnext-permissions-se-kaam-karta-hai" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> Frappe / ERPNext site ko Caffyne (app.caffyne.ai) se link karta hai taake staff AI assistant se apne data par sawal pooch sakein, records tayyar/change kar sakein, emails bhej sakein aur routines set kar sakein — hamesha signed-in shakhs ke tor par, usi ki site permissions ke saath; System Manager Desk se connect karta hai, command line nahi chahiye, Frappe Cloud ya self-hosted.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> AI pitch mein staff Q&amp;A/routines wala option, Agent Guard ke approval flow (controlled writes) ke muqable mein — har client ke liye ek safety story chunein.</li>
+<li><strong>GitHub:</strong> https://github.com/caffyne-ai/caffyne-connect — <code>bench get-app https://github.com/caffyne-ai/caffyne-connect</code> (AGPL-3.0; brand-new 12 Dec 2026, 0 stars — external Caffyne service par depend karta hai, pehle data handling/pricing check karein)</li>
 </ul>
 
 
