@@ -1,5 +1,5 @@
 ---
-description: "159 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
+description: "162 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -16,7 +16,7 @@ description: "159 genuinely useful Frappe and ERPNext apps in 17 categories, eac
 - [POS & Retail](apps-catalog/pos-retail.md) — 13 apps: modern and offline-first POS, restaurant POS, card terminals, van sales, pharmacy deliveries
 - [Invoicing & OCR](apps-catalog/invoicing-ocr.md) — 4 apps: OCR, AI invoice import and invoice archiving
 - [Finance](apps-catalog/finance.md) — 3 apps: customer payment recovery, receivables follow-up, asset depreciation report
-- [HR](apps-catalog/hr.md) — 6 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals, USB attendance import, overtime & WFH requests (+ official HRMS)
+- [HR](apps-catalog/hr.md) — 8 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals, USB attendance import, overtime & WFH requests, per-invoice VAT expense claims, travel/conveyance reimbursement (+ official HRMS)
 - [CRM & Support](apps-catalog/crm-support.md) — 6 apps: WhatsApp, IndiaMART, Mautic, GitHub, commissions, RFM segmentation (+ official CRM/Helpdesk)
 - [Manufacturing](apps-catalog/manufacturing.md) — 9 apps: garments, gold, planning, agriculture, rebuilds, warehouse labels, phone stock companion, maintenance management (GMAO)
 - [Procurement](apps-catalog/procurement.md) — 1 app: supplier portal, sealed bidding on RFQs
@@ -24,7 +24,7 @@ description: "159 genuinely useful Frappe and ERPNext apps in 17 categories, eac
 - [Rental](apps-catalog/rental.md) — 2 apps: equipment rental, car rental & fleet, deposits, serial-tracked hire, rental billing
 - [E-commerce](apps-catalog/ecommerce.md) — 5 apps: Shopify, WooCommerce sync, Shopify extensions, Commera storefront
 - [Integrations](apps-catalog/integrations.md) — 27 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds, email orders, payment reminders, video conferencing, Telegram approvals & alerts
-- [Localisations](apps-catalog/localisations.md) — 20 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing, Japan banking
+- [Localisations](apps-catalog/localisations.md) — 21 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing, Japan banking
 - [Developer tools](apps-catalog/developer-tools.md) — 16 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator
 - [Productivity](apps-catalog/productivity.md) — 15 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links, package desk, floating Raven chat
 - [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)

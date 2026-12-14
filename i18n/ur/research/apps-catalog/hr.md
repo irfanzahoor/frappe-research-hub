@@ -1,6 +1,6 @@
 # HR — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 6 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 8 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 **Baseline:** **Frappe HR / HRMS** (official) — https://github.com/frappe/hrms, `bench get-app hrms` — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. **Hum isay kaise istemal kar sakte hain:** HRMS ko un clients ko standalone add-on ke tor par bechein jo ERPNext bina HR ke chala rahe hain; `/hrms` par ESS PWA shift workers wali factories ke liye mobile attendance pitch hai.
@@ -35,3 +35,13 @@
 - **Hum isay kaise istemal kar sakte hain:** standard HRMS implementation checklist mein add karein — staging par install karein, aik overtime aur aik WFH request manager-approval flow se guzarein, aur HRMS package ki price mein bundle karein; v16 compatibility pehle dev bench par check karein, ye v15 ke liye likha hai.
 - **GitHub:** https://github.com/AbdulrahmanAloqayli-nss/hr_requests — `bench get-app https://github.com/AbdulrahmanAloqayli-nss/hr_requests` phir `bench --site your-site install-app hr_requests` (MIT; bilkul naya, 0 stars — site par HRMS chahiye; Frappe/ERPNext/HRMS v15 ke liye likha hai; pehle dev bench par test karein)
 ---
+
+### DTK Finance — per-invoice VAT expense claims, saaf GL lines ke saath
+- **What/why:** ERPNext / Frappe HR expense claims jahan har row aik invoice hai apne VAT rate/amount (15% default), attachment aur supplier VAT number ke saath. Taxes and Charges table har save par dobara banti hai; har invoice ki aik VAT GL line Input VAT Account par, har line par usi invoice ki description remark mein (stock HRMS aik line per account, aik hi remark deta hai); project rows Capital Work in Progress par post hoti hain; GL Preview shamil hai. Desk, HR mobile app, REST API ya Data Import — sab se chalta hai.
+- **Hum isay kaise istemal kar sakte hain:** Saudi/UAE HRMS clients ke liye input-VAT recovery per-invoice audit traceability ke saath — v15 dev bench par multi-invoice claim (CWIP project row ke saath) test karein aur HRMS proposals ke liye screenshots rakhein.
+- **GitHub:** https://github.com/t1nk333r/dtk_finance — `bench get-app https://github.com/t1nk333r/dtk_finance` phir `bench --site <site> install-app dtk_finance` (MIT; bilkul naya 14 Dec 2026, 0 stars — ERPNext + HRMS v15 chahiye, v16 abhi claim nahi)
+
+### Travel Reimbursement — HRMS ke liye local conveyance claims
+- **What/why:** employees mileage (apni car ya two-wheeler) aur asal fares (metro, rail, bus, auto, rickshaw, taxi, toll, parking) claim karte hain; manager + Finance approval; reimbursement standard ERPNext/HRMS documents se. Per-km rates effective-dated data hain (`Travel Rate Master`) company/department overrides aur global fallback ke saath; applied rate har claim par copy ho jata hai. Koi core file modify nahi hoti.
+- **Hum isay kaise istemal kar sakte hain:** conveyance/mileage claims Pakistan/Gulf HR ki aam demand hain — demo bench par sample rate master (car/bike per-km) set karein taake HRMS prospects ko slide ki bajaye apni policy chalti hui nazar aaye.
+- **GitHub:** https://github.com/Yaiphalemba/travel_reimbursement — `bench get-app https://github.com/Yaiphalemba/travel_reimbursement` phir `bench --site <site> install-app travel_reimbursement` (MIT; bilkul naya 14 Dec 2026, 0 stars — pehle dev bench par evaluate karein)

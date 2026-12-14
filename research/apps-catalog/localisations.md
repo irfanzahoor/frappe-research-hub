@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 20 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 21 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -104,3 +104,8 @@
 - **What/why:** free MIT ZATCA (Fatoora) e-invoicing for ERPNext v15/v16 by the Green Digitize author (same suite as Green E-Invoicing FBR for Pakistan): Phase 1 QR, Phase 2 UBL 2.1 XML + hash chain + XAdES signature, B2B clearance and B2C reporting, credit/debit notes, Sales + POS Invoice, guided onboarding from the Company form with encrypted secrets, bilingual EN/AR A4 + 80mm print formats, VAT summary/status reports.
 - **How we can use it:** pitch Pakistan (FBR) + Saudi (ZATCA) e-invoicing as one NexTash compliance story for Gulf clients; validate against the ZATCA sandbox before promising compliance, with NBrain MENA as the comparison option.
 - **GitHub:** https://github.com/greendigitize/green_einvoicing_ksa — `bench get-app https://github.com/greendigitize/green_einvoicing_ksa.git` (brand-new 13 Dec 2026 — sandbox-test first)
+
+### UAE E-Invoicing for ERPNext — Peppol PINT AE send + receive (EmiraIT)
+- **What/why:** free MIT app for UAE e-invoicing in the Peppol PINT AE format via an accredited service provider: sends Sales Invoices and credit notes (single, bulk, or auto on submit), free pre-send check naming missing fields, status with rejection reasons on every invoice updated every 15 minutes, e-invoice PDF/compliance record, and received e-invoices arrive hourly as draft Purchase Invoices (never auto-submitted). UAE VAT category mapping per item/tax template; ERPNext v15/v16.
+- **How we can use it:** completes the Pakistan FBR + Saudi ZATCA + UAE Peppol e-invoicing trio for NexTash Gulf pitches; get an EmiraIT sandbox key and test send + receive on a dev bench before quoting — the live service plan is paid, price it in.
+- **GitHub:** https://github.com/emirait/uae-einvoice-erpnext — `bench get-app https://github.com/emirait/uae-einvoice-erpnext` then `bench --site <site> install-app emirait_uae_einvoice` (MIT; brand-new 14 Dec 2026, 1 star — needs EmiraIT API key, sandbox first)
