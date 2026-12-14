@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 15 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 16 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -79,3 +79,8 @@
 - **What/why:** read-only auditor for ERPNext & Frappe v15/v16 — 24 controls across 6 domains (site_config permissions, developer_mode, leaked .sql/.env files, MariaDB/Redis binding, wildcard CORS, Administrator API-key misuse), with an in-Desk HTML security scorecard, printable board PDF and optional bench CLI runner.
 - **How we can use it:** run it on every self-hosted NexTash client site after the Dec 2026 attack campaign and hand over the scorecard PDF as a paid security-review deliverable; read-only means safe on production.
 - **GitHub:** https://github.com/maxfuzion/frappe-sec-audit — `bench get-app https://github.com/maxfuzion/frappe-sec-audit` (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench first)
+
+### Dev Grab — copy Desk element context for AI coding agents
+- **What/why:** dev-only element grabber for Frappe Desk (active only with developer_mode on): Ctrl+Shift+X, click any element to copy its route/doctype/docname/fieldname/label/section/tab/selector context, or drag a rectangle to copy everything inside it — so an AI coding agent knows exactly which field you mean, no codebase search needed. MIT, brand-new 13 Dec 2026.
+- **How we can use it:** install on Irfaan's dev bench and paste grabbed context into AI pair-coding sessions for client customizations instead of describing forms in words. Dev benches only, never production.
+- **GitHub:** https://github.com/techountant/dev_grab — `bench get-app https://github.com/techountant/dev_grab`

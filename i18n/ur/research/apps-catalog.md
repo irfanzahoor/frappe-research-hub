@@ -1,10 +1,10 @@
 ---
-description: "17 categories mein 156 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
+description: "17 categories mein 159 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
 ---
 
 # Frappe / ERPNext Apps Catalog
 
-> Global research se mile har waqai useful Frappe/ERPNext app, 13 December 2026 tak — rozana Frappe/ERPNext updates se current rakha jata hai, is liye nayi verified apps yahan add hoti rehti hain. Har app chhoti hai: yeh kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise use kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein; woh version kabhi promise na karein jo test nahi kiya — "not stated" wali entries propose karne se pehle README check karna zaroori hai.
+> Global research se mile har waqai useful Frappe/ERPNext app, 14 December 2026 tak — rozana Frappe/ERPNext updates se current rakha jata hai, is liye nayi verified apps yahan add hoti rehti hain. Har app chhoti hai: yeh kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise use kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein; woh version kabhi promise na karein jo test nahi kiya — "not stated" wali entries propose karne se pehle README check karna zaroori hai.
 >
 > **Pehle se [new-apps.md](https://github.com/irfanzahoor/frappe-updates/blob/main/new-apps.md) mein hain (yahan repeat nahi kiye):** frappex-client, Vendalto, RedLine, Itemflow Community, Frappe Flow, Frappe Studio, Frappe Assistant Core, Raven v3, Orchestra AI, ChangAI, Zikpro AI Invoice OCR, Invoice OCR (free, Tesseract), Frappe Email Flow, DocStudio, VunaPOS, Lumen Restaurants, Auri PMS, Jarvis, mForm, Sales AI, Zikpro UK VAT, Tabadul, Compendium, ERPNext Sri Lankan Localisation, OHADA ERPNext Localisation.
 
@@ -22,11 +22,11 @@ description: "17 categories mein 156 waqai useful Frappe aur ERPNext apps — ha
 - [Procurement](apps-catalog/procurement.md) — 1 app: supplier portal, RFQs par sealed bidding
 - [Real Estate](apps-catalog/real-estate.md) — 1 app: property management, leasing, billing, maintenance, tenant portal
 - [Rental](apps-catalog/rental.md) — 2 apps: equipment rental, car rental & fleet, deposits, serial-tracked hire, rental billing
-- [E-commerce](apps-catalog/ecommerce.md) — 4 apps: Shopify, WooCommerce sync, Shopify extensions
+- [E-commerce](apps-catalog/ecommerce.md) — 5 apps: Shopify, WooCommerce sync, Shopify extensions, Commera storefront
 - [Integrations](apps-catalog/integrations.md) — 27 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds, email orders, payment reminders, video conferencing, Telegram approvals aur alerts
-- [Localisations](apps-catalog/localisations.md) — 19 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing, Japan banking
-- [Developer Tools](apps-catalog/developer-tools.md) — 15 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator
-- [Productivity](apps-catalog/productivity.md) — 15 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links, package desk, floating Raven chat
+- [Localisations](apps-catalog/localisations.md) — 20 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing, Japan banking
+- [Developer Tools](apps-catalog/developer-tools.md) — 16 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator
+- [Productivity](apps-catalog/productivity.md) — 16 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links, package desk, floating Raven chat
 - [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)
 - [Themes](apps-catalog/themes.md) — 5 apps: modern ERPNext v16 Desk themes
 

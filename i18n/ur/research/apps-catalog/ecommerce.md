@@ -1,6 +1,6 @@
 # E-commerce — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 4 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 5 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Ecommerce Integrations — Shopify / Amazon / Unicommerce (official Frappe)
@@ -23,4 +23,7 @@
 - **Hum isay kaise istemal kar sakte hain:** purane v15 Shopify connector par chalne wale clients ko fix-up ke tor par offer karein jin ke refunds aur payouts books tak nahi pohanchte — naye Shopify clients standalone Aerele app par jayein.
 - **GitHub:** https://github.com/candemiralp/erpnext-ecommerce-integrations-shopify-extensions — `bench get-app https://github.com/candemiralp/erpnext-ecommerce-integrations-shopify-extensions` (under construction hai — har feature apni setting ke peeche, default off; nayi standalone Aerele Shopify app ke saath kaam NAHI karta)
 
----
+### Commera — ERPNext ke liye open-source storefront + merchant dashboard
+- **What/why:** ERPNext site ko mukammal online shop bana deta hai — do-zabaan EN/AR RTL-ready storefront (SEO, sitemap, llms.txt) aur Vue 3 merchant dashboard (orders, products/variants, analytics, theme editing); stock, pricing, tax aur accounting ka record ERPNext hi rehta hai. Payments: Razorpay, Stripe, Telr (GCC), Tabby BNPL (MENA), cash on delivery; shipping Shiprocket/AfterShip se. AGPL-3.0, 14 Dec 2026 ko naya, Frappe/ERPNext >=16 + Builder chahiye.
+- **Hum isay kaise istemal kar sakte hain:** retail/trading clients ke liye fixed-price "ERPNext + online shop" offer — ek hi catalogue, Shopify/WooCommerce ki reconciliation nahi; Gulf clients ke liye Arabic RTL + GCC payments, Pakistan ke liye COD. Pehle dev bench par demo banayein.
+- **GitHub:** https://github.com/callmevan1120/commera — `bench get-app https://github.com/callmevan1120/commera` (Builder installed hona chahiye; bilkul naya, 0 stars — quote se pehle test karein)

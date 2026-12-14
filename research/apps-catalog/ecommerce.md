@@ -1,6 +1,6 @@
 # E-commerce — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 4 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 5 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Ecommerce Integrations — Shopify / Amazon / Unicommerce (official Frappe)
@@ -23,4 +23,7 @@
 - **How we can use it:** offer it as a fix-up for clients still on the old v15 Shopify connector whose refunds and payouts never reach the books — new Shopify clients go on the standalone Aerele app instead.
 - **GitHub:** https://github.com/candemiralp/erpnext-ecommerce-integrations-shopify-extensions — `bench get-app https://github.com/candemiralp/erpnext-ecommerce-integrations-shopify-extensions` (under construction — each feature behind its own setting, off by default; does NOT work with the new standalone Aerele Shopify app)
 
----
+### Commera — open-source storefront + merchant dashboard for ERPNext
+- **What/why:** turns an ERPNext site into a complete online shop — bilingual EN/AR RTL-ready server-rendered storefront (SEO, sitemap, llms.txt) plus a Vue 3 merchant dashboard (orders, products/variants, analytics, theme editing); ERPNext stays the system of record for stock, pricing, tax and accounting. Payments: Razorpay, Stripe, Telr (GCC), Tabby BNPL (MENA), cash on delivery; shipping via Shiprocket/AfterShip. AGPL-3.0, brand-new 14 Dec 2026, needs Frappe/ERPNext >=16 + Builder.
+- **How we can use it:** a fixed-price "ERPNext + online shop" offer for retail/trading clients — one catalogue, no Shopify/WooCommerce reconciliation; Arabic RTL + GCC payments for Gulf clients, COD for Pakistan. Demo on a dev bench first.
+- **GitHub:** https://github.com/callmevan1120/commera — `bench get-app https://github.com/callmevan1120/commera` (needs Builder installed; brand-new, 0 stars — test before quoting)

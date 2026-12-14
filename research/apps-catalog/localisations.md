@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 19 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 20 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -99,3 +99,8 @@
 - **What/why:** FBR/PRAL Digital Invoicing (DI API v1.12) for ERPNext v15/v16 Sales + POS Invoices — Valid/Invalid/Failed status, FBR number + QR, Sandbox/Production/Offline Test simulator, auto-send or bulk manual send, 10-minute auto-retry, returns as Debit Note, full Pakistan tax structure (18%/17%, Further/Extra Tax, FED, withholding, provincial PRA/SRB/KPRA/BRA/ICT, 236G/236H) with FBR reports and print formats.
 - **How we can use it:** test in Offline Test mode this week, then add "FBR digital invoicing setup" as a fixed-price line in every Pakistan proposal instead of quoting custom development.
 - **GitHub:** https://github.com/greendigitize/green_einvoicing_fbr — `bench get-app https://github.com/greendigitize/green_einvoicing_fbr` (MIT; brand-new 13 Dec 2026, 0 stars — test Offline/Sandbox on a dev bench first, never untested against Production FBR)
+
+### Green E-Invoicing KSA — Saudi ZATCA Phase 1 + 2 for ERPNext
+- **What/why:** free MIT ZATCA (Fatoora) e-invoicing for ERPNext v15/v16 by the Green Digitize author (same suite as Green E-Invoicing FBR for Pakistan): Phase 1 QR, Phase 2 UBL 2.1 XML + hash chain + XAdES signature, B2B clearance and B2C reporting, credit/debit notes, Sales + POS Invoice, guided onboarding from the Company form with encrypted secrets, bilingual EN/AR A4 + 80mm print formats, VAT summary/status reports.
+- **How we can use it:** pitch Pakistan (FBR) + Saudi (ZATCA) e-invoicing as one NexTash compliance story for Gulf clients; validate against the ZATCA sandbox before promising compliance, with NBrain MENA as the comparison option.
+- **GitHub:** https://github.com/greendigitize/green_einvoicing_ksa — `bench get-app https://github.com/greendigitize/green_einvoicing_ksa.git` (brand-new 13 Dec 2026 — sandbox-test first)

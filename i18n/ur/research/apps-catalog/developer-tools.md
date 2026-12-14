@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 15 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 16 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -79,3 +79,8 @@
 - **What/why:** ERPNext & Frappe v15/v16 ke liye read-only auditor — 6 domains mein 24 controls (site_config permissions, developer_mode, leaked .sql/.env files, MariaDB/Redis binding, wildcard CORS, Administrator API-key misuse), Desk mein HTML security scorecard, printable board PDF aur optional bench CLI runner ke saath.
 - **Hum isay kaise istemal kar sakte hain:** Dec 2026 attack campaign ke baad har self-hosted NexTash client site par chalain aur scorecard PDF ko paid security-review deliverable ke tor par dein; read-only hai is liye production par safe hai.
 - **GitHub:** https://github.com/maxfuzion/frappe-sec-audit — `bench get-app https://github.com/maxfuzion/frappe-sec-audit` (MIT; brand-new 12 Dec 2026, 0 stars — pehle dev bench par test karein)
+
+### Dev Grab — AI coding agents ke liye Desk element ka context copy karein
+- **What/why:** Frappe Desk ke liye dev-only element grabber (sirf developer_mode on ho to active): Ctrl+Shift+X dabayein, kisi element par click karein to us ka route/doctype/docname/fieldname/label/section/tab/selector context copy ho jata hai, ya rectangle drag kar ke andar ki har cheez copy karein — AI coding agent ko bilkul pata chal jata hai ke aap kis field ki baat kar rahe hain, codebase search ki zaroorat nahi. MIT, 13 Dec 2026 ko naya.
+- **Hum isay kaise istemal kar sakte hain:** Irfaan ke dev bench par install karein aur client customizations mein form describe karne ke bajaye grabbed context AI pair-coding session mein paste karein. Sirf dev benches par, production par kabhi nahi.
+- **GitHub:** https://github.com/techountant/dev_grab — `bench get-app https://github.com/techountant/dev_grab`
