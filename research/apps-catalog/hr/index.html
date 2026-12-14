@@ -2924,6 +2924,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#dtk-finance-per-invoice-vat-expense-claims-with-clean-gl-lines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DTK Finance — per-invoice VAT expense claims with clean GL lines
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#travel-reimbursement-local-conveyance-claims-for-hrms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Travel Reimbursement — local conveyance claims for HRMS
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3521,6 +3543,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#dtk-finance-per-invoice-vat-expense-claims-with-clean-gl-lines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DTK Finance — per-invoice VAT expense claims with clean GL lines
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#travel-reimbursement-local-conveyance-claims-for-hrms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Travel Reimbursement — local conveyance claims for HRMS
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3556,7 +3600,7 @@
 
 <h1 id="hr-frappe-erpnext-apps">HR — Frappe / ERPNext Apps<a class="headerlink" href="#hr-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 6 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 8 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <p><strong>Baseline:</strong> <strong>Frappe HR / HRMS</strong> (official) — https://github.com/frappe/hrms, <code>bench get-app hrms</code> — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. <strong>How we can use it:</strong> sell HRMS as a standalone add-on to clients running ERPNext without HR; the ESS PWA at <code>/hrms</code> is a mobile attendance pitch for factories with shift workers.</p>
 <h3 id="discipline-hr-attendance-discipline-automated-payroll-penalties">Discipline HR — attendance discipline &amp; automated payroll penalties<a class="headerlink" href="#discipline-hr-attendance-discipline-automated-payroll-penalties" title="Permanent link">&para;</a></h3>
@@ -3596,6 +3640,18 @@
 <li><strong>GitHub:</strong> https://github.com/AbdulrahmanAloqayli-nss/hr_requests — <code>bench get-app https://github.com/AbdulrahmanAloqayli-nss/hr_requests</code> then <code>bench --site your-site install-app hr_requests</code> (MIT; brand-new, 0 stars — needs HRMS on the site; written for Frappe/ERPNext/HRMS v15; test on a dev bench first)</li>
 </ul>
 <hr />
+<h3 id="dtk-finance-per-invoice-vat-expense-claims-with-clean-gl-lines">DTK Finance — per-invoice VAT expense claims with clean GL lines<a class="headerlink" href="#dtk-finance-per-invoice-vat-expense-claims-with-clean-gl-lines" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> ERPNext / Frappe HR expense claims where each row is one invoice with its own VAT rate/amount (15% default), attachment and supplier VAT number. The Taxes and Charges table is rebuilt on every save; one VAT GL line per invoice on the Input VAT Account, each line remarked with that invoice's description (stock HRMS posts one line per account with a single remark); project rows post to Capital Work in Progress; GL Preview included. Works via Desk, HR mobile app, REST API or Data Import.</li>
+<li><strong>How we can use it:</strong> input-VAT recovery with per-invoice audit traceability for Saudi/UAE HRMS clients — test a multi-invoice claim (with a CWIP project row) on a v15 dev bench and keep screenshots for HRMS proposals.</li>
+<li><strong>GitHub:</strong> https://github.com/t1nk333r/dtk_finance — <code>bench get-app https://github.com/t1nk333r/dtk_finance</code> then <code>bench --site &lt;site&gt; install-app dtk_finance</code> (MIT; brand-new 14 Dec 2026, 0 stars — needs ERPNext + HRMS v15, v16 not yet claimed)</li>
+</ul>
+<h3 id="travel-reimbursement-local-conveyance-claims-for-hrms">Travel Reimbursement — local conveyance claims for HRMS<a class="headerlink" href="#travel-reimbursement-local-conveyance-claims-for-hrms" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> employees claim mileage (own car or two-wheeler) and actual fares (metro, rail, bus, auto, rickshaw, taxi, toll, parking); manager + Finance approval; reimbursement through standard ERPNext/HRMS documents. Per-km rates are effective-dated data (<code>Travel Rate Master</code>) with company/department overrides and a global fallback; the applied rate is copied onto each claim. No core files modified.</li>
+<li><strong>How we can use it:</strong> conveyance/mileage claims are a near-universal Pakistan/Gulf HR ask — set up a sample rate master (car/bike per-km) on the demo bench so HRMS prospects see their own policy working instead of a slide.</li>
+<li><strong>GitHub:</strong> https://github.com/Yaiphalemba/travel_reimbursement — <code>bench get-app https://github.com/Yaiphalemba/travel_reimbursement</code> then <code>bench --site &lt;site&gt; install-app travel_reimbursement</code> (MIT; brand-new 14 Dec 2026, 0 stars — evaluate on a dev bench first)</li>
+</ul>
 
 
 
