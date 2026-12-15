@@ -1,6 +1,6 @@
 # Localisations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 21 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 23 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Pakistan Localisation (official, ERPNext 15+)
@@ -109,3 +109,13 @@
 - **What/why:** UAE e-invoicing ke liye free MIT app, Peppol PINT AE format mein accredited service provider ke through: Sales Invoices aur credit notes bhejta hai (single, bulk, ya submit par auto), bhejne se pehle free check missing fields ke naam batata hai, har invoice par status rejection reasons ke saath (har 15 minute update), e-invoice PDF/compliance record, aur received e-invoices har ghante draft Purchase Invoices ban kar aati hain (kabhi auto-submit nahi). UAE VAT category mapping item/tax template par; ERPNext v15/v16.
 - **Hum isay kaise istemal kar sakte hain:** Pakistan FBR + Saudi ZATCA + UAE Peppol e-invoicing trio mukammal karta hai NexTash Gulf pitches ke liye; EmiraIT sandbox key le kar dev bench par send + receive test karein quote se pehle — live service plan paid hai, price mein shamil karein.
 - **GitHub:** https://github.com/emirait/uae-einvoice-erpnext — `bench get-app https://github.com/emirait/uae-einvoice-erpnext` phir `bench --site <site> install-app emirait_uae_einvoice` (MIT; bilkul naya 14 Dec 2026, 1 star — EmiraIT API key chahiye, pehle sandbox)
+
+### Tremol Fiscalization — Tremol TIMS fiscal-device integration (Kenya)
+- **Kya/kyun:** MIT app jo ERPNext v16 Sales Invoices ko ZFPLabServer service ke zariye Tremol TIMS fiscal devices se jodta hai; default disabled, Redis locks concurrent device commands rokte hain, scheduler Processing mein atki transactions ko Uncertain mark karta hai manual reconciliation ke liye; invoices, credit notes, cancellation aur device timeouts ki staging checklist shamil hai.
+- **Hum isay kaise istemal kar sakte hain:** Kenya TIMS ko NexTash compliance pitch mein shamil karein (Pakistan FBR + Saudi ZATCA + UAE Peppol + Kenya fiscal devices); physical-device staging ka time alag se quote karein aur Lab Server sirf trusted network par rakhein.
+- **GitHub:** https://github.com/pius-mn/tremol-fiscalization — `bench get-app https://github.com/pius-mn/tremol-fiscalization --branch version-16` (MIT; brand-new 14 Dec 2026, 0 stars — submit/cancel par synchronous hai, pehle asal device ke saath staging-test karein)
+
+### Japan Workplace — Japanese workplace practices Frappe v16 par
+- **Kya/kyun:** GPL-3.0 Lifegence app jo wo cheezein jodta hai jo stock Frappe/HR/Raven mein nahi hain: facility booking, date-sealed printouts ke saath ringi approval workflows, circulation aur surveys, bulletin board, group schedule, employee directory, whereabouts/phone memos, LINE clock-in aur receipt-photo expense claims — standard User/Employee/Company masters par; optional HR, Raven aur japan_hr_compliance.
+- **Hum isay kaise istemal kar sakte hain:** Japan-facing rollouts (subsidiaries, trading companies) ke liye haan keh sakte hain jahan ringi aur circulation sab se pehle check hote hain; forms aur approval rules validate karne ke liye Japanese-speaking champion chahiye.
+- **GitHub:** https://github.com/lifegence/japan_workplace — `bench get-app https://github.com/lifegence/japan_workplace` (GPL-3.0; brand-new 15 Dec 2026, 0 stars — Japanese-first UI/docs, Frappe/ERPNext v16)

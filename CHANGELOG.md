@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: shopify_integration (UnifyXperts) + tremol_fiscalization + japan_workplace (162 → 165)** — Shopify orders into ERPNext v16 with exact sales tax for TaxJar, tracking/stock/payouts opt-in (GPL-3.0; brand-new 14 Dec 2026) to E-commerce (5 → 6); Kenya Tremol TIMS fiscal-device integration (MIT; brand-new 14 Dec 2026) and Japanese workplace suite with ringi approvals/circulation/facility booking (GPL-3.0; brand-new 15 Dec 2026, Japanese-first) to Localisations (21 → 23).
+
 - **Apps catalog: uae-einvoice-erpnext + dtk_finance + travel_reimbursement (159 → 162)** — UAE Peppol PINT AE e-invoicing send + receive via EmiraIT (MIT; brand-new 14 Dec 2026, needs API key/sandbox) to Localisations (20 → 21); per-invoice VAT expense claims with clean GL lines + CWIP project rows (MIT; brand-new, ERPNext/HRMS v15) and local travel/conveyance reimbursement with effective-dated per-km rates (MIT; brand-new) to HR (6 → 8).
 
 - **Apps catalog: Commera + green_einvoicing_ksa + dev_grab (156 → 159)** — open-source ERPNext storefront + merchant dashboard, EN/AR RTL, Telr/Tabby/COD payments (AGPL-3.0; brand-new 14 Dec 2026, needs Builder) to E-commerce (4 → 5); Saudi ZATCA Phase 1+2 e-invoicing with guided onboarding (MIT; brand-new 13 Dec 2026) to Localisations (19 → 20); dev-only Desk element grabber copying field context for AI coding agents (MIT; brand-new 13 Dec 2026) to Developer tools (15 → 16).

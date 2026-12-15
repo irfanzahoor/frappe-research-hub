@@ -1,6 +1,6 @@
 # E-commerce — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 5 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 6 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Ecommerce Integrations — Shopify / Amazon / Unicommerce (official Frappe)
@@ -27,3 +27,8 @@
 - **What/why:** ERPNext site ko mukammal online shop bana deta hai — do-zabaan EN/AR RTL-ready storefront (SEO, sitemap, llms.txt) aur Vue 3 merchant dashboard (orders, products/variants, analytics, theme editing); stock, pricing, tax aur accounting ka record ERPNext hi rehta hai. Payments: Razorpay, Stripe, Telr (GCC), Tabby BNPL (MENA), cash on delivery; shipping Shiprocket/AfterShip se. AGPL-3.0, 14 Dec 2026 ko naya, Frappe/ERPNext >=16 + Builder chahiye.
 - **Hum isay kaise istemal kar sakte hain:** retail/trading clients ke liye fixed-price "ERPNext + online shop" offer — ek hi catalogue, Shopify/WooCommerce ki reconciliation nahi; Gulf clients ke liye Arabic RTL + GCC payments, Pakistan ke liye COD. Pehle dev bench par demo banayein.
 - **GitHub:** https://github.com/callmevan1120/commera — `bench get-app https://github.com/callmevan1120/commera` (Builder installed hona chahiye; bilkul naya, 0 stars — quote se pehle test karein)
+
+### Shopify Integration (UnifyXperts) — Shopify orders exact sales tax ke saath, TaxJar ke liye
+- **Kya/kyun:** ERPNext v16 app jahan har naya Shopify order submitted Sales Order ban jata hai aur Shopify ka exact charged tax copy hota hai (dobara calculate ya split nahi hota), POS orders ko serial numbers ke saath Delivery Note/Sales Invoice milta hai, aur baaki sab opt-in hai: shipment tracking wapas Shopify ko, Payment Entries, invoicing, payouts Journal Entries ke saath, stock sync, order-edit amendments, missing records auto-create, aur Frappe ki TaxJar Integration app ke saath TaxJar handling. Guided five-step store setup.
+- **Hum isay kaise istemal kar sakte hain:** US-facing Shopify sellers ke liye fixed-price "Shopify ERPNext ke andar, tax bilkul Shopify jaisa" offer — pehle sirf orders, phir tracking/stock/payouts phase two mein; pehle dev store par demo karein.
+- **GitHub:** https://github.com/UnifyXperts/Shopify_Integration — `bench get-app https://github.com/UnifyXperts/Shopify_Integration --branch version-16` (GPL-3.0; brand-new 14 Dec 2026, 0 stars — v16/Python 3.14, scheduler + Shopify Admin API token chahiye)
