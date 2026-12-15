@@ -3313,6 +3313,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#tremol-fiscalization-tremol-tims-fiscal-device-integration-kenya" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tremol Fiscalization — Tremol TIMS fiscal-device integration (Kenya)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#japan-workplace-japanese-workplace-practices-on-frappe-v16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Japan Workplace — Japanese workplace practices on Frappe v16
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3851,6 +3873,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#tremol-fiscalization-tremol-tims-fiscal-device-integration-kenya" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tremol Fiscalization — Tremol TIMS fiscal-device integration (Kenya)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#japan-workplace-japanese-workplace-practices-on-frappe-v16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Japan Workplace — Japanese workplace practices on Frappe v16
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3886,7 +3930,7 @@
 
 <h1 id="localisations-frappe-erpnext-apps">Localisations — Frappe / ERPNext Apps<a class="headerlink" href="#localisations-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 21 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 23 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="pakistan-localisation-official-erpnext-15">Pakistan Localisation (official, ERPNext 15+)<a class="headerlink" href="#pakistan-localisation-official-erpnext-15" title="Permanent link">&para;</a></h3>
 <ul>
@@ -4014,6 +4058,18 @@
 <li><strong>What/why:</strong> free MIT app for UAE e-invoicing in the Peppol PINT AE format via an accredited service provider: sends Sales Invoices and credit notes (single, bulk, or auto on submit), free pre-send check naming missing fields, status with rejection reasons on every invoice updated every 15 minutes, e-invoice PDF/compliance record, and received e-invoices arrive hourly as draft Purchase Invoices (never auto-submitted). UAE VAT category mapping per item/tax template; ERPNext v15/v16.</li>
 <li><strong>How we can use it:</strong> completes the Pakistan FBR + Saudi ZATCA + UAE Peppol e-invoicing trio for NexTash Gulf pitches; get an EmiraIT sandbox key and test send + receive on a dev bench before quoting — the live service plan is paid, price it in.</li>
 <li><strong>GitHub:</strong> https://github.com/emirait/uae-einvoice-erpnext — <code>bench get-app https://github.com/emirait/uae-einvoice-erpnext</code> then <code>bench --site &lt;site&gt; install-app emirait_uae_einvoice</code> (MIT; brand-new 14 Dec 2026, 1 star — needs EmiraIT API key, sandbox first)</li>
+</ul>
+<h3 id="tremol-fiscalization-tremol-tims-fiscal-device-integration-kenya">Tremol Fiscalization — Tremol TIMS fiscal-device integration (Kenya)<a class="headerlink" href="#tremol-fiscalization-tremol-tims-fiscal-device-integration-kenya" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> MIT app connecting ERPNext v16 Sales Invoices to Tremol TIMS fiscal devices via the ZFPLabServer service; disabled by default, Redis locks prevent concurrent device commands, scheduler flags transactions stuck in Processing as Uncertain for manual reconciliation; staging checklist for invoices, credit notes, cancellation and device timeouts.</li>
+<li><strong>How we can use it:</strong> add Kenya TIMS to the NexTash compliance pitch (Pakistan FBR + Saudi ZATCA + UAE Peppol + Kenya fiscal devices); quote physical-device staging time explicitly and keep the Lab Server on a trusted network only.</li>
+<li><strong>GitHub:</strong> https://github.com/pius-mn/tremol-fiscalization — <code>bench get-app https://github.com/pius-mn/tremol-fiscalization --branch version-16</code> (MIT; brand-new 14 Dec 2026, 0 stars — synchronous on submit/cancel, staging-test with the actual device first)</li>
+</ul>
+<h3 id="japan-workplace-japanese-workplace-practices-on-frappe-v16">Japan Workplace — Japanese workplace practices on Frappe v16<a class="headerlink" href="#japan-workplace-japanese-workplace-practices-on-frappe-v16" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> GPL-3.0 Lifegence app adding what stock Frappe/HR/Raven do not cover: facility booking, ringi approval workflows with date-sealed printouts, circulation and surveys, bulletin board, group schedule, employee directory, whereabouts/phone memos, LINE clock-in and receipt-photo expense claims — on standard User/Employee/Company masters; optional HR, Raven and japan_hr_compliance.</li>
+<li><strong>How we can use it:</strong> say yes to Japan-facing rollouts (subsidiaries, trading companies) where ringi and circulation are checked first; needs a Japanese-speaking champion to validate forms and approval rules.</li>
+<li><strong>GitHub:</strong> https://github.com/lifegence/japan_workplace — <code>bench get-app https://github.com/lifegence/japan_workplace</code> (GPL-3.0; brand-new 15 Dec 2026, 0 stars — Japanese-first UI/docs, Frappe/ERPNext v16)</li>
 </ul>
 
 
