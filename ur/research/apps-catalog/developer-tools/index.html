@@ -3286,6 +3286,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#go-live-migration-checker-go-live-se-pehle-erpnext-data-migration-ki-rehearsal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Go-Live Migration Checker — go-live se pehle ERPNext data migration ki rehearsal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#espresso-frappe_espresso-frappe-ke-liye-typed-document-helpers-aur-semgrep-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Espresso (frappe_espresso) — Frappe ke liye typed document helpers aur Semgrep rules
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3741,6 +3763,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#go-live-migration-checker-go-live-se-pehle-erpnext-data-migration-ki-rehearsal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Go-Live Migration Checker — go-live se pehle ERPNext data migration ki rehearsal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#espresso-frappe_espresso-frappe-ke-liye-typed-document-helpers-aur-semgrep-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Espresso (frappe_espresso) — Frappe ke liye typed document helpers aur Semgrep rules
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3776,7 +3820,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 16 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 18 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3874,6 +3918,18 @@
 <li><strong>What/why:</strong> Frappe Desk ke liye dev-only element grabber (sirf developer_mode on ho to active): Ctrl+Shift+X dabayein, kisi element par click karein to us ka route/doctype/docname/fieldname/label/section/tab/selector context copy ho jata hai, ya rectangle drag kar ke andar ki har cheez copy karein — AI coding agent ko bilkul pata chal jata hai ke aap kis field ki baat kar rahe hain, codebase search ki zaroorat nahi. MIT, 13 Dec 2026 ko naya.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> Irfaan ke dev bench par install karein aur client customizations mein form describe karne ke bajaye grabbed context AI pair-coding session mein paste karein. Sirf dev benches par, production par kabhi nahi.</li>
 <li><strong>GitHub:</strong> https://github.com/techountant/dev_grab — <code>bench get-app https://github.com/techountant/dev_grab</code></li>
+</ul>
+<h3 id="go-live-migration-checker-go-live-se-pehle-erpnext-data-migration-ki-rehearsal">Go-Live Migration Checker — go-live se pehle ERPNext data migration ki rehearsal<a class="headerlink" href="#go-live-migration-checker-go-live-se-pehle-erpnext-data-migration-ki-rehearsal" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> opening-data migration ek unit ki tarah: saat Excel files (customers, suppliers, items, unpaid invoices, opening stock, trial balance), data chhue baghair row-level error checks, poori rehearsal import jo purane system se line-by-line compare ho kar undo ho jati hai, aur asal import sirf pass honay par — saath mein printable sign-off sheet. English/Arabic headings.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> NexTash go-live checklist mein shamil karein — rehearsal karein, errors theek karein, asal import se pehle finance se sheet sign karwayein; ye sheet sales material bhi hai.</li>
+<li><strong>GitHub:</strong> https://github.com/Mernakhalil/migration_checker — <code>bench get-app https://github.com/Mernakhalil/migration_checker</code> (MIT; 15 Dec 2026 ko bilkul nayi, 0 stars, Frappe/ERPNext v16 — pehle staging par asal client files se rehearsal karein)</li>
+</ul>
+<h3 id="espresso-frappe_espresso-frappe-ke-liye-typed-document-helpers-aur-semgrep-rules">Espresso (frappe_espresso) — Frappe ke liye typed document helpers aur Semgrep rules<a class="headerlink" href="#espresso-frappe_espresso-frappe-ke-liye-typed-document-helpers-aur-semgrep-rules" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> <code>espresso.get_doc(Note, name)</code> controller class wapas deta hai taake mypy/editor ko har field maloom ho; type exporter field types aur Select enums controllers mein likhta hai; Semgrep rules untyped loaders aur risky calls pakarte hain; sendmail emails ko Communications ke tor par log karta hai. Koi DocType add nahi hota. Frappe 15/16, MariaDB/Postgres par tested.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> ek NexTash custom app par trial karein taake field typos client site par runtime ke bajaye editor/CI mein pakri jayein; theek rahe to standard app template ka hissa banayein.</li>
+<li><strong>GitHub:</strong> https://github.com/gaia-family/frappe_espresso — <code>bench get-app https://github.com/gaia-family/frappe_espresso --branch v0.2.0</code> (MIT; 15 Dec 2026 ko announce hui, 1.0 tak beta — version pin karein)</li>
 </ul>
 
 
