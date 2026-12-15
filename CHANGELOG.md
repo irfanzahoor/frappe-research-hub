@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: easypost_shipping + approval_matrix + migration_checker + frappe_espresso (165 → 169)** — EasyPost carrier rates/labels/tracking in ERPNext v16 (GPL-3.0; brand-new 15 Dec 2026, use instead of erpnext-shipping) to Integrations (27 → 28); amount-based multi-level approvals with stand-ins and Arabic RTL (MIT; brand-new 15 Dec 2026) to Productivity (15 → 16); go-live migration rehearsal checker with sign-off sheet (MIT; brand-new 15 Dec 2026) and Espresso typed document helpers + Semgrep rules (MIT; announced 15 Dec 2026, beta) to Developer tools (16 → 18).
+
 - **Apps catalog: shopify_integration (UnifyXperts) + tremol_fiscalization + japan_workplace (162 → 165)** — Shopify orders into ERPNext v16 with exact sales tax for TaxJar, tracking/stock/payouts opt-in (GPL-3.0; brand-new 14 Dec 2026) to E-commerce (5 → 6); Kenya Tremol TIMS fiscal-device integration (MIT; brand-new 14 Dec 2026) and Japanese workplace suite with ringi approvals/circulation/facility booking (GPL-3.0; brand-new 15 Dec 2026, Japanese-first) to Localisations (21 → 23).
 
 - **Apps catalog: uae-einvoice-erpnext + dtk_finance + travel_reimbursement (159 → 162)** — UAE Peppol PINT AE e-invoicing send + receive via EmiraIT (MIT; brand-new 14 Dec 2026, needs API key/sandbox) to Localisations (20 → 21); per-invoice VAT expense claims with clean GL lines + CWIP project rows (MIT; brand-new, ERPNext/HRMS v15) and local travel/conveyance reimbursement with effective-dated per-km rates (MIT; brand-new) to HR (6 → 8).

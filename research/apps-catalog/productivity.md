@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 15 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 16 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -79,3 +79,8 @@
 - **GitHub:** https://github.com/Amankumar022001/Floating_Raven — `bench get-app https://github.com/Amankumar022001/Floating_Raven` then `bench --site your-site install-app raven_chat` (MIT; brand-new, 2 stars — test on a dev bench first; needs Raven installed)
 
 ---
+
+### Approval Matrix — amount-based, multi-level approvals for ERPNext
+- **What/why:** approval rules by amount, company and department for any submittable document; submit blocked until required levels approve, approvals break if the document changes afterwards, separation of duties, dated stand-ins for leave, reminders, audit trail, Pending Approvals report, English + Arabic RTL.
+- **How we can use it:** standard answer to "PO above X needs manager, above Y needs finance" — rules a finance manager can edit instead of a Workflow state maze; demo with its built-in sample data.
+- **GitHub:** https://github.com/Mernakhalil/approval_matrix — `bench get-app https://github.com/Mernakhalil/approval_matrix` (MIT; brand-new 15 Dec 2026, 0 stars, Frappe/ERPNext v16 — pilot on one document type first, it blocks submit)

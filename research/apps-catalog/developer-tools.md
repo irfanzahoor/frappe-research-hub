@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 16 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 18 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -84,3 +84,13 @@
 - **What/why:** dev-only element grabber for Frappe Desk (active only with developer_mode on): Ctrl+Shift+X, click any element to copy its route/doctype/docname/fieldname/label/section/tab/selector context, or drag a rectangle to copy everything inside it — so an AI coding agent knows exactly which field you mean, no codebase search needed. MIT, brand-new 13 Dec 2026.
 - **How we can use it:** install on Irfaan's dev bench and paste grabbed context into AI pair-coding sessions for client customizations instead of describing forms in words. Dev benches only, never production.
 - **GitHub:** https://github.com/techountant/dev_grab — `bench get-app https://github.com/techountant/dev_grab`
+
+### Go-Live Migration Checker — rehearse an ERPNext data migration before go-live
+- **What/why:** opening-data migration as one unit: seven Excel files (customers, suppliers, items, unpaid invoices, opening stock, trial balance), row-level error checks without touching data, a full rehearsal import compared line-by-line with the old system then undone, and a real import only if it passes — plus a printable sign-off sheet. English/Arabic headings.
+- **How we can use it:** add it to the NexTash go-live checklist — rehearse, fix errors, get finance to sign the sheet before the real import; the sheet doubles as sales material.
+- **GitHub:** https://github.com/Mernakhalil/migration_checker — `bench get-app https://github.com/Mernakhalil/migration_checker` (MIT; brand-new 15 Dec 2026, 0 stars, Frappe/ERPNext v16 — rehearse on staging with real client files first)
+
+### Espresso (frappe_espresso) — typed document helpers and Semgrep rules for Frappe
+- **What/why:** `espresso.get_doc(Note, name)` returns the controller class so mypy/editor know every field; a type exporter writes field types and Select enums into controllers; Semgrep rules flag untyped loaders and risky calls; sendmail logs emails as Communications. No DocTypes added. Tested Frappe 15/16, MariaDB/Postgres.
+- **How we can use it:** trial on one NexTash custom app to catch field typos in editor/CI instead of at runtime on a client site; if it holds, make it part of the standard app template.
+- **GitHub:** https://github.com/gaia-family/frappe_espresso — `bench get-app https://github.com/gaia-family/frappe_espresso --branch v0.2.0` (MIT; announced 15 Dec 2026, beta until 1.0 — pin the version)

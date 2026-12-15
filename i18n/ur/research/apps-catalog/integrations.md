@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 27 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 28 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -138,3 +138,8 @@
 - **What/why:** Frappe/ERPNext v14/v15/v16 ke liye FCM HTTP v1 push — multiple Firebase projects (service-account JSON encrypted stored), device registry kisi bhi DocType se linked (Customer, Driver, Employee), user/role/group/device/topic targeting deduplication ke saath, bilingual EN/AR, deep links, scheduled/recurring sends, DocType event rules, dry-run mode aur invalid-token cleanup.
 - **Hum isay kaise istemal kar sakte hain:** NexTash ki har customer/driver/staff mobile app ke liye standard push layer, har project mein token/targeting plumbing dobara banane ke bajaye.
 - **GitHub:** https://github.com/Abdulrhman-Khaled/next_fcm — `bench get-app https://github.com/Abdulrhman-Khaled/next_fcm` (MIT; bilkul naya 13 Dec 2026, 0 stars, default branch `master` — pehle Firebase test project se dry-run mein test karein)
+
+### EasyPost Shipping — ERPNext mein EasyPost se carrier rates, labels aur tracking
+- **What/why:** UnifyXperts ki ERPNext v16 app: Shipment se tamam EasyPost carrier rates ek table mein, label khareedein, carrier + tracking Delivery Notes par wapas likha jata hai, har parcel ke liye ek label PDF, signed tracking webhook, tracking emails, Quotation/Sales Order par shipping estimates — har option opt-in hai.
+- **Hum isay kaise istemal kar sakte hain:** isi author ki Shopify Integration ke saath mila kar mukammal US e-commerce offer banayein — orders andar, labels bahar, tracking customer tak, sab ERPNext ke andar.
+- **GitHub:** https://github.com/UnifyXperts/EasyPost_Shipping — `bench get-app https://github.com/UnifyXperts/EasyPost_Shipping --branch version-16` (GPL-3.0; 15 Dec 2026 ko bilkul nayi, 0 stars — erpnext-shipping ke bajaye use karein, us ke saath nahi; pehle EasyPost test mode mein test karein)

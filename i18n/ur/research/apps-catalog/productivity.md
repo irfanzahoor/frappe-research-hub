@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 15 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 16 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -79,3 +79,8 @@
 - **GitHub:** https://github.com/Amankumar022001/Floating_Raven — `bench get-app https://github.com/Amankumar022001/Floating_Raven` phir `bench --site your-site install-app raven_chat` (MIT; bilkul naya hai, 2 stars — pehle dev bench par test karein; Raven install hona zaroori hai)
 
 ---
+
+### Approval Matrix — ERPNext ke liye amount-based, multi-level approvals
+- **What/why:** kisi bhi submittable document ke liye amount, company aur department ke hisaab se approval rules; jab tak required levels approve na karein submit block rehta hai, document baad mein change ho to approval khatam, separation of duties, chhutti ke liye dated stand-ins, reminders, audit trail, Pending Approvals report, English + Arabic RTL.
+- **Hum isay kaise istemal kar sakte hain:** "PO X se oopar manager, Y se oopar finance bhi" wali demand ka standard jawab — Workflow ki uljhan ke bajaye woh rules jo finance manager khud edit kar sake; built-in sample data se demo dein.
+- **GitHub:** https://github.com/Mernakhalil/approval_matrix — `bench get-app https://github.com/Mernakhalil/approval_matrix` (MIT; 15 Dec 2026 ko bilkul nayi, 0 stars, Frappe/ERPNext v16 — pehle ek document type par pilot karein, ye submit block karti hai)

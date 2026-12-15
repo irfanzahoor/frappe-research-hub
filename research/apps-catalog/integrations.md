@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 27 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 28 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -138,3 +138,8 @@
 - **What/why:** FCM HTTP v1 push for Frappe/ERPNext v14/v15/v16 — multiple Firebase projects (service-account JSON stored encrypted), device registry linked to any DocType (Customer, Driver, Employee), targeting by user/role/group/device/topic with deduplication, bilingual EN/AR, deep links, scheduled/recurring sends, DocType event rules, dry-run mode and invalid-token cleanup.
 - **How we can use it:** standard push layer for every customer/driver/staff mobile app NexTash builds on ERPNext, instead of rebuilding token/targeting plumbing per project.
 - **GitHub:** https://github.com/Abdulrhman-Khaled/next_fcm — `bench get-app https://github.com/Abdulrhman-Khaled/next_fcm` (MIT; brand-new 13 Dec 2026, 0 stars, default branch `master` — test with a Firebase test project in dry-run first)
+
+### EasyPost Shipping — carrier rates, labels and tracking in ERPNext via EasyPost
+- **What/why:** ERPNext v16 app by UnifyXperts: from a Shipment, fetch all EasyPost carrier rates in one table, buy the label, write carrier + tracking back to Delivery Notes, print one label PDF per parcel, signed tracking webhook, tracking emails, shipping estimates on Quotation/Sales Order — each option opt-in.
+- **How we can use it:** pair it with the same author's Shopify Integration for a complete US e-commerce offer — orders in, labels out, tracking to the customer, all inside ERPNext.
+- **GitHub:** https://github.com/UnifyXperts/EasyPost_Shipping — `bench get-app https://github.com/UnifyXperts/EasyPost_Shipping --branch version-16` (GPL-3.0; brand-new 15 Dec 2026, 0 stars — use instead of erpnext-shipping, not alongside it; test in EasyPost test mode first)
