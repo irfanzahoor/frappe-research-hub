@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 18 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 19 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -94,3 +94,8 @@
 - **What/why:** `espresso.get_doc(Note, name)` controller class wapas deta hai taake mypy/editor ko har field maloom ho; type exporter field types aur Select enums controllers mein likhta hai; Semgrep rules untyped loaders aur risky calls pakarte hain; sendmail emails ko Communications ke tor par log karta hai. Koi DocType add nahi hota. Frappe 15/16, MariaDB/Postgres par tested.
 - **Hum isay kaise istemal kar sakte hain:** ek NexTash custom app par trial karein taake field typos client site par runtime ke bajaye editor/CI mein pakri jayein; theek rahe to standard app template ka hissa banayein.
 - **GitHub:** https://github.com/gaia-family/frappe_espresso — `bench get-app https://github.com/gaia-family/frappe_espresso --branch v0.2.0` (MIT; 15 Dec 2026 ko announce hui, 1.0 tak beta — version pin karein)
+
+### Frappe Provisioning (frappe_provisioning) — Frappe apps ke liye configuration as code
+- **What/why:** site configuration ko Git mein rakhi JSON manifests mein declare karein, `provisioning plan` se preview dekhein, Frappe ki native APIs se apply karein, aur site par haath se ki gayi tabdeeli drift ke tor par pakrein. Custom Fields, Property Setters, documents, Single DocTypes aur child tables manage karta hai, resources ke darmiyan dependencies aur `default` / `managed` / `validate` policies ke saath. Installed app ya embedded Python library dono tarah chalta hai; Frappe v15/v16 par CI hai.
+- **Hum isay kaise istemal kar sakte hain:** NexTash ke standard custom fields/settings ek dafa manifest mein likhein, har nayi client site ke liye plan ka diff Git mein review karein, aur haath ki edits agli plan mein drift ban kar samne aayein, upgrade ke darmiyan surprise na banein.
+- **GitHub:** https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning — `bench get-app --branch v0.6.0 https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning` (Apache-2.0; 16 Dec 2026 ko announce hui, pre-1.0 — version pin karein, pehle dev/staging par pilot karein)

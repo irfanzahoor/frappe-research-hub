@@ -1,10 +1,10 @@
 ---
-description: "169 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
+description: "170 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
 ---
 
 # Frappe / ERPNext Apps Catalog
 
-> Every genuinely useful Frappe/ERPNext app found by global research up to 15 December 2026 — kept current from the daily Frappe/ERPNext updates, so newly verified apps are added here as they appear. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first; never promise a version you have not tested — entries marked "not stated" need a README check before proposing.
+> Every genuinely useful Frappe/ERPNext app found by global research up to 17 December 2026 — kept current from the daily Frappe/ERPNext updates, so newly verified apps are added here as they appear. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first; never promise a version you have not tested — entries marked "not stated" need a README check before proposing.
 >
 > **Already in [new-apps.md](https://github.com/irfanzahoor/frappe-updates/blob/main/new-apps.md) (not repeated here):** frappex-client, Vendalto, RedLine, Itemflow Community, Frappe Flow, Frappe Studio, Frappe Assistant Core, Raven v3, Orchestra AI, ChangAI, Zikpro AI Invoice OCR, Invoice OCR (free, Tesseract), Frappe Email Flow, DocStudio, VunaPOS, Lumen Restaurants, Auri PMS, Jarvis, mForm, Sales AI, Zikpro UK VAT, Tabadul, Compendium, ERPNext Sri Lankan Localisation, OHADA ERPNext Localisation.
 
@@ -25,7 +25,7 @@ description: "169 genuinely useful Frappe and ERPNext apps in 17 categories, eac
 - [E-commerce](apps-catalog/ecommerce.md) — 6 apps: Shopify, WooCommerce sync, Shopify extensions, Commera storefront, Shopify exact-tax/TaxJar
 - [Integrations](apps-catalog/integrations.md) — 28 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds, email orders, payment reminders, video conferencing, Telegram approvals & alerts, EasyPost shipping labels
 - [Localisations](apps-catalog/localisations.md) — 23 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing, Japan banking, Kenya Tremol TIMS, Japan workplace
-- [Developer tools](apps-catalog/developer-tools.md) — 18 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator, migration rehearsal checker, typed document helpers
+- [Developer tools](apps-catalog/developer-tools.md) — 19 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator, migration rehearsal checker, typed document helpers, configuration as code
 - [Productivity](apps-catalog/productivity.md) — 16 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links, package desk, floating Raven chat, amount-based approval matrix
 - [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)
 - [Themes](apps-catalog/themes.md) — 5 apps: modern ERPNext v16 Desk themes

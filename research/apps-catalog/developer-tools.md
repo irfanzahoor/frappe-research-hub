@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 18 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 19 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -94,3 +94,8 @@
 - **What/why:** `espresso.get_doc(Note, name)` returns the controller class so mypy/editor know every field; a type exporter writes field types and Select enums into controllers; Semgrep rules flag untyped loaders and risky calls; sendmail logs emails as Communications. No DocTypes added. Tested Frappe 15/16, MariaDB/Postgres.
 - **How we can use it:** trial on one NexTash custom app to catch field typos in editor/CI instead of at runtime on a client site; if it holds, make it part of the standard app template.
 - **GitHub:** https://github.com/gaia-family/frappe_espresso — `bench get-app https://github.com/gaia-family/frappe_espresso --branch v0.2.0` (MIT; announced 15 Dec 2026, beta until 1.0 — pin the version)
+
+### Frappe Provisioning (frappe_provisioning) — configuration as code for Frappe apps
+- **What/why:** declare site configuration in JSON manifests kept in Git, preview with `provisioning plan`, apply through Frappe's native APIs, and detect drift when a site changes by hand. Manages Custom Fields, Property Setters, documents, Single DocTypes and child tables, with dependencies between resources and `default` / `managed` / `validate` policies. Runs as an installed app or embedded Python library; CI on Frappe v15/v16.
+- **How we can use it:** write NexTash's standard custom fields/settings as a manifest once, review the plan diff in Git for every new client site, and let the next plan surface hand-edits as drift instead of finding them during an upgrade.
+- **GitHub:** https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning — `bench get-app --branch v0.6.0 https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning` (Apache-2.0; announced 16 Dec 2026, pre-1.0 — pin the version, pilot on dev/staging first)

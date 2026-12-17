@@ -1,5 +1,5 @@
 ---
-description: "17 categories mein 169 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
+description: "17 categories mein 170 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -25,7 +25,7 @@ description: "17 categories mein 169 waqai useful Frappe aur ERPNext apps — ha
 - [E-commerce](apps-catalog/ecommerce.md) — 6 apps: Shopify, WooCommerce sync, Shopify extensions, Commera storefront, Shopify exact-tax/TaxJar
 - [Integrations](apps-catalog/integrations.md) — 28 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds, email orders, payment reminders, video conferencing, Telegram approvals aur alerts, EasyPost shipping labels
 - [Localisations](apps-catalog/localisations.md) — 23 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing, Japan banking, Kenya Tremol TIMS, Japan workplace
-- [Developer Tools](apps-catalog/developer-tools.md) — 18 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator, migration rehearsal checker, typed document helpers
+- [Developer Tools](apps-catalog/developer-tools.md) — 19 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator, migration rehearsal checker, typed document helpers, configuration as code
 - [Productivity](apps-catalog/productivity.md) — 16 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links, package desk, floating Raven chat, amount-based approval matrix
 - [Healthcare](apps-catalog/healthcare.md) — 1 app: hospital information system (EHR, OPD/IPD, lab, pharmacy, billing)
 - [Themes](apps-catalog/themes.md) — 5 apps: modern ERPNext v16 Desk themes
