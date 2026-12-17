@@ -3308,6 +3308,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-provisioning-frappe_provisioning-configuration-as-code-for-frappe-apps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Provisioning (frappe_provisioning) — configuration as code for Frappe apps
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3785,6 +3796,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-provisioning-frappe_provisioning-configuration-as-code-for-frappe-apps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Provisioning (frappe_provisioning) — configuration as code for Frappe apps
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3820,7 +3842,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 18 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 19 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3930,6 +3952,12 @@
 <li><strong>What/why:</strong> <code>espresso.get_doc(Note, name)</code> returns the controller class so mypy/editor know every field; a type exporter writes field types and Select enums into controllers; Semgrep rules flag untyped loaders and risky calls; sendmail logs emails as Communications. No DocTypes added. Tested Frappe 15/16, MariaDB/Postgres.</li>
 <li><strong>How we can use it:</strong> trial on one NexTash custom app to catch field typos in editor/CI instead of at runtime on a client site; if it holds, make it part of the standard app template.</li>
 <li><strong>GitHub:</strong> https://github.com/gaia-family/frappe_espresso — <code>bench get-app https://github.com/gaia-family/frappe_espresso --branch v0.2.0</code> (MIT; announced 15 Dec 2026, beta until 1.0 — pin the version)</li>
+</ul>
+<h3 id="frappe-provisioning-frappe_provisioning-configuration-as-code-for-frappe-apps">Frappe Provisioning (frappe_provisioning) — configuration as code for Frappe apps<a class="headerlink" href="#frappe-provisioning-frappe_provisioning-configuration-as-code-for-frappe-apps" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> declare site configuration in JSON manifests kept in Git, preview with <code>provisioning plan</code>, apply through Frappe's native APIs, and detect drift when a site changes by hand. Manages Custom Fields, Property Setters, documents, Single DocTypes and child tables, with dependencies between resources and <code>default</code> / <code>managed</code> / <code>validate</code> policies. Runs as an installed app or embedded Python library; CI on Frappe v15/v16.</li>
+<li><strong>How we can use it:</strong> write NexTash's standard custom fields/settings as a manifest once, review the plan diff in Git for every new client site, and let the next plan surface hand-edits as drift instead of finding them during an upgrade.</li>
+<li><strong>GitHub:</strong> https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning — <code>bench get-app --branch v0.6.0 https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning</code> (Apache-2.0; announced 16 Dec 2026, pre-1.0 — pin the version, pilot on dev/staging first)</li>
 </ul>
 
 

@@ -3308,6 +3308,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-provisioning-frappe_provisioning-frappe-apps-ke-liye-configuration-as-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Provisioning (frappe_provisioning) — Frappe apps ke liye configuration as code
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3785,6 +3796,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-provisioning-frappe_provisioning-frappe-apps-ke-liye-configuration-as-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Provisioning (frappe_provisioning) — Frappe apps ke liye configuration as code
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3820,7 +3842,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 18 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 19 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3930,6 +3952,12 @@
 <li><strong>What/why:</strong> <code>espresso.get_doc(Note, name)</code> controller class wapas deta hai taake mypy/editor ko har field maloom ho; type exporter field types aur Select enums controllers mein likhta hai; Semgrep rules untyped loaders aur risky calls pakarte hain; sendmail emails ko Communications ke tor par log karta hai. Koi DocType add nahi hota. Frappe 15/16, MariaDB/Postgres par tested.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> ek NexTash custom app par trial karein taake field typos client site par runtime ke bajaye editor/CI mein pakri jayein; theek rahe to standard app template ka hissa banayein.</li>
 <li><strong>GitHub:</strong> https://github.com/gaia-family/frappe_espresso — <code>bench get-app https://github.com/gaia-family/frappe_espresso --branch v0.2.0</code> (MIT; 15 Dec 2026 ko announce hui, 1.0 tak beta — version pin karein)</li>
+</ul>
+<h3 id="frappe-provisioning-frappe_provisioning-frappe-apps-ke-liye-configuration-as-code">Frappe Provisioning (frappe_provisioning) — Frappe apps ke liye configuration as code<a class="headerlink" href="#frappe-provisioning-frappe_provisioning-frappe-apps-ke-liye-configuration-as-code" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> site configuration ko Git mein rakhi JSON manifests mein declare karein, <code>provisioning plan</code> se preview dekhein, Frappe ki native APIs se apply karein, aur site par haath se ki gayi tabdeeli drift ke tor par pakrein. Custom Fields, Property Setters, documents, Single DocTypes aur child tables manage karta hai, resources ke darmiyan dependencies aur <code>default</code> / <code>managed</code> / <code>validate</code> policies ke saath. Installed app ya embedded Python library dono tarah chalta hai; Frappe v15/v16 par CI hai.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> NexTash ke standard custom fields/settings ek dafa manifest mein likhein, har nayi client site ke liye plan ka diff Git mein review karein, aur haath ki edits agli plan mein drift ban kar samne aayein, upgrade ke darmiyan surprise na banein.</li>
+<li><strong>GitHub:</strong> https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning — <code>bench get-app --branch v0.6.0 https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning</code> (Apache-2.0; 16 Dec 2026 ko announce hui, pre-1.0 — version pin karein, pehle dev/staging par pilot karein)</li>
 </ul>
 
 
