@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: arabybot (170 → 171)** — WhatsApp template messages from any ERPNext/Frappe document with no-code Desk rules, invoice PDF links and due-date reminders (MIT; brand-new 23 Dec 2026, 0 stars; needs a paid ArabyBot account with Developer tools + Meta-approved templates) to Integrations (28 → 29).
+
 - **Apps catalog: frappe_provisioning (169 → 170)** — configuration as code for Frappe apps: JSON manifests in Git, plan/apply with drift detection for Custom Fields, Property Setters, documents, Singles and child tables (Apache-2.0; announced 16 Dec 2026, pre-1.0 v0.6.0 — pin the version) to Developer tools (18 → 19).
 
 - **Apps catalog: easypost_shipping + approval_matrix + migration_checker + frappe_espresso (165 → 169)** — EasyPost carrier rates/labels/tracking in ERPNext v16 (GPL-3.0; brand-new 15 Dec 2026, use instead of erpnext-shipping) to Integrations (27 → 28); amount-based multi-level approvals with stand-ins and Arabic RTL (MIT; brand-new 15 Dec 2026) to Productivity (15 → 16); go-live migration rehearsal checker with sign-off sheet (MIT; brand-new 15 Dec 2026) and Espresso typed document helpers + Semgrep rules (MIT; announced 15 Dec 2026, beta) to Developer tools (16 → 18).

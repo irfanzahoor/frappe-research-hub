@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 28 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 29 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -143,3 +143,8 @@
 - **What/why:** ERPNext v16 app by UnifyXperts: from a Shipment, fetch all EasyPost carrier rates in one table, buy the label, write carrier + tracking back to Delivery Notes, print one label PDF per parcel, signed tracking webhook, tracking emails, shipping estimates on Quotation/Sales Order — each option opt-in.
 - **How we can use it:** pair it with the same author's Shopify Integration for a complete US e-commerce offer — orders in, labels out, tracking to the customer, all inside ERPNext.
 - **GitHub:** https://github.com/UnifyXperts/EasyPost_Shipping — `bench get-app https://github.com/UnifyXperts/EasyPost_Shipping --branch version-16` (GPL-3.0; brand-new 15 Dec 2026, 0 stars — use instead of erpnext-shipping, not alongside it; test in EasyPost test mode first)
+
+### ArabyBot — WhatsApp template messages from any document, no code
+- **What/why:** MIT app (Frappe/ERPNext v15/v16) sending Meta-approved WhatsApp templates from any document — submitted invoice with PDF link, delivery shipped, payment received, due-date reminders — configured as Desk rules (document + moment + condition + `{field}` values), no code; per-message references stop double-sends and delivery/read/failure is logged.
+- **How we can use it:** offer WhatsApp invoice/payment reminders to Pakistani trading/distribution clients as setup + template approval instead of custom code per client; weigh against the official `frappe/whatsapp` route per client.
+- **GitHub:** https://github.com/arabybot/frappe-arabybot — `bench get-app https://github.com/arabybot/frappe-arabybot` (brand-new 23 Dec 2026, 0 stars; needs a paid ArabyBot account with Developer tools + Meta-approved templates; `{pdf_link}` is a share link anyone with the message can open until expiry — test on your own number first)

@@ -1,6 +1,6 @@
 # Integrations — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 28 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 29 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Frappe WhatsApp Suite — WhatsApp Business API + chat UI + chatbot (3 apps)
@@ -143,3 +143,8 @@
 - **What/why:** UnifyXperts ki ERPNext v16 app: Shipment se tamam EasyPost carrier rates ek table mein, label khareedein, carrier + tracking Delivery Notes par wapas likha jata hai, har parcel ke liye ek label PDF, signed tracking webhook, tracking emails, Quotation/Sales Order par shipping estimates — har option opt-in hai.
 - **Hum isay kaise istemal kar sakte hain:** isi author ki Shopify Integration ke saath mila kar mukammal US e-commerce offer banayein — orders andar, labels bahar, tracking customer tak, sab ERPNext ke andar.
 - **GitHub:** https://github.com/UnifyXperts/EasyPost_Shipping — `bench get-app https://github.com/UnifyXperts/EasyPost_Shipping --branch version-16` (GPL-3.0; 15 Dec 2026 ko bilkul nayi, 0 stars — erpnext-shipping ke bajaye use karein, us ke saath nahi; pehle EasyPost test mode mein test karein)
+
+### ArabyBot — kisi bhi document se WhatsApp template messages, bina code
+- **What/why:** MIT app (Frappe/ERPNext v15/v16) jo Meta-approved WhatsApp templates kisi bhi document se bhejti hai — submitted invoice PDF link ke saath, delivery shipped, payment received, due-date reminders — Desk rules se configure hoti hai (document + moment + condition + `{field}` values), code nahi likhna parta; har message ka apna reference hai taake dobara na jaye, aur delivery/read/failure log hota hai.
+- **How we can use it:** Pakistani trading/distribution clients ko WhatsApp invoice/payment reminders setup + template approval ke package ke tor par offer karein, har client ke liye custom code ki bajaye; official `frappe/whatsapp` route se compare kar ke client ke hisaab se chunein.
+- **GitHub:** https://github.com/arabybot/frappe-arabybot — `bench get-app https://github.com/arabybot/frappe-arabybot` (brand-new 23 Dec 2026, 0 stars; paid ArabyBot account with Developer tools + Meta-approved templates chahiye; `{pdf_link}` share link hai jo message walay ke paas expiry tak khulta hai — pehle apne number par test karein)

@@ -1,5 +1,5 @@
 ---
-description: "170 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
+description: "171 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -23,7 +23,7 @@ description: "170 genuinely useful Frappe and ERPNext apps in 17 categories, eac
 - [Real Estate](apps-catalog/real-estate.md) — 1 app: property management, leasing, billing, maintenance, tenant portal
 - [Rental](apps-catalog/rental.md) — 2 apps: equipment rental, car rental & fleet, deposits, serial-tracked hire, rental billing
 - [E-commerce](apps-catalog/ecommerce.md) — 6 apps: Shopify, WooCommerce sync, Shopify extensions, Commera storefront, Shopify exact-tax/TaxJar
-- [Integrations](apps-catalog/integrations.md) — 28 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds, email orders, payment reminders, video conferencing, Telegram approvals & alerts, EasyPost shipping labels
+- [Integrations](apps-catalog/integrations.md) — 29 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds, email orders, payment reminders, video conferencing, Telegram approvals & alerts, EasyPost shipping labels
 - [Localisations](apps-catalog/localisations.md) — 23 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing, Japan banking, Kenya Tremol TIMS, Japan workplace
 - [Developer tools](apps-catalog/developer-tools.md) — 19 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator, migration rehearsal checker, typed document helpers, configuration as code
 - [Productivity](apps-catalog/productivity.md) — 16 apps: LMS, Insights, Drive, Gameplan, Wiki, email flows, Builder, Cloud 2.0, contracts, booking links, package desk, floating Raven chat, amount-based approval matrix
