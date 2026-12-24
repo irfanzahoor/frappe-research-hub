@@ -1,6 +1,6 @@
 # E-commerce — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 6 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 7 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Ecommerce Integrations — Shopify / Amazon / Unicommerce (official Frappe)
@@ -32,3 +32,8 @@
 - **What/why:** ERPNext v16 app where each new Shopify order becomes a submitted Sales Order with the exact Shopify-charged tax copied (never recalculated or split), POS orders get Delivery Note/Sales Invoice with serial numbers, and everything else is opt-in: shipment tracking back to Shopify, Payment Entries, invoicing, payouts with Journal Entries, stock sync, order-edit amendments, auto-create missing records, TaxJar handling with Frappe's TaxJar Integration app. Guided five-step store setup.
 - **How we can use it:** a fixed-price "Shopify inside ERPNext, tax matching Shopify exactly" offer for US-facing Shopify sellers — orders-only first, tracking/stock/payouts as phase two; demo on a dev store first.
 - **GitHub:** https://github.com/UnifyXperts/Shopify_Integration — `bench get-app https://github.com/UnifyXperts/Shopify_Integration --branch version-16` (GPL-3.0; brand-new 14 Dec 2026, 0 stars — v16/Python 3.14, scheduler + Shopify Admin API token needed)
+
+### B2B/B2C Storefront (promo_theme) — retail + wholesale e-commerce on ERPNext Webshop
+- **What/why:** extends ERPNext/Webshop for businesses selling retail and bulk — B2C checkout plus B2B request-a-quote with tiered bulk discounts, Google Merchant Center feed, Product JSON-LD, GA4/Google Tag and Meta Pixel, captcha-protected quote/merchant APIs wired into CRM and Quotations.
+- **How we can use it:** offer trading/distribution clients one storefront for retail orders and wholesale quote requests, with payments/courier/tax swapped to local providers as a separate line item.
+- **GitHub:** https://github.com/ravi854/promo_theme — `bench get-app https://github.com/ravi854/promo_theme --branch version-16` (MIT; announced 24 Dec 2026, 0 stars, built for South Africa — Payfast/Bob Go/SARS VAT — test on a dev bench first)

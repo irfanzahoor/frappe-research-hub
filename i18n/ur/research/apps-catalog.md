@@ -1,5 +1,5 @@
 ---
-description: "17 categories mein 171 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
+description: "17 categories mein 174 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -18,11 +18,11 @@ description: "17 categories mein 171 waqai useful Frappe aur ERPNext apps — ha
 - [Finance](apps-catalog/finance.md) — 3 apps: customer payment recovery, receivables follow-up, asset depreciation report
 - [HR](apps-catalog/hr.md) — 8 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals, USB attendance import, overtime aur WFH requests, per-invoice VAT expense claims, travel/conveyance reimbursement (+ official HRMS)
 - [CRM aur Support](apps-catalog/crm-support.md) — 6 apps: WhatsApp, IndiaMART, Mautic, GitHub, commissions, RFM segmentation (+ official CRM/Helpdesk)
-- [Manufacturing](apps-catalog/manufacturing.md) — 9 apps: garments, gold, planning, agriculture, rebuilds, warehouse labels, phone stock companion, maintenance management (GMAO)
+- [Manufacturing](apps-catalog/manufacturing.md) — 10 apps: garments, gold, planning, agriculture, rebuilds, warehouse labels, phone stock companion, maintenance management (GMAO), automotive workshop & dealership
 - [Procurement](apps-catalog/procurement.md) — 1 app: supplier portal, RFQs par sealed bidding
 - [Real Estate](apps-catalog/real-estate.md) — 1 app: property management, leasing, billing, maintenance, tenant portal
-- [Rental](apps-catalog/rental.md) — 2 apps: equipment rental, car rental & fleet, deposits, serial-tracked hire, rental billing
-- [E-commerce](apps-catalog/ecommerce.md) — 6 apps: Shopify, WooCommerce sync, Shopify extensions, Commera storefront, Shopify exact-tax/TaxJar
+- [Rental](apps-catalog/rental.md) — 3 apps: equipment rental, car rental & fleet, deposits, serial-tracked hire, rental billing, fleet maintenance & 24/7 roadcall
+- [E-commerce](apps-catalog/ecommerce.md) — 7 apps: Shopify, WooCommerce sync, Shopify extensions, Commera storefront, Shopify exact-tax/TaxJar, B2B/B2C storefront with quote engine
 - [Integrations](apps-catalog/integrations.md) — 29 apps: WhatsApp, payments, shipping, SMS, Microsoft 365, banking, GoHighLevel, Shopify, Unicommerce, Tally, PostNL, Zoom, S3 storage, bank feeds, email orders, payment reminders, video conferencing, Telegram approvals aur alerts, EasyPost shipping labels
 - [Localisations](apps-catalog/localisations.md) — 23 apps: Pakistan, Saudi, UAE, Bahrain, Indonesia, Kenya, Sri Lanka, Europe, Arabic, Germany, MENA e-invoicing, Japan banking, Kenya Tremol TIMS, Japan workplace
 - [Developer Tools](apps-catalog/developer-tools.md) — 19 apps: print designer, VS Code, S3, Excel, imports, Docker, admin, API docs, reCAPTCHA, go-live/close readiness, OpenAPI + TypeScript generator, migration rehearsal checker, typed document helpers, configuration as code

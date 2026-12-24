@@ -1,6 +1,6 @@
 # Rental — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 2 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 3 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 Note: ERPNext core has no rental workflow of its own — these apps add hire/rental depth (deposits, serial-tracked stock out and back, damage/loss handling, rental billing).
@@ -16,3 +16,8 @@ Note: ERPNext core has no rental workflow of its own — these apps add hire/ren
 - **GitHub:** https://github.com/VORMELA-CORE/vormela_fleet — `bench get-app https://github.com/VORMELA-CORE/vormela_fleet --branch version-16` (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench first; README asks for Python 3.14)
 
 ---
+
+### Fleet & 24/7 Roadcall — fleet maintenance, spend control and breakdown dispatch
+- **What/why:** ERPNext v16 fleet app by A1ITS — 24/7 roadcall command center (contract check, depot ETA, job-card/tow-PO dispatch), zero-login driver SOS with GPS, offline pre-trip DVIR inspections auto-raising defect tickets, managed-maintenance triggers from km/month/GPS/fuel logs, spend-control limits with VMRS benchmarks, GPS tracker webhook and cost-per-km / vehicle P&L.
+- **How we can use it:** pitch transport/logistics clients a fleet package (maintenance intervals + breakdown response + cost-per-km) instead of custom development; pair with workshop_dealership for clients who run their own workshop.
+- **GitHub:** https://github.com/ravi854/fleet_roadcall — `bench get-app https://github.com/ravi854/fleet_roadcall --branch version-16` (MIT; announced 24 Dec 2026, 0 stars, Rand/VMRS SA defaults, GPS needs compatible trackers — test on a dev bench first)

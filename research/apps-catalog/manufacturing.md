@@ -1,6 +1,6 @@
 # Manufacturing — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 9 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 10 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 Note: ERPNext core already ships multi-level BOMs, work orders, job cards, Production Plan/MRP, subcontracting and quality inspection — these apps add industry or planning depth.
@@ -51,3 +51,8 @@ Note: ERPNext core already ships multi-level BOMs, work orders, job cards, Produ
 - **GitHub:** https://github.com/pibico/pibigmao — `bench get-app https://github.com/pibico/pibigmao --branch v15` then `bench --site your-site install-app pibigmao` (MIT; brand-new, 0 stars — test on a dev bench first; README is two lines and much of the repo is in Spanish; installs from the `v15` branch)
 
 ---
+
+### Workshop & Dealership ERP — automotive workshop, service bays, parts store and vehicle dealership
+- **What/why:** standalone ERPNext v16 automotive vertical by A1ITS — live workshop control board + shop-floor TV wallboard (pricing hidden), 16-point vehicle check-in/outgoing QC with PDF gate passes, WhatsApp quote-approval links, post-service CSI survey with low-score alerts and technician leaderboard, serialized parts warranty tracking and trade-in/deal jackets.
+- **How we can use it:** demo it to workshops/dealerships as a ready vertical instead of building job-card, inspection and quote-approval flows from scratch — quote the South-Africa-to-local adaptation (ID fields, VAT) as paid customisation.
+- **GitHub:** https://github.com/ravi854/workshop_dealership — `bench get-app https://github.com/ravi854/workshop_dealership --branch version-16` (MIT; announced 24 Dec 2026, 0 stars, SA defaults — test on a dev bench first)

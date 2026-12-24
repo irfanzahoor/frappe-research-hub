@@ -1,6 +1,6 @@
 # E-commerce — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 6 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 7 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### Ecommerce Integrations — Shopify / Amazon / Unicommerce (official Frappe)
@@ -32,3 +32,8 @@
 - **Kya/kyun:** ERPNext v16 app jahan har naya Shopify order submitted Sales Order ban jata hai aur Shopify ka exact charged tax copy hota hai (dobara calculate ya split nahi hota), POS orders ko serial numbers ke saath Delivery Note/Sales Invoice milta hai, aur baaki sab opt-in hai: shipment tracking wapas Shopify ko, Payment Entries, invoicing, payouts Journal Entries ke saath, stock sync, order-edit amendments, missing records auto-create, aur Frappe ki TaxJar Integration app ke saath TaxJar handling. Guided five-step store setup.
 - **Hum isay kaise istemal kar sakte hain:** US-facing Shopify sellers ke liye fixed-price "Shopify ERPNext ke andar, tax bilkul Shopify jaisa" offer — pehle sirf orders, phir tracking/stock/payouts phase two mein; pehle dev store par demo karein.
 - **GitHub:** https://github.com/UnifyXperts/Shopify_Integration — `bench get-app https://github.com/UnifyXperts/Shopify_Integration --branch version-16` (GPL-3.0; brand-new 14 Dec 2026, 0 stars — v16/Python 3.14, scheduler + Shopify Admin API token chahiye)
+
+### B2B/B2C Storefront (promo_theme) — ERPNext Webshop par retail + wholesale e-commerce
+- **Kya/kyun:** ERPNext/Webshop ko un businesses ke liye barhati hai jo retail aur bulk dono bechte hain — B2C checkout ke saath B2B request-a-quote tiered bulk discounts ke saath, Google Merchant Center feed, Product JSON-LD, GA4/Google Tag aur Meta Pixel, captcha-protected quote/merchant APIs jo CRM aur Quotations se judi hain.
+- **Hum isay kaise istemal kar sakte hain:** trading/distribution clients ko ek hi storefront dein retail orders aur wholesale quote requests ke liye, payments/courier/tax local providers se alag line item ke tor par badal kar.
+- **GitHub:** https://github.com/ravi854/promo_theme — `bench get-app https://github.com/ravi854/promo_theme --branch version-16` (MIT; 24 Dec 2026 announce hui, 0 stars, South Africa ke liye bani hai — Payfast/Bob Go/SARS VAT — pehle dev bench par test karein)

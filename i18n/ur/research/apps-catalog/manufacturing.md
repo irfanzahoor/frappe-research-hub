@@ -1,6 +1,6 @@
 # Manufacturing — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 9 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 10 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 Note: ERPNext core mein pehle se multi-level BOMs, work orders, job cards, Production Plan/MRP, subcontracting aur quality inspection hain — ye apps industry ya planning depth add karte hain.
@@ -51,3 +51,8 @@ Note: ERPNext core mein pehle se multi-level BOMs, work orders, job cards, Produ
 - **GitHub:** https://github.com/pibico/pibigmao — `bench get-app https://github.com/pibico/pibigmao --branch v15` phir `bench --site your-site install-app pibigmao` (MIT; bilkul naya hai, 0 stars — pehle dev bench par test karein; README sirf do lines hai aur repo ka bara hissa Spanish mein hai; `v15` branch se install hoti hai)
 
 ---
+
+### Workshop & Dealership ERP — automotive workshop, service bays, parts store aur vehicle dealership
+- **Kya/kyun:** A1ITS ki standalone ERPNext v16 automotive app — live workshop control board + shop-floor TV wallboard (pricing chhupi hui), 16-point vehicle check-in/outgoing QC PDF gate passes ke saath, WhatsApp quote-approval links, post-service CSI survey low-score alerts aur technician leaderboard ke saath, serialized parts warranty tracking aur trade-in/deal jackets.
+- **Hum isay kaise istemal kar sakte hain:** workshops/dealerships ko ready vertical demo dein bajaye job-card, inspection aur quote-approval flows scratch se banane ke — South Africa se local adaptation (ID fields, VAT) paid customisation ke tor par quote karein.
+- **GitHub:** https://github.com/ravi854/workshop_dealership — `bench get-app https://github.com/ravi854/workshop_dealership --branch version-16` (MIT; 24 Dec 2026 announce hui, 0 stars, SA defaults — pehle dev bench par test karein)

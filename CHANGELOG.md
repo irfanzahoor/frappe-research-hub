@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: workshop_dealership + fleet_roadcall + promo_theme (171 → 174)** — A1ITS automotive workshop/dealership ERP with TV wallboard, WhatsApp quote approval and CSI surveys (MIT; announced 24 Dec 2026, 0 stars, SA defaults) to Manufacturing (9 → 10); fleet maintenance, driver SOS/DVIR, spend control and cost-per-km (MIT; announced 24 Dec 2026, 0 stars) to Rental (2 → 3); B2B/B2C storefront with quote engine, Merchant feed and pixels on ERPNext Webshop (MIT; announced 24 Dec 2026, 0 stars, South Africa defaults) to E-commerce (6 → 7).
+
 - **Apps catalog: arabybot (170 → 171)** — WhatsApp template messages from any ERPNext/Frappe document with no-code Desk rules, invoice PDF links and due-date reminders (MIT; brand-new 23 Dec 2026, 0 stars; needs a paid ArabyBot account with Developer tools + Meta-approved templates) to Integrations (28 → 29).
 
 - **Apps catalog: frappe_provisioning (169 → 170)** — configuration as code for Frappe apps: JSON manifests in Git, plan/apply with drift detection for Custom Fields, Property Setters, documents, Singles and child tables (Apache-2.0; announced 16 Dec 2026, pre-1.0 v0.6.0 — pin the version) to Developer tools (18 → 19).
