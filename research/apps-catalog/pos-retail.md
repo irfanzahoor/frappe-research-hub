@@ -1,6 +1,6 @@
 # POS & Retail — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 13 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 14 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### POSNext — modern offline POS for ERPNext (Vue 3)
@@ -69,3 +69,8 @@
 - **What/why:** tap/chip/PIN payments in standard ERPNext v16 Desk POS via Helcim's Payment Hardware API (Smart Terminal / Card Reader Gen 3); each till is a Helcim Terminal row linked to a POS Profile, only the card portion goes to the reader, approval fills amount + Helcim transactionId as reference_no, decline/cancel leaves the invoice as a draft. v0.1.0, first store CAD.
 - **How we can use it:** for Canada/US retail clients who want tap-to-pay inside ERPNext POS instead of a separate card machine; also a reference pattern for quoting a local payment-terminal integration.
 - **GitHub:** https://github.com/LeoKogan/helcim_integration — `bench get-app https://github.com/LeoKogan/helcim_integration` (MIT; brand-new 12 Dec 2026, 0 stars, v0.1.0 — needs Helcim hardware/account, Canada/US only)
+
+### DayBox Adapter (daybox_adapter) — native desktop POS till for ERPNext v16
+- **What/why:** server-side Frappe app connecting the DayBox native desktop POS till (macOS today) to ERPNext v16 — sells, takes payments and closes shifts live against the site, sales landing as normal Sales Invoices and POS Opening/Closing Entries; one-click demo shop in the Mac app, same demo via Docker.
+- **How we can use it:** demo it to retail clients who find the browser POS heavy on counter hardware — native till, standard ERPNext documents, no parallel sales ledger; pilot one counter on staging first.
+- **GitHub:** https://github.com/tridz-dev/daybox_adapter — `bench get-app https://github.com/tridz-dev/daybox_adapter` (GPL-3.0; brand-new 27 Dec 2026, 0 stars; till is macOS-only today and a separate download; Frappe Cloud custom apps need a private bench)

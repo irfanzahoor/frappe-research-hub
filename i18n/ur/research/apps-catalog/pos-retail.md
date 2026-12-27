@@ -1,6 +1,6 @@
 # POS & Retail — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 13 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 14 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### POSNext — modern offline POS for ERPNext (Vue 3)
@@ -69,3 +69,8 @@
 - **What/why:** standard ERPNext v16 Desk POS mein Helcim Payment Hardware API (Smart Terminal / Card Reader Gen 3) se tap/chip/PIN payments; har till ek Helcim Terminal row hai jo POS Profile se linked hai, sirf card wala hissa reader ko jata hai, approval par amount + Helcim transactionId reference_no mein bhar jata hai, decline/cancel par invoice draft reh jati hai. v0.1.0, pehli store CAD.
 - **Hum isay kaise istemal kar sakte hain:** Canada/US retail clients ke liye jo alag card machine ke bajaye ERPNext POS ke andar tap-to-pay chahte hain; local payment-terminal integration quote karne ke liye reference pattern bhi hai.
 - **GitHub:** https://github.com/LeoKogan/helcim_integration — `bench get-app https://github.com/LeoKogan/helcim_integration` (MIT; brand-new 12 Dec 2026, 0 stars, v0.1.0 — Helcim hardware/account chahiye, sirf Canada/US)
+
+### DayBox Adapter (daybox_adapter) — ERPNext v16 ke liye native desktop POS till
+- **What/why:** server-side Frappe app jo DayBox native desktop POS till (aaj macOS) ko ERPNext v16 se jodti hai — site ke against live sale, payment aur shift close hota hai, aur sales normal Sales Invoices aur POS Opening/Closing Entries ban kar aati hain; Mac app mein one-click demo shop, wahi demo Docker se bhi chalta hai.
+- **Hum isay kaise istemal kar sakte hain:** un retail clients ko demo dein jinhein browser POS counter hardware par bhari lagta hai — native till, standard ERPNext documents, koi parallel sales ledger nahi; pehle staging par ek counter pilot karein.
+- **GitHub:** https://github.com/tridz-dev/daybox_adapter — `bench get-app https://github.com/tridz-dev/daybox_adapter` (GPL-3.0; bilkul nayi 27 Dec 2026, 0 stars; till aaj sirf macOS hai aur alag download hai; Frappe Cloud custom apps ke liye private bench chahiye)
