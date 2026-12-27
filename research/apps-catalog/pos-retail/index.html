@@ -2917,6 +2917,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#daybox-adapter-daybox_adapter-native-desktop-pos-till-for-erpnext-v16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DayBox Adapter (daybox_adapter) — native desktop POS till for ERPNext v16
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3675,6 +3686,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#daybox-adapter-daybox_adapter-native-desktop-pos-till-for-erpnext-v16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DayBox Adapter (daybox_adapter) — native desktop POS till for ERPNext v16
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3710,7 +3732,7 @@
 
 <h1 id="pos-retail-frappe-erpnext-apps">POS &amp; Retail — Frappe / ERPNext Apps<a class="headerlink" href="#pos-retail-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 13 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 14 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="posnext-modern-offline-pos-for-erpnext-vue-3">POSNext — modern offline POS for ERPNext (Vue 3)<a class="headerlink" href="#posnext-modern-offline-pos-for-erpnext-vue-3" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3790,6 +3812,12 @@
 <li><strong>What/why:</strong> tap/chip/PIN payments in standard ERPNext v16 Desk POS via Helcim's Payment Hardware API (Smart Terminal / Card Reader Gen 3); each till is a Helcim Terminal row linked to a POS Profile, only the card portion goes to the reader, approval fills amount + Helcim transactionId as reference_no, decline/cancel leaves the invoice as a draft. v0.1.0, first store CAD.</li>
 <li><strong>How we can use it:</strong> for Canada/US retail clients who want tap-to-pay inside ERPNext POS instead of a separate card machine; also a reference pattern for quoting a local payment-terminal integration.</li>
 <li><strong>GitHub:</strong> https://github.com/LeoKogan/helcim_integration — <code>bench get-app https://github.com/LeoKogan/helcim_integration</code> (MIT; brand-new 12 Dec 2026, 0 stars, v0.1.0 — needs Helcim hardware/account, Canada/US only)</li>
+</ul>
+<h3 id="daybox-adapter-daybox_adapter-native-desktop-pos-till-for-erpnext-v16">DayBox Adapter (daybox_adapter) — native desktop POS till for ERPNext v16<a class="headerlink" href="#daybox-adapter-daybox_adapter-native-desktop-pos-till-for-erpnext-v16" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> server-side Frappe app connecting the DayBox native desktop POS till (macOS today) to ERPNext v16 — sells, takes payments and closes shifts live against the site, sales landing as normal Sales Invoices and POS Opening/Closing Entries; one-click demo shop in the Mac app, same demo via Docker.</li>
+<li><strong>How we can use it:</strong> demo it to retail clients who find the browser POS heavy on counter hardware — native till, standard ERPNext documents, no parallel sales ledger; pilot one counter on staging first.</li>
+<li><strong>GitHub:</strong> https://github.com/tridz-dev/daybox_adapter — <code>bench get-app https://github.com/tridz-dev/daybox_adapter</code> (GPL-3.0; brand-new 27 Dec 2026, 0 stars; till is macOS-only today and a separate download; Frappe Cloud custom apps need a private bench)</li>
 </ul>
 
 
