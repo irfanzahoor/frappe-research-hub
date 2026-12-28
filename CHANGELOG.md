@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: watchtower (175 → 176)** — Frappe Watchtower live intrusion alerts (new admin/API key/Server Script/2FA-off, Critical escalation when two or more risky changes land within 60 minutes), daily 17-check security score, stored-secrets rotation tracking via salted fingerprints and Frappe Cloud "Report to Frappe" drafter (MIT; brand-new v0.1.0 announced 28 Dec 2026 after the 23 Dec Frappe Cloud incident, single author, not Frappe-endorsed, Frappe v16 only — review source, staging first) to Developer tools (19 → 20).
+
 - **Apps catalog: daybox_adapter (174 → 175)** — native desktop POS till (macOS today) for ERPNext v16, sales as standard Sales Invoices + POS Opening/Closing Entries, one-click/Docker demo shop (GPL-3.0; brand-new 27 Dec 2026, 0 stars; till is a separate download, Frappe Cloud needs a private bench) to POS & Retail (13 → 14).
 
 - **Apps catalog: workshop_dealership + fleet_roadcall + promo_theme (171 → 174)** — A1ITS automotive workshop/dealership ERP with TV wallboard, WhatsApp quote approval and CSI surveys (MIT; announced 24 Dec 2026, 0 stars, SA defaults) to Manufacturing (9 → 10); fleet maintenance, driver SOS/DVIR, spend control and cost-per-km (MIT; announced 24 Dec 2026, 0 stars) to Rental (2 → 3); B2B/B2C storefront with quote engine, Merchant feed and pixels on ERPNext Webshop (MIT; announced 24 Dec 2026, 0 stars, South Africa defaults) to E-commerce (6 → 7).

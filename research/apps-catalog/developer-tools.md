@@ -1,6 +1,6 @@
 # Developer tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 19 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 20 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Print Designer — drag-and-drop print format designer (frappe v14/v15 only)
@@ -99,3 +99,8 @@
 - **What/why:** declare site configuration in JSON manifests kept in Git, preview with `provisioning plan`, apply through Frappe's native APIs, and detect drift when a site changes by hand. Manages Custom Fields, Property Setters, documents, Single DocTypes and child tables, with dependencies between resources and `default` / `managed` / `validate` policies. Runs as an installed app or embedded Python library; CI on Frappe v15/v16.
 - **How we can use it:** write NexTash's standard custom fields/settings as a manifest once, review the plan diff in Git for every new client site, and let the next plan surface hand-edits as drift instead of finding them during an upgrade.
 - **GitHub:** https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning — `bench get-app --branch v0.6.0 https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning` (Apache-2.0; announced 16 Dec 2026, pre-1.0 — pin the version, pilot on dev/staging first)
+
+### Frappe Watchtower (watchtower) — live intrusion alerts and daily security score
+- **What/why:** runs inside a Frappe v16 site (Cloud or self-hosted) and alerts System Managers in the desk and by email/Slack/Telegram the moment risky changes happen — new admin/privileged role, new API key, Server/Client Scripts, 2FA off, weakened settings, webhooks/OAuth/LDAP, bulk deletions, password guessing, new-IP admin logins; two or more different ones within 60 minutes raise one Critical "possible attack in progress" alert. Daily 17-check security score with fix links, `/watchtower` dashboard, stored-secrets rotation tracking via salted fingerprints (values never stored/shown/sent), Frappe Cloud "Report to Frappe" ticket drafter.
+- **How we can use it:** after the 23 Dec 2026 Frappe Cloud incident, trial v0.1.0 on a NexTash v16 staging site (create a test API key + Server Script, confirm alerts fire), then offer it as the monitoring layer of the client security-hardening package — live warning within minutes plus proof of when each secret was last rotated.
+- **GitHub:** https://github.com/skyasir/watchtower — `bench get-app https://github.com/skyasir/watchtower --branch v0.1.0` (MIT; brand-new v0.1.0 announced 28 Dec 2026, single author, not made/endorsed by Frappe, Frappe v16 only — it decrypts stored Password fields to fingerprint them, so review the source and test on staging first; not a replacement for Frappe's rotation checklist)
