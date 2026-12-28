@@ -3319,6 +3319,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-watchtower-watchtower-live-intrusion-alerts-and-daily-security-score" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Watchtower (watchtower) — live intrusion alerts and daily security score
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3807,6 +3818,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-watchtower-watchtower-live-intrusion-alerts-and-daily-security-score" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Watchtower (watchtower) — live intrusion alerts and daily security score
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3842,7 +3864,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 19 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 20 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3958,6 +3980,12 @@
 <li><strong>What/why:</strong> declare site configuration in JSON manifests kept in Git, preview with <code>provisioning plan</code>, apply through Frappe's native APIs, and detect drift when a site changes by hand. Manages Custom Fields, Property Setters, documents, Single DocTypes and child tables, with dependencies between resources and <code>default</code> / <code>managed</code> / <code>validate</code> policies. Runs as an installed app or embedded Python library; CI on Frappe v15/v16.</li>
 <li><strong>How we can use it:</strong> write NexTash's standard custom fields/settings as a manifest once, review the plan diff in Git for every new client site, and let the next plan surface hand-edits as drift instead of finding them during an upgrade.</li>
 <li><strong>GitHub:</strong> https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning — <code>bench get-app --branch v0.6.0 https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning</code> (Apache-2.0; announced 16 Dec 2026, pre-1.0 — pin the version, pilot on dev/staging first)</li>
+</ul>
+<h3 id="frappe-watchtower-watchtower-live-intrusion-alerts-and-daily-security-score">Frappe Watchtower (watchtower) — live intrusion alerts and daily security score<a class="headerlink" href="#frappe-watchtower-watchtower-live-intrusion-alerts-and-daily-security-score" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> runs inside a Frappe v16 site (Cloud or self-hosted) and alerts System Managers in the desk and by email/Slack/Telegram the moment risky changes happen — new admin/privileged role, new API key, Server/Client Scripts, 2FA off, weakened settings, webhooks/OAuth/LDAP, bulk deletions, password guessing, new-IP admin logins; two or more different ones within 60 minutes raise one Critical "possible attack in progress" alert. Daily 17-check security score with fix links, <code>/watchtower</code> dashboard, stored-secrets rotation tracking via salted fingerprints (values never stored/shown/sent), Frappe Cloud "Report to Frappe" ticket drafter.</li>
+<li><strong>How we can use it:</strong> after the 23 Dec 2026 Frappe Cloud incident, trial v0.1.0 on a NexTash v16 staging site (create a test API key + Server Script, confirm alerts fire), then offer it as the monitoring layer of the client security-hardening package — live warning within minutes plus proof of when each secret was last rotated.</li>
+<li><strong>GitHub:</strong> https://github.com/skyasir/watchtower — <code>bench get-app https://github.com/skyasir/watchtower --branch v0.1.0</code> (MIT; brand-new v0.1.0 announced 28 Dec 2026, single author, not made/endorsed by Frappe, Frappe v16 only — it decrypts stored Password fields to fingerprint them, so review the source and test on staging first; not a replacement for Frappe's rotation checklist)</li>
 </ul>
 
 

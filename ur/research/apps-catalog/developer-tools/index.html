@@ -3319,6 +3319,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-watchtower-watchtower-live-intrusion-alerts-aur-rozana-security-score" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Watchtower (watchtower) — live intrusion alerts aur rozana security score
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3807,6 +3818,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#frappe-watchtower-watchtower-live-intrusion-alerts-aur-rozana-security-score" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frappe Watchtower (watchtower) — live intrusion alerts aur rozana security score
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3842,7 +3864,7 @@
 
 <h1 id="developer-tools-frappe-erpnext-apps">Developer tools — Frappe / ERPNext Apps<a class="headerlink" href="#developer-tools-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 19 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 20 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida deta hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only">Print Designer — drag-and-drop print format designer (frappe v14/v15 only)<a class="headerlink" href="#print-designer-drag-and-drop-print-format-designer-frappe-v14v15-only" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3958,6 +3980,12 @@
 <li><strong>What/why:</strong> site configuration ko Git mein rakhi JSON manifests mein declare karein, <code>provisioning plan</code> se preview dekhein, Frappe ki native APIs se apply karein, aur site par haath se ki gayi tabdeeli drift ke tor par pakrein. Custom Fields, Property Setters, documents, Single DocTypes aur child tables manage karta hai, resources ke darmiyan dependencies aur <code>default</code> / <code>managed</code> / <code>validate</code> policies ke saath. Installed app ya embedded Python library dono tarah chalta hai; Frappe v15/v16 par CI hai.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> NexTash ke standard custom fields/settings ek dafa manifest mein likhein, har nayi client site ke liye plan ka diff Git mein review karein, aur haath ki edits agli plan mein drift ban kar samne aayein, upgrade ke darmiyan surprise na banein.</li>
 <li><strong>GitHub:</strong> https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning — <code>bench get-app --branch v0.6.0 https://github.com/DEV-ASSESSORIA-TECH/frappe-provisioning</code> (Apache-2.0; 16 Dec 2026 ko announce hui, pre-1.0 — version pin karein, pehle dev/staging par pilot karein)</li>
+</ul>
+<h3 id="frappe-watchtower-watchtower-live-intrusion-alerts-aur-rozana-security-score">Frappe Watchtower (watchtower) — live intrusion alerts aur rozana security score<a class="headerlink" href="#frappe-watchtower-watchtower-live-intrusion-alerts-aur-rozana-security-score" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> Frappe v16 site ke andar chalta hai (Cloud ya self-hosted) aur jese hi koi risky tabdeeli ho — naya admin/privileged role, nayi API key, Server/Client Scripts, 2FA band, settings kamzor, webhooks/OAuth/LDAP, bulk deletions, password guessing, naye IP se admin login — System Managers ko desk mein aur email/Slack/Telegram par foran alert bhejta hai; 60 minute ke andar do ya zyada mukhtalif risky tabdeeliyan ek Critical "possible attack in progress" alert banati hain. Rozana 17-check security score fix links ke saath, <code>/watchtower</code> dashboard, stored secrets ki rotation tracking salted fingerprints se (values kabhi store/show/send nahi hotin), aur Frappe Cloud par "Report to Frappe" ticket drafter.</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> 23 Dec 2026 ke Frappe Cloud incident ke baad v0.1.0 ko NexTash ki v16 staging site par trial karein (test API key + Server Script bana kar alerts confirm karein), phir isay client security-hardening package ki monitoring layer bana kar offer karein — minutes ke andar live warning aur har secret ki aakhri rotation ka saboot.</li>
+<li><strong>GitHub:</strong> https://github.com/skyasir/watchtower — <code>bench get-app https://github.com/skyasir/watchtower --branch v0.1.0</code> (MIT; bilkul nayi v0.1.0, 28 Dec 2026 ko announce hui, single author, Frappe ki banayi/endorsed nahi, sirf Frappe v16 — fingerprint ke liye stored Password fields decrypt karta hai, is liye pehle source review karein aur staging par test karein; Frappe ki rotation checklist ka badal nahi hai)</li>
 </ul>
 
 
