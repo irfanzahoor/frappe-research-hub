@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: procureawesome (176 → 177)** — one keyboard-driven purchasing screen for ERPNext v16 (Purchase Order/Receipt/Invoice, Procurement Profile, per-row trade discount/GST/advance tax/special discount following Pakistan retail practice, last rates + gross profit while entering, optional sale/MRP price update; GPL-3.0, announced 28 Dec 2026, early release, no returns/batch/serial/landed costs yet — test site first) to Procurement (1 → 2).
+
 - **Apps catalog: watchtower (175 → 176)** — Frappe Watchtower live intrusion alerts (new admin/API key/Server Script/2FA-off, Critical escalation when two or more risky changes land within 60 minutes), daily 17-check security score, stored-secrets rotation tracking via salted fingerprints and Frappe Cloud "Report to Frappe" drafter (MIT; brand-new v0.1.0 announced 28 Dec 2026 after the 23 Dec Frappe Cloud incident, single author, not Frappe-endorsed, Frappe v16 only — review source, staging first) to Developer tools (19 → 20).
 
 - **Apps catalog: daybox_adapter (174 → 175)** — native desktop POS till (macOS today) for ERPNext v16, sales as standard Sales Invoices + POS Opening/Closing Entries, one-click/Docker demo shop (GPL-3.0; brand-new 27 Dec 2026, 0 stars; till is a separate download, Frappe Cloud needs a private bench) to POS & Retail (13 → 14).
@@ -103,6 +105,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
   shows the new colours.
 
 ### Added
+
+- **Apps catalog: procureawesome (176 → 177)** — one keyboard-driven purchasing screen for ERPNext v16 (Purchase Order/Receipt/Invoice, Procurement Profile, per-row trade discount/GST/advance tax/special discount following Pakistan retail practice, last rates + gross profit while entering, optional sale/MRP price update; GPL-3.0, announced 28 Dec 2026, early release, no returns/batch/serial/landed costs yet — test site first) to Procurement (1 → 2).
 
 - **Apps catalog: frappe_agent_guard (144 → 145)** — a governance layer over Frappe v16's built-in MCP server: Agent Profile per agent user, per-DocType Allow / Require Approval / Deny policy, Monitor then Enforce modes, immutable Agent Action Log (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first) to AI tools (22 → 23).
 
@@ -309,6 +313,8 @@ ERPNext implementation using only this hub plus the linked skills repo.
 
 ### Added
 
+- **Apps catalog: procureawesome (176 → 177)** — one keyboard-driven purchasing screen for ERPNext v16 (Purchase Order/Receipt/Invoice, Procurement Profile, per-row trade discount/GST/advance tax/special discount following Pakistan retail practice, last rates + gross profit while entering, optional sale/MRP price update; GPL-3.0, announced 28 Dec 2026, early release, no returns/batch/serial/landed costs yet — test site first) to Procurement (1 → 2).
+
 - **Apps catalog: frappe_agent_guard (144 → 145)** — a governance layer over Frappe v16's built-in MCP server: Agent Profile per agent user, per-DocType Allow / Require Approval / Deny policy, Monitor then Enforce modes, immutable Agent Action Log (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first) to AI tools (22 → 23).
 
 - **Learn: Frappe Framework — Level 4 (5 lessons)**
@@ -341,6 +347,8 @@ ERPNext implementation using only this hub plus the linked skills repo.
 ## v0.2.0-beta — 2026-11-26
 
 ### Added
+
+- **Apps catalog: procureawesome (176 → 177)** — one keyboard-driven purchasing screen for ERPNext v16 (Purchase Order/Receipt/Invoice, Procurement Profile, per-row trade discount/GST/advance tax/special discount following Pakistan retail practice, last rates + gross profit while entering, optional sale/MRP price update; GPL-3.0, announced 28 Dec 2026, early release, no returns/batch/serial/landed costs yet — test site first) to Procurement (1 → 2).
 
 - **Apps catalog: frappe_agent_guard (144 → 145)** — a governance layer over Frappe v16's built-in MCP server: Agent Profile per agent user, per-DocType Allow / Require Approval / Deny policy, Monitor then Enforce modes, immutable Agent Action Log (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first) to AI tools (22 → 23).
 
@@ -412,6 +420,8 @@ First real content. The beginner path is no longer an outline — it has
 lessons you can actually follow.
 
 ### Added
+
+- **Apps catalog: procureawesome (176 → 177)** — one keyboard-driven purchasing screen for ERPNext v16 (Purchase Order/Receipt/Invoice, Procurement Profile, per-row trade discount/GST/advance tax/special discount following Pakistan retail practice, last rates + gross profit while entering, optional sale/MRP price update; GPL-3.0, announced 28 Dec 2026, early release, no returns/batch/serial/landed costs yet — test site first) to Procurement (1 → 2).
 
 - **Apps catalog: frappe_agent_guard (144 → 145)** — a governance layer over Frappe v16's built-in MCP server: Agent Profile per agent user, per-DocType Allow / Require Approval / Deny policy, Monitor then Enforce modes, immutable Agent Action Log (MIT; brand-new 12 Dec 2026, 0 stars — test on a dev bench in Monitor mode first) to AI tools (22 → 23).
 

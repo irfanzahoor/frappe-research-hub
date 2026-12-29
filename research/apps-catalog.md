@@ -1,5 +1,5 @@
 ---
-description: "176 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
+description: "177 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -19,7 +19,7 @@ description: "176 genuinely useful Frappe and ERPNext apps in 17 categories, eac
 - [HR](apps-catalog/hr.md) — 8 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals, USB attendance import, overtime & WFH requests, per-invoice VAT expense claims, travel/conveyance reimbursement (+ official HRMS)
 - [CRM & Support](apps-catalog/crm-support.md) — 6 apps: WhatsApp, IndiaMART, Mautic, GitHub, commissions, RFM segmentation (+ official CRM/Helpdesk)
 - [Manufacturing](apps-catalog/manufacturing.md) — 10 apps: garments, gold, planning, agriculture, rebuilds, warehouse labels, phone stock companion, maintenance management (GMAO), automotive workshop & dealership
-- [Procurement](apps-catalog/procurement.md) — 1 app: supplier portal, sealed bidding on RFQs
+- [Procurement](apps-catalog/procurement.md) — 2 apps: supplier portal with sealed bidding on RFQs, fast purchasing screen with Pakistan retail tax columns
 - [Real Estate](apps-catalog/real-estate.md) — 1 app: property management, leasing, billing, maintenance, tenant portal
 - [Rental](apps-catalog/rental.md) — 3 apps: equipment rental, car rental & fleet, deposits, serial-tracked hire, rental billing, fleet maintenance & 24/7 roadcall
 - [E-commerce](apps-catalog/ecommerce.md) — 7 apps: Shopify, WooCommerce sync, Shopify extensions, Commera storefront, Shopify exact-tax/TaxJar, B2B/B2C storefront with quote engine
