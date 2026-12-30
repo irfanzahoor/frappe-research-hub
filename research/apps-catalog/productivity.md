@@ -1,6 +1,6 @@
 # Productivity — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 16 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 17 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### Frappe Learning — LMS / academy inside Frappe (official Frappe)
@@ -84,3 +84,8 @@
 - **What/why:** approval rules by amount, company and department for any submittable document; submit blocked until required levels approve, approvals break if the document changes afterwards, separation of duties, dated stand-ins for leave, reminders, audit trail, Pending Approvals report, English + Arabic RTL.
 - **How we can use it:** standard answer to "PO above X needs manager, above Y needs finance" — rules a finance manager can edit instead of a Workflow state maze; demo with its built-in sample data.
 - **GitHub:** https://github.com/Mernakhalil/approval_matrix — `bench get-app https://github.com/Mernakhalil/approval_matrix` (MIT; brand-new 15 Dec 2026, 0 stars, Frappe/ERPNext v16 — pilot on one document type first, it blocks submit)
+
+### Raven Desktop — native Mac/Windows chat client for Raven workspaces
+- **What/why:** MIT Electron client (v0.8.0, created 30 Dec 2026) for Raven team chat — channels, DMs, threads, voice notes, ERP document cards, desktop notifications with Do Not Disturb, offline recent chats, 17 themes; networking in the main process so the session cookie never reaches the UI.
+- **How we can use it:** answer the "chat inside ERP won't be checked" objection when pitching Raven to a client — desktop notifications make it a real team chat instead of WhatsApp groups. Build from source and trial on a test workspace first.
+- **GitHub:** https://github.com/syedhaseeb16/raven-desktop — no bench install, desktop download or `git clone https://github.com/syedhaseeb16/raven-desktop.git` and build (installers unsigned via Google Drive — never use with production passwords; site needs Raven installed)

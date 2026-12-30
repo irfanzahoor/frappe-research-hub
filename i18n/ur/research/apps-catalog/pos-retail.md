@@ -1,6 +1,6 @@
 # POS & Retail — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 14 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 15 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### POSNext — modern offline POS for ERPNext (Vue 3)
@@ -74,3 +74,8 @@
 - **What/why:** server-side Frappe app jo DayBox native desktop POS till (aaj macOS) ko ERPNext v16 se jodti hai — site ke against live sale, payment aur shift close hota hai, aur sales normal Sales Invoices aur POS Opening/Closing Entries ban kar aati hain; Mac app mein one-click demo shop, wahi demo Docker se bhi chalta hai.
 - **Hum isay kaise istemal kar sakte hain:** un retail clients ko demo dein jinhein browser POS counter hardware par bhari lagta hai — native till, standard ERPNext documents, koi parallel sales ledger nahi; pehle staging par ek counter pilot karein.
 - **GitHub:** https://github.com/tridz-dev/daybox_adapter — `bench get-app https://github.com/tridz-dev/daybox_adapter` (GPL-3.0; bilkul nayi 27 Dec 2026, 0 stars; till aaj sirf macOS hai aur alag download hai; Frappe Cloud custom apps ke liye private bench chahiye)
+
+### foss_price_tags — goods receipt par markup repricing + price tags/labels
+- **Kya hai / kyun faida:** AGPL-3.0 ERPNext v16 app (30 Dec 2026 ko bana): har Item Group par Markup % set karein, Purchase Receipt submit hote hi default price list ki selling price cost x (1 + markup) ho jati hai (VAT ke saath/bagair rules ke saath), aur Price Tag 65x37 sheets aur Label 58x40 barcode roll labels print hote hain; jahan tax ki wajah se tag price ghalat ho sakti ho, wahan print refuse ho jata hai.
+- **Hum isay kaise use kar sakte hain:** retail/trading demo — purchase aaye, shelf price aur tags usi flow mein update ho jayein, manual price-list editing khatam. Pehle client se agree karein ke price neeche bhi jati hai aur receipt cancel karne se purani price wapas nahi aati; pehle staging, barcode PDFs ke liye Chromium chahiye.
+- **GitHub:** https://github.com/tasmail/foss_price_tags — `bench get-app https://github.com/tasmail/foss_price_tags`

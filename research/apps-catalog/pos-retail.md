@@ -1,6 +1,6 @@
 # POS & Retail — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 14 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 15 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### POSNext — modern offline POS for ERPNext (Vue 3)
@@ -74,3 +74,8 @@
 - **What/why:** server-side Frappe app connecting the DayBox native desktop POS till (macOS today) to ERPNext v16 — sells, takes payments and closes shifts live against the site, sales landing as normal Sales Invoices and POS Opening/Closing Entries; one-click demo shop in the Mac app, same demo via Docker.
 - **How we can use it:** demo it to retail clients who find the browser POS heavy on counter hardware — native till, standard ERPNext documents, no parallel sales ledger; pilot one counter on staging first.
 - **GitHub:** https://github.com/tridz-dev/daybox_adapter — `bench get-app https://github.com/tridz-dev/daybox_adapter` (GPL-3.0; brand-new 27 Dec 2026, 0 stars; till is macOS-only today and a separate download; Frappe Cloud custom apps need a private bench)
+
+### foss_price_tags — markup repricing on goods receipt + price tags/labels
+- **What/why:** AGPL-3.0 ERPNext v16 app (created 30 Dec 2026): Markup % per Item Group reprices the default price list on Purchase Receipt submit (cost x (1 + markup), with/without VAT rules), and prints Price Tag 65x37 sheets and Label 58x40 barcode roll labels; printing is refused where tax would make the tag price wrong.
+- **How we can use it:** retail/trading demo — purchase arrives, shelf price and tags update in the same flow instead of manual price-list editing. Agree first that prices drop as well as rise and cancelling a receipt does not restore the old price; staging first, barcode PDFs need Chromium.
+- **GitHub:** https://github.com/tasmail/foss_price_tags — `bench get-app https://github.com/tasmail/foss_price_tags`
