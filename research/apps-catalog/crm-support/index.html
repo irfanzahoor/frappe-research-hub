@@ -2952,6 +2952,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#deal-room-deal_room-erpnext-quotation-as-a-private-sales-room-page-instead-of-a-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deal Room (deal_room) — ERPNext Quotation as a private sales-room page instead of a PDF
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3521,6 +3532,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#deal-room-deal_room-erpnext-quotation-as-a-private-sales-room-page-instead-of-a-pdf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deal Room (deal_room) — ERPNext Quotation as a private sales-room page instead of a PDF
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3556,7 +3578,7 @@
 
 <h1 id="crm-support-frappe-erpnext-apps">CRM &amp; Support — Frappe / ERPNext Apps<a class="headerlink" href="#crm-support-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 6 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 7 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <p><strong>Baselines:</strong> <strong>Frappe CRM</strong> (official) — https://github.com/frappe/crm, <code>bench get-app https://github.com/frappe/crm</code> — leads/deals, Kanban pipeline, ERPNext invoicing link. <strong>Frappe Helpdesk</strong> (official) — https://github.com/frappe/helpdesk, <code>bench get-app https://github.com/frappe/helpdesk</code> (v14/v15/v16) — email tickets, SLAs, assignment rules, customer portal, knowledge base. <strong>How we can use them:</strong> make CRM the default sales app instead of ERPNext's legacy CRM module, and Helpdesk the default desk for any client whose support runs on a shared inbox (unlimited agents, no per-seat fee).</p>
 <h3 id="wati-integration-whatsapp-business-api-via-wati-for-crm-follow-ups">WATI Integration — WhatsApp Business API via WATI, for CRM follow-ups<a class="headerlink" href="#wati-integration-whatsapp-business-api-via-wati-for-crm-follow-ups" title="Permanent link">&para;</a></h3>
@@ -3596,6 +3618,12 @@
 <li><strong>GitHub:</strong> https://github.com/OneBook-ERP/rfm_erpnext — <code>bench get-app https://github.com/OneBook-ERP/rfm_erpnext --branch develop</code> (hours old, 1 star — sanity-check the segments on real data first)</li>
 </ul>
 <hr />
+<h3 id="deal-room-deal_room-erpnext-quotation-as-a-private-sales-room-page-instead-of-a-pdf">Deal Room (deal_room) — ERPNext Quotation as a private sales-room page instead of a PDF<a class="headerlink" href="#deal-room-deal_room-erpnext-quotation-as-a-private-sales-room-page-instead-of-a-pdf" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> MIT app for Frappe/ERPNext v16 (CRM not required): a submitted Quotation becomes a personal, passwordless, expiring/revocable customer link (only a hash stored); amounts come from ERPNext, one link survives published revisions, documents/videos sit beside the quote, and questions/change requests/acceptance stay tied to the exact version, with seller-side visit tracking (first/return visit, estimated section time, opened documents).</li>
+<li><strong>How we can use it:</strong> demo quotation follow-up with a signal to trading/manufacturing prospects — know when the client opened the quote and what they read; pairs with a quotation-agent flow (draft, approve, track response). Acceptance is a recorded declaration, not an e-signature, and creates no Sales Order.</li>
+<li><strong>GitHub:</strong> https://github.com/logedosoft/deal-room — <code>bench get-app https://github.com/logedosoft/deal-room --branch version-16</code> then <code>bench --site &lt;site&gt; install-app deal_room</code>, <code>bench build --app deal_room</code> (MIT; brand-new 29 Dec 2026, 0 stars, early release; HTTPS required, keep link tokens out of Nginx logs, choose tracking/privacy mode for local law)</li>
+</ul>
 
 
 

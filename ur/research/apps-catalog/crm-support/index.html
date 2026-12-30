@@ -2952,6 +2952,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#deal-room-deal_room-erpnext-quotation-pdf-ki-bajaye-private-sales-room-page-par" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deal Room (deal_room) — ERPNext Quotation PDF ki bajaye private sales-room page par
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3521,6 +3532,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#deal-room-deal_room-erpnext-quotation-pdf-ki-bajaye-private-sales-room-page-par" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deal Room (deal_room) — ERPNext Quotation PDF ki bajaye private sales-room page par
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3556,7 +3578,7 @@
 
 <h1 id="crm-support-frappe-erpnext-apps">CRM &amp; Support — Frappe / ERPNext Apps<a class="headerlink" href="#crm-support-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 6 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 7 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <p><strong>Baselines:</strong> <strong>Frappe CRM</strong> (official) — https://github.com/frappe/crm, <code>bench get-app https://github.com/frappe/crm</code> — leads/deals, Kanban pipeline, ERPNext invoicing link. <strong>Frappe Helpdesk</strong> (official) — https://github.com/frappe/helpdesk, <code>bench get-app https://github.com/frappe/helpdesk</code> (v14/v15/v16) — email tickets, SLAs, assignment rules, customer portal, knowledge base. <strong>How we can use them:</strong> CRM ko ERPNext ke legacy CRM module ki bajaye default sales app banayein, aur Helpdesk ko kisi bhi client ka default desk banayein jis ki support shared inbox par chalti hai (unlimited agents, no per-seat fee).</p>
 <h3 id="wati-integration-whatsapp-business-api-via-wati-for-crm-follow-ups">WATI Integration — WhatsApp Business API via WATI, for CRM follow-ups<a class="headerlink" href="#wati-integration-whatsapp-business-api-via-wati-for-crm-follow-ups" title="Permanent link">&para;</a></h3>
@@ -3596,6 +3618,12 @@
 <li><strong>GitHub:</strong> https://github.com/OneBook-ERP/rfm_erpnext — <code>bench get-app https://github.com/OneBook-ERP/rfm_erpnext --branch develop</code> (kuch ghante purana, 1 star — pehle real data par segments sanity-check karein)</li>
 </ul>
 <hr />
+<h3 id="deal-room-deal_room-erpnext-quotation-pdf-ki-bajaye-private-sales-room-page-par">Deal Room (deal_room) — ERPNext Quotation PDF ki bajaye private sales-room page par<a class="headerlink" href="#deal-room-deal_room-erpnext-quotation-pdf-ki-bajaye-private-sales-room-page-par" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> Frappe/ERPNext v16 ke liye MIT app (CRM zaroori nahi): submitted Quotation customer ke liye personal, passwordless, expire/revoke hone wala link ban jati hai (sirf hash store hota hai); amounts ERPNext se aate hain, aik hi link published revisions par chalta rehta hai, documents/videos quote ke saath hote hain, aur sawal/change requests/acceptance exact version ke saath bandhe rehte hain, seller ko visit tracking milti hai (pehli/wapsi visit, section par takhmini waqt, khule documents).</li>
+<li><strong>Hum isay kaise istemal kar sakte hain:</strong> trading/manufacturing prospects ko quotation follow-up signal ke saath demo karein — pata chale client ne quote kab kholi aur kya parha; quotation-agent flow ke saath jodta hai (draft, approve, response track). Acceptance recorded declaration hai, e-signature nahi, aur Sales Order nahi banata.</li>
+<li><strong>GitHub:</strong> https://github.com/logedosoft/deal-room — <code>bench get-app https://github.com/logedosoft/deal-room --branch version-16</code> phir <code>bench --site &lt;site&gt; install-app deal_room</code>, <code>bench build --app deal_room</code> (MIT; bilkul naya 29 Dec 2026, 0 stars, early release; HTTPS zaroori hai, link tokens Nginx logs se bahar rakhein, tracking/privacy mode local law ke mutabiq chunein)</li>
+</ul>
 
 
 
