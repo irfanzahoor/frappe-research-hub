@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: deal_room + punchcore (177 → 179)** — Deal Room quotation sales room for ERPNext v16 (personal expiring/revocable link instead of a PDF, questions/change requests/acceptance tied to the exact version, visit tracking; MIT, brand-new 29 Dec 2026, early release, acceptance is not an e-signature) to CRM & Support (6 → 7); PunchCore biometric attendance → HR exception approval → overtime payroll for Frappe HR v16 (idempotent checkins, missing-OUT/weekday 1.5x/holiday 2.0x exceptions, Salary Slip overtime with double-pay lock; MIT, brand-new 29 Dec 2026, built-in overtime rules to confirm per client) to HR (8 → 9).
+
 - **Apps catalog: procureawesome (176 → 177)** — one keyboard-driven purchasing screen for ERPNext v16 (Purchase Order/Receipt/Invoice, Procurement Profile, per-row trade discount/GST/advance tax/special discount following Pakistan retail practice, last rates + gross profit while entering, optional sale/MRP price update; GPL-3.0, announced 28 Dec 2026, early release, no returns/batch/serial/landed costs yet — test site first) to Procurement (1 → 2).
 
 - **Apps catalog: watchtower (175 → 176)** — Frappe Watchtower live intrusion alerts (new admin/API key/Server Script/2FA-off, Critical escalation when two or more risky changes land within 60 minutes), daily 17-check security score, stored-secrets rotation tracking via salted fingerprints and Frappe Cloud "Report to Frappe" drafter (MIT; brand-new v0.1.0 announced 28 Dec 2026 after the 23 Dec Frappe Cloud incident, single author, not Frappe-endorsed, Frappe v16 only — review source, staging first) to Developer tools (19 → 20).

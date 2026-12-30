@@ -1,6 +1,6 @@
 # CRM & Support — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 6 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 7 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 **Baselines:** **Frappe CRM** (official) — https://github.com/frappe/crm, `bench get-app https://github.com/frappe/crm` — leads/deals, Kanban pipeline, ERPNext invoicing link. **Frappe Helpdesk** (official) — https://github.com/frappe/helpdesk, `bench get-app https://github.com/frappe/helpdesk` (v14/v15/v16) — email tickets, SLAs, assignment rules, customer portal, knowledge base. **How we can use them:** CRM ko ERPNext ke legacy CRM module ki bajaye default sales app banayein, aur Helpdesk ko kisi bhi client ka default desk banayein jis ki support shared inbox par chalti hai (unlimited agents, no per-seat fee).
@@ -36,3 +36,8 @@
 - **GitHub:** https://github.com/OneBook-ERP/rfm_erpnext — `bench get-app https://github.com/OneBook-ERP/rfm_erpnext --branch develop` (kuch ghante purana, 1 star — pehle real data par segments sanity-check karein)
 
 ---
+
+### Deal Room (deal_room) — ERPNext Quotation PDF ki bajaye private sales-room page par
+- **What/why:** Frappe/ERPNext v16 ke liye MIT app (CRM zaroori nahi): submitted Quotation customer ke liye personal, passwordless, expire/revoke hone wala link ban jati hai (sirf hash store hota hai); amounts ERPNext se aate hain, aik hi link published revisions par chalta rehta hai, documents/videos quote ke saath hote hain, aur sawal/change requests/acceptance exact version ke saath bandhe rehte hain, seller ko visit tracking milti hai (pehli/wapsi visit, section par takhmini waqt, khule documents).
+- **Hum isay kaise istemal kar sakte hain:** trading/manufacturing prospects ko quotation follow-up signal ke saath demo karein — pata chale client ne quote kab kholi aur kya parha; quotation-agent flow ke saath jodta hai (draft, approve, response track). Acceptance recorded declaration hai, e-signature nahi, aur Sales Order nahi banata.
+- **GitHub:** https://github.com/logedosoft/deal-room — `bench get-app https://github.com/logedosoft/deal-room --branch version-16` phir `bench --site <site> install-app deal_room`, `bench build --app deal_room` (MIT; bilkul naya 29 Dec 2026, 0 stars, early release; HTTPS zaroori hai, link tokens Nginx logs se bahar rakhein, tracking/privacy mode local law ke mutabiq chunein)

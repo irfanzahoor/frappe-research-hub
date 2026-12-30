@@ -1,5 +1,5 @@
 ---
-description: "17 categories mein 177 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
+description: "17 categories mein 179 waqai useful Frappe aur ERPNext apps — har aik mein kya karta hai, kyun faida deta hai aur kaise use karein."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -16,8 +16,8 @@ description: "17 categories mein 177 waqai useful Frappe aur ERPNext apps — ha
 - [POS aur Retail](apps-catalog/pos-retail.md) — 14 apps: modern aur offline-first POS, restaurant POS, card terminals, van sales, pharmacy deliveries, native desktop till
 - [Invoicing aur OCR](apps-catalog/invoicing-ocr.md) — 4 apps: OCR, AI invoice import aur invoice archiving
 - [Finance](apps-catalog/finance.md) — 3 apps: customer payment recovery, receivables follow-up, asset depreciation report
-- [HR](apps-catalog/hr.md) — 8 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals, USB attendance import, overtime aur WFH requests, per-invoice VAT expense claims, travel/conveyance reimbursement (+ official HRMS)
-- [CRM aur Support](apps-catalog/crm-support.md) — 6 apps: WhatsApp, IndiaMART, Mautic, GitHub, commissions, RFM segmentation (+ official CRM/Helpdesk)
+- [HR](apps-catalog/hr.md) — 9 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals, USB attendance import, overtime aur WFH requests, per-invoice VAT expense claims, travel/conveyance reimbursement, biometric punches se overtime payroll (+ official HRMS)
+- [CRM aur Support](apps-catalog/crm-support.md) — 7 apps: WhatsApp, IndiaMART, Mautic, GitHub, commissions, RFM segmentation, quotation sales room (+ official CRM/Helpdesk)
 - [Manufacturing](apps-catalog/manufacturing.md) — 10 apps: garments, gold, planning, agriculture, rebuilds, warehouse labels, phone stock companion, maintenance management (GMAO), automotive workshop & dealership
 - [Procurement](apps-catalog/procurement.md) — 2 apps: RFQs par sealed bidding wala supplier portal, Pakistan retail tax columns wali fast purchasing screen
 - [Real Estate](apps-catalog/real-estate.md) — 1 app: property management, leasing, billing, maintenance, tenant portal

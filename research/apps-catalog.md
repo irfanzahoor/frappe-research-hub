@@ -1,5 +1,5 @@
 ---
-description: "177 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
+description: "179 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -16,8 +16,8 @@ description: "177 genuinely useful Frappe and ERPNext apps in 17 categories, eac
 - [POS & Retail](apps-catalog/pos-retail.md) — 14 apps: modern and offline-first POS, restaurant POS, card terminals, van sales, pharmacy deliveries, native desktop till
 - [Invoicing & OCR](apps-catalog/invoicing-ocr.md) — 4 apps: OCR, AI invoice import and invoice archiving
 - [Finance](apps-catalog/finance.md) — 3 apps: customer payment recovery, receivables follow-up, asset depreciation report
-- [HR](apps-catalog/hr.md) — 8 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals, USB attendance import, overtime & WFH requests, per-invoice VAT expense claims, travel/conveyance reimbursement (+ official HRMS)
-- [CRM & Support](apps-catalog/crm-support.md) — 6 apps: WhatsApp, IndiaMART, Mautic, GitHub, commissions, RFM segmentation (+ official CRM/Helpdesk)
+- [HR](apps-catalog/hr.md) — 9 apps: attendance discipline, biometric sync, ZKTeco gateway, Telegram onboarding approvals, USB attendance import, overtime & WFH requests, per-invoice VAT expense claims, travel/conveyance reimbursement, biometric punches to overtime payroll (+ official HRMS)
+- [CRM & Support](apps-catalog/crm-support.md) — 7 apps: WhatsApp, IndiaMART, Mautic, GitHub, commissions, RFM segmentation, quotation sales room (+ official CRM/Helpdesk)
 - [Manufacturing](apps-catalog/manufacturing.md) — 10 apps: garments, gold, planning, agriculture, rebuilds, warehouse labels, phone stock companion, maintenance management (GMAO), automotive workshop & dealership
 - [Procurement](apps-catalog/procurement.md) — 2 apps: supplier portal with sealed bidding on RFQs, fast purchasing screen with Pakistan retail tax columns
 - [Real Estate](apps-catalog/real-estate.md) — 1 app: property management, leasing, billing, maintenance, tenant portal

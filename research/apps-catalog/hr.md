@@ -1,6 +1,6 @@
 # HR — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 8 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 9 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 **Baseline:** **Frappe HR / HRMS** (official) — https://github.com/frappe/hrms, `bench get-app hrms` — employee lifecycle, leave, attendance, expense claims, performance, payroll, recruitment; free GPL-3.0, v14–v16. **How we can use it:** sell HRMS as a standalone add-on to clients running ERPNext without HR; the ESS PWA at `/hrms` is a mobile attendance pitch for factories with shift workers.
@@ -45,3 +45,8 @@
 - **What/why:** employees claim mileage (own car or two-wheeler) and actual fares (metro, rail, bus, auto, rickshaw, taxi, toll, parking); manager + Finance approval; reimbursement through standard ERPNext/HRMS documents. Per-km rates are effective-dated data (`Travel Rate Master`) with company/department overrides and a global fallback; the applied rate is copied onto each claim. No core files modified.
 - **How we can use it:** conveyance/mileage claims are a near-universal Pakistan/Gulf HR ask — set up a sample rate master (car/bike per-km) on the demo bench so HRMS prospects see their own policy working instead of a slide.
 - **GitHub:** https://github.com/Yaiphalemba/travel_reimbursement — `bench get-app https://github.com/Yaiphalemba/travel_reimbursement` then `bench --site <site> install-app travel_reimbursement` (MIT; brand-new 14 Dec 2026, 0 stars — evaluate on a dev bench first)
+
+### PunchCore (punchcore) — biometric attendance, exception approval and overtime payroll for Frappe HR v16
+- **What/why:** MIT app for Frappe/ERPNext/Frappe HR v16: token-authenticated punch API queues biometric check-ins into idempotent Employee Checkins (bad records isolated in Error Log); a daily job flags missing punch-out, weekday overtime (1.5x) and holiday overtime (2.0x) as draft Attendance Exceptions for HR approval; Salary Slip hooks inject approved overtime (`base / 240`), lock paid exceptions on submit and unlock on cancel. Analytics report + integration tests; core HRMS untouched.
+- **How we can use it:** a ready biometric-to-payroll demo for factories/warehouses already running fingerprint devices — auditable HR corrections and overtime into payroll without monthly spreadsheets, instead of per-site custom code.
+- **GitHub:** https://github.com/yashkarpe27/punchcore — `bench get-app https://github.com/yashkarpe27/punchcore --branch version-16` then `bench --site <site> install-app punchcore`, `bench --site <site> migrate` (MIT; brand-new 29 Dec 2026, 0 stars, single author; overtime multipliers and /240 divisor built in — confirm against client policy; needs Attendance Device IDs, Shift/Holiday List and an `Overtime Pay` component set up first)
