@@ -2928,6 +2928,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#foss_price_tags-markup-repricing-on-goods-receipt-price-tagslabels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        foss_price_tags — markup repricing on goods receipt + price tags/labels
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3697,6 +3708,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#foss_price_tags-markup-repricing-on-goods-receipt-price-tagslabels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        foss_price_tags — markup repricing on goods receipt + price tags/labels
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3732,7 +3754,7 @@
 
 <h1 id="pos-retail-frappe-erpnext-apps">POS &amp; Retail — Frappe / ERPNext Apps<a class="headerlink" href="#pos-retail-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>Part of the <a href="../">Apps Catalog</a> — 14 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
+<p>Part of the <a href="../">Apps Catalog</a> — 15 apps in this category. Each app is short: what it does, why it helps, one <strong>How we can use it</strong> line for NexTash work, and the GitHub link + install command. Test on staging first.</p>
 </blockquote>
 <h3 id="posnext-modern-offline-pos-for-erpnext-vue-3">POSNext — modern offline POS for ERPNext (Vue 3)<a class="headerlink" href="#posnext-modern-offline-pos-for-erpnext-vue-3" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3818,6 +3840,12 @@
 <li><strong>What/why:</strong> server-side Frappe app connecting the DayBox native desktop POS till (macOS today) to ERPNext v16 — sells, takes payments and closes shifts live against the site, sales landing as normal Sales Invoices and POS Opening/Closing Entries; one-click demo shop in the Mac app, same demo via Docker.</li>
 <li><strong>How we can use it:</strong> demo it to retail clients who find the browser POS heavy on counter hardware — native till, standard ERPNext documents, no parallel sales ledger; pilot one counter on staging first.</li>
 <li><strong>GitHub:</strong> https://github.com/tridz-dev/daybox_adapter — <code>bench get-app https://github.com/tridz-dev/daybox_adapter</code> (GPL-3.0; brand-new 27 Dec 2026, 0 stars; till is macOS-only today and a separate download; Frappe Cloud custom apps need a private bench)</li>
+</ul>
+<h3 id="foss_price_tags-markup-repricing-on-goods-receipt-price-tagslabels">foss_price_tags — markup repricing on goods receipt + price tags/labels<a class="headerlink" href="#foss_price_tags-markup-repricing-on-goods-receipt-price-tagslabels" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>What/why:</strong> AGPL-3.0 ERPNext v16 app (created 30 Dec 2026): Markup % per Item Group reprices the default price list on Purchase Receipt submit (cost x (1 + markup), with/without VAT rules), and prints Price Tag 65x37 sheets and Label 58x40 barcode roll labels; printing is refused where tax would make the tag price wrong.</li>
+<li><strong>How we can use it:</strong> retail/trading demo — purchase arrives, shelf price and tags update in the same flow instead of manual price-list editing. Agree first that prices drop as well as rise and cancelling a receipt does not restore the old price; staging first, barcode PDFs need Chromium.</li>
+<li><strong>GitHub:</strong> https://github.com/tasmail/foss_price_tags — <code>bench get-app https://github.com/tasmail/foss_price_tags</code></li>
 </ul>
 
 

@@ -2928,6 +2928,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#foss_price_tags-goods-receipt-par-markup-repricing-price-tagslabels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        foss_price_tags — goods receipt par markup repricing + price tags/labels
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3697,6 +3708,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#foss_price_tags-goods-receipt-par-markup-repricing-price-tagslabels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        foss_price_tags — goods receipt par markup repricing + price tags/labels
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -3732,7 +3754,7 @@
 
 <h1 id="pos-retail-frappe-erpnext-apps">POS &amp; Retail — Frappe / ERPNext Apps<a class="headerlink" href="#pos-retail-frappe-erpnext-apps" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><a href="../">Apps Catalog</a> ka hissa — is category mein 14 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
+<p><a href="../">Apps Catalog</a> ka hissa — is category mein 15 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek <strong>Hum isay kaise istemal kar sakte hain</strong> line, aur GitHub link + install command. Pehle staging par test karein.</p>
 </blockquote>
 <h3 id="posnext-modern-offline-pos-for-erpnext-vue-3">POSNext — modern offline POS for ERPNext (Vue 3)<a class="headerlink" href="#posnext-modern-offline-pos-for-erpnext-vue-3" title="Permanent link">&para;</a></h3>
 <ul>
@@ -3818,6 +3840,12 @@
 <li><strong>What/why:</strong> server-side Frappe app jo DayBox native desktop POS till (aaj macOS) ko ERPNext v16 se jodti hai — site ke against live sale, payment aur shift close hota hai, aur sales normal Sales Invoices aur POS Opening/Closing Entries ban kar aati hain; Mac app mein one-click demo shop, wahi demo Docker se bhi chalta hai.</li>
 <li><strong>Hum isay kaise istemal kar sakte hain:</strong> un retail clients ko demo dein jinhein browser POS counter hardware par bhari lagta hai — native till, standard ERPNext documents, koi parallel sales ledger nahi; pehle staging par ek counter pilot karein.</li>
 <li><strong>GitHub:</strong> https://github.com/tridz-dev/daybox_adapter — <code>bench get-app https://github.com/tridz-dev/daybox_adapter</code> (GPL-3.0; bilkul nayi 27 Dec 2026, 0 stars; till aaj sirf macOS hai aur alag download hai; Frappe Cloud custom apps ke liye private bench chahiye)</li>
+</ul>
+<h3 id="foss_price_tags-goods-receipt-par-markup-repricing-price-tagslabels">foss_price_tags — goods receipt par markup repricing + price tags/labels<a class="headerlink" href="#foss_price_tags-goods-receipt-par-markup-repricing-price-tagslabels" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Kya hai / kyun faida:</strong> AGPL-3.0 ERPNext v16 app (30 Dec 2026 ko bana): har Item Group par Markup % set karein, Purchase Receipt submit hote hi default price list ki selling price cost x (1 + markup) ho jati hai (VAT ke saath/bagair rules ke saath), aur Price Tag 65x37 sheets aur Label 58x40 barcode roll labels print hote hain; jahan tax ki wajah se tag price ghalat ho sakti ho, wahan print refuse ho jata hai.</li>
+<li><strong>Hum isay kaise use kar sakte hain:</strong> retail/trading demo — purchase aaye, shelf price aur tags usi flow mein update ho jayein, manual price-list editing khatam. Pehle client se agree karein ke price neeche bhi jati hai aur receipt cancel karne se purani price wapas nahi aati; pehle staging, barcode PDFs ke liye Chromium chahiye.</li>
+<li><strong>GitHub:</strong> https://github.com/tasmail/foss_price_tags — <code>bench get-app https://github.com/tasmail/foss_price_tags</code></li>
 </ul>
 
 
