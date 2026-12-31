@@ -6,6 +6,8 @@ All notable changes to the Frappe Research Hub. Dates are in Asia/Karachi.
 
 ### Added
 
+- **Apps catalog: automatio_web_research (181 → 182)** — Automatio Web Research AI web research on ERPNext records (ask a plain-words question about a customer/supplier/lead/contact, sourced answer lands as a comment; record details sent only if ticked, email/phone/notes never sent; MIT, brand-new 30 Dec 2026, needs capped automatio.ai key/credits + scheduler — staging first) to AI tools (25 → 26).
+
 - **Apps catalog: raven-desktop + foss_price_tags (179 → 181)** — Raven Desktop native Mac/Windows chat client for Raven workspaces (channels/DMs/voice notes/ERP document cards/desktop notifications/offline; MIT v0.8.0, brand-new 30 Dec 2026, installers unsigned via Google Drive — build from source, never production passwords) to Productivity (16 → 17); foss_price_tags markup repricing on Purchase Receipt submit + Price Tag 65x37 / Label 58x40 barcode labels for ERPNext v16 (AGPL-3.0, brand-new 30 Dec 2026, prices move down too and cancel does not restore — staging first) to POS & Retail (14 → 15).
 
 - **Apps catalog: deal_room + punchcore (177 → 179)** — Deal Room quotation sales room for ERPNext v16 (personal expiring/revocable link instead of a PDF, questions/change requests/acceptance tied to the exact version, visit tracking; MIT, brand-new 29 Dec 2026, early release, acceptance is not an e-signature) to CRM & Support (6 → 7); PunchCore biometric attendance → HR exception approval → overtime payroll for Frappe HR v16 (idempotent checkins, missing-OUT/weekday 1.5x/holiday 2.0x exceptions, Salary Slip overtime with double-pay lock; MIT, brand-new 29 Dec 2026, built-in overtime rules to confirm per client) to HR (8 → 9).

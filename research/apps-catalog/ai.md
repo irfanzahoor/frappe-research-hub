@@ -1,6 +1,6 @@
 # AI tools — Frappe / ERPNext Apps
 
-> Part of the [Apps Catalog](../apps-catalog.md) — 25 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
+> Part of the [Apps Catalog](../apps-catalog.md) — 26 apps in this category. Each app is short: what it does, why it helps, one **How we can use it** line for NexTash work, and the GitHub link + install command. Test on staging first.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -128,3 +128,8 @@
 - **What/why:** in-Desk AI chat that uses the signed-in account to query standard/custom DocTypes, inspect records and child tables, aggregate data and run named Query/Script Reports; ERPNext/HRMS schemas discovered when installed; runs inside Bench with your own provider key (Gemini default).
 - **How we can use it:** the self-hosted AI demo for clients who will not send data to a SaaS connector — compare against Caffyne Connect and Agent Guard per client.
 - **GitHub:** https://github.com/abu-ferdous-shawon/Frappe_ai — `bench get-app https://github.com/abu-ferdous-shawon/Frappe_ai` (MIT; brand-new 13 Dec 2026, 0 stars — README mentions a `version-16` branch but only `main` exists; check what data goes to the AI provider before client use)
+
+### Automatio Web Research — AI web research on ERPNext records, answer as a comment
+- **What/why:** MIT app for Frappe 15/16 — open a customer, supplier, lead, opportunity, prospect or contact, press Ask Automatio, ask a plain-words question; an AI agent researches it on the web and the sourced answer lands as a comment on the record (bell notification, Automatio Task list, scheduler-delivered). Record details are sent only if ticked, with exact text shown first; email/phone/notes never sent.
+- **How we can use it:** a contained AI demo for sales teams — research stays on the record with sources instead of browser tabs; trial on staging with a fresh, capped automatio.ai key (1,000 free credits to start, paid plans from $18/month per README), limit who can create an Automatio Task, and put credit cost in the proposal.
+- **GitHub:** https://github.com/automatio-co/automatio_web_research — `bench get-app https://github.com/automatio-co/automatio_web_research` then `bench --site <site> install-app automatio_web_research` (MIT; brand-new 30 Dec 2026, 0 stars — needs automatio.ai account/API key + scheduler; staging first)

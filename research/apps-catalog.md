@@ -1,5 +1,5 @@
 ---
-description: "181 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
+description: "182 genuinely useful Frappe and ERPNext apps in 17 categories, each with what it does, why it helps and how to use it."
 ---
 
 # Frappe / ERPNext Apps Catalog
@@ -12,7 +12,7 @@ description: "181 genuinely useful Frappe and ERPNext apps in 17 categories, eac
 
 ## Categories
 
-- [AI tools](apps-catalog/ai.md) — 25 apps: AI copilots, in-Desk assistants, MCP servers, AI agents, ChatGPT file exchange, voice co-worker, AI bookkeeping, read-only AI assistant, permission-aware AI chat, zero-retention AI workbench, free AI copilot for ERPNext, AI agent governance
+- [AI tools](apps-catalog/ai.md) — 26 apps: AI copilots, in-Desk assistants, MCP servers, AI agents, ChatGPT file exchange, voice co-worker, AI bookkeeping, read-only AI assistant, permission-aware AI chat, zero-retention AI workbench, free AI copilot for ERPNext, AI agent governance, AI web research on records
 - [POS & Retail](apps-catalog/pos-retail.md) — 15 apps: modern and offline-first POS, restaurant POS, card terminals, van sales, pharmacy deliveries, native desktop till, markup repricing + price tags
 - [Invoicing & OCR](apps-catalog/invoicing-ocr.md) — 4 apps: OCR, AI invoice import and invoice archiving
 - [Finance](apps-catalog/finance.md) — 3 apps: customer payment recovery, receivables follow-up, asset depreciation report

@@ -1,6 +1,6 @@
 # AI Tools — Frappe / ERPNext Apps
 
-> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 25 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
+> [Apps Catalog](../apps-catalog.md) ka hissa — is category mein 26 apps hain. Har app mukhtasar hai: ye kya karta hai, kyun faida-mand hai, NexTash ke kaam ke liye ek **Hum isay kaise istemal kar sakte hain** line, aur GitHub link + install command. Pehle staging par test karein.
 
 
 ### ERPSmith — AI dev copilot for ERPNext (MCP)
@@ -128,3 +128,8 @@
 - **What/why:** in-Desk AI chat jo signed-in account se standard/custom DocTypes query karta hai, records aur child tables dekhta hai, data aggregate karta hai aur named Query/Script Reports chalata hai; ERPNext/HRMS schemas installed hon to khud discover ho jate hain; Bench ke andar apni provider key se chalta hai (Gemini default).
 - **Hum isay kaise istemal kar sakte hain:** un clients ke liye self-hosted AI demo jo data SaaS connector ko nahi bhejna chahte — har client ke hisaab se Caffyne Connect aur Agent Guard se compare karein.
 - **GitHub:** https://github.com/abu-ferdous-shawon/Frappe_ai — `bench get-app https://github.com/abu-ferdous-shawon/Frappe_ai` (MIT; bilkul naya 13 Dec 2026, 0 stars — README mein `version-16` branch hai lekin sirf `main` maujood hai; client use se pehle check karein ke AI provider ko kya data jata hai)
+
+### Automatio Web Research — ERPNext records par AI web research, jawab comment ki surat mein
+- **What/why:** Frappe 15/16 ke liye MIT app — customer, supplier, lead, opportunity, prospect ya contact kholein, Ask Automatio dabayein, seedhay alfaaz mein sawal poochhein; AI agent web par research karta hai aur sources ke saath jawab record par comment ki surat mein aa jata hai (bell notification, Automatio Task list, scheduler se delivery). Record ki details sirf tab jati hain jab tick karein, exact text pehle dikhaya jata hai; email/phone/notes kabhi nahi bheje jate.
+- **Hum isay kaise istemal kar sakte hain:** sales teams ke liye aik contained AI demo — research browser tabs ke bajaye sources ke saath record par rehti hai; staging par fresh, capped automatio.ai key ke saath trial karein (shuru mein 1,000 free credits, paid plans $18/month se README ke mutabiq), tay karein ke Automatio Task kaun bana sakta hai, aur credit cost proposal mein likhein.
+- **GitHub:** https://github.com/automatio-co/automatio_web_research — `bench get-app https://github.com/automatio-co/automatio_web_research` phir `bench --site <site> install-app automatio_web_research` (MIT; bilkul naya 30 Dec 2026, 0 stars — automatio.ai account/API key + scheduler chahiye; pehle staging)
